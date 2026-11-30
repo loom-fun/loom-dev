@@ -14,7 +14,27 @@ class Element {
   append(...children) {
     this.childNodes.push(...children);
   }
+
+  setAttribute(name, value) {
+    this[name] = value;
+  }
 }
+
+test('open issues override current SDK checks and older or unknown SDKs stay blank', () => {
+  const source = fs.readFileSync(path.join(__dirname, '../docs/assets/uplift.js'), 'utf8');
+  const document = { getElementById: () => ({}), createElement: tag => new Element(tag) };
+  const context = vm.createContext({ document, fetch: () => new Promise(() => {}) });
+  vm.runInContext(source, context);
+  for (const [issue, current, symbol] of [
+    [true, '0.3.0', '✗'], [true, '0.2.0', '✗'], [false, '0.3.0', '✓'],
+    [false, '0.2.0', ''], [false, undefined, ''],
+  ]) {
+    const cell = new Element('td');
+    context.addIndicator(cell, issue, current, '0.3.0');
+    assert.equal(cell.childNodes.map(icon => icon.textContent).join(''), symbol);
+    if (symbol) assert.ok(cell.childNodes[0]['aria-label']);
+  }
+});
 
 test('metric rows show named extrema, ties, repeated ranges, and missing pairs', () => {
   const source = fs.readFileSync(path.join(__dirname, '../docs/assets/uplift.js'), 'utf8');

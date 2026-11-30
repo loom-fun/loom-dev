@@ -68,6 +68,17 @@ function breakdown(cell, text) {
   cell.append(detail);
 }
 
+function addIndicator(cell, hasIssue, current, latest) {
+  if (!hasIssue && (!current || current !== latest)) return;
+  const icon = document.createElement('span');
+  icon.className = hasIssue ? 'bad' : 'ok';
+  icon.textContent = hasIssue ? '✗' : '✓';
+  icon.title = hasIssue ? 'Open uplift issue' : 'On the latest stable SDK';
+  icon.setAttribute('role', 'img');
+  icon.setAttribute('aria-label', icon.title);
+  cell.append(icon);
+}
+
 function render(data) {
   const sdk = releaseSelect.value;
   const releaseIssues = data.releases[sdk] || {};
@@ -76,6 +87,10 @@ function render(data) {
   for (const model of data.models) {
     const report = model.reports[sdk];
     const row = document.createElement('tr');
+    const issueLinks = Object.entries(releaseIssues[model.slug.toLowerCase()] || {});
+    const indicator = row.insertCell();
+    indicator.className = 'uplift-indicator';
+    addIndicator(indicator, issueLinks.length > 0, model.productionSdk?.version, data.latestSdk.version);
     const name = document.createElement('th');
     name.scope = 'row';
     const slug = encodeURIComponent(model.slug);
@@ -90,7 +105,6 @@ function render(data) {
     }
     const staging = row.insertCell();
     const issues = row.insertCell();
-    const issueLinks = Object.entries(releaseIssues[model.slug.toLowerCase()] || {});
     if (issueLinks.length) {
       const stagingUrl = `https://huggingface.co/loom-fun-staging/${slug}`;
       if (report?.stagingEvidenceOnly) staging.append(link(`${stagingUrl}/blob/main/uplift.json`, 'View evidence'));

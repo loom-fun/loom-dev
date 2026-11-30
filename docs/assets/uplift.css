@@ -6,6 +6,7 @@
 .uplift-table { width: 100%; border-collapse: collapse; font: 12px var(--mono); }
 .uplift-table th, .uplift-table tbody tr { cursor: default; }
 .uplift-table th { color: var(--dim); }
+.uplift-table .uplift-indicator { width: 1em; text-align: center; font-size: 16px; font-weight: 700; }
 .uplift-table tbody th { padding: 11px 12px; border-bottom-color: var(--line); }
 .uplift-table tbody tr:last-child th { border-bottom: none; }
 .uplift-table tbody a { color: var(--hi); }
