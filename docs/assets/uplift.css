@@ -1,0 +1,21 @@
+.uplift { padding-bottom: 48px; }
+.uplift-toolbar { display: flex; align-items: center; gap: 12px 24px; flex-wrap: wrap; margin: 16px 0; }
+.uplift-toolbar p { margin: 0; color: var(--dim); }
+.uplift [hidden] { display: none; }
+.uplift-table { width: 100%; border-collapse: collapse; font: 12px var(--mono); }
+.uplift-table th, .uplift-table tbody tr { cursor: default; }
+.uplift-table th { color: var(--dim); }
+.uplift-table tbody th { padding: 11px 12px; border-bottom-color: var(--line); }
+.uplift-table tbody tr:last-child th { border-bottom: none; }
+.uplift-table tbody a { color: var(--hi); }
+.uplift-table td small { display: block; margin-top: 3px; color: var(--dim); }
+.uplift-table td.uplift-changes { min-width: 230px; white-space: normal; }
+.uplift-changes p { margin: 0 0 3px; }
+.uplift-changes summary { color: var(--dim); cursor: pointer; }
+.uplift-changes dl { display: grid; grid-template-columns: auto auto; gap: 4px 12px; margin: 8px 0 0; }
+.uplift-changes dd { margin: 0; text-align: right; white-space: nowrap; }
+.uplift-method { color: var(--dim); }
+
+@media (max-width: 550px) {
+  .uplift-toolbar .sel { margin-left: 0; }
+}

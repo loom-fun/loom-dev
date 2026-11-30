@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SDK uplift · HRX Loom</title>
+  <meta name="description" content="Performance and correctness comparisons across Loom SDK releases for every production model.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=1201">
+  <link rel="stylesheet" href="assets/uplift.css">
+  <script src="assets/navbar.js?v=16" defer></script>
+  <script src="assets/uplift.js" defer></script>
+</head>
+<body>
+  <div class="navbar-placeholder"></div>
+  <main>
+    <header class="page-head">
+      <div class="wrap">
+        <h1>SDK uplift</h1>
+        <p>Performance and passing gates for production Loom models compared with their previous SDK.</p>
+      </div>
+    </header>
+    <section class="wrap uplift" aria-label="Model comparisons">
+      <div class="uplift-toolbar">
+        <p id="status" role="status">Loading production models…</p>
+        <label class="sel" id="release-control" hidden>SDK release <select id="release"></select></label>
+      </div>
+      <noscript>Enable JavaScript to view the model comparisons.</noscript>
+      <div class="tbl-wrap" id="model-table" tabindex="0" aria-label="Production model comparison table" hidden>
+        <table class="tbl uplift-table" aria-describedby="method">
+          <thead>
+            <tr>
+              <th scope="col">Production model</th>
+              <th scope="col">Staging</th>
+              <th scope="col">Open issues</th>
+              <th scope="col">Metric changes</th>
+              <th class="num" scope="col">Gates passing (new / old)</th>
+            </tr>
+          </thead>
+          <tbody id="models"></tbody>
+        </table>
+      </div>
+      <p class="uplift-method" id="method" hidden>Each percentage compares the new SDK with the old SDK on the same metric. Repeated measurements show their range. The gate count shows passes for the new and old SDKs out of all reported gates.</p>
+    </section>
+  </main>
+</body>
+</html>
