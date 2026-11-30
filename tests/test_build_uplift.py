@@ -1,3 +1,4 @@
+import io
 import unittest
 from unittest.mock import patch
 
@@ -5,6 +6,42 @@ from docs import build_uplift as uplift
 
 
 class BuildUpliftTests(unittest.TestCase):
+    def test_production_sdk_uses_head_config_or_catalog_and_preserves_prerelease(self):
+        package = ("head-commit", {"llm_config.json", "catalog.json", "README.md"})
+        with patch.object(uplift, "pages", return_value=iter([{"sdk": {"hrx_loom": "0.3.0rc1"}}])) as pages:
+            source = uplift.package_sdk("model", package)
+            pages.assert_called_once_with("https://huggingface.co/loom-fun/model/raw/head-commit/llm_config.json")
+            self.assertEqual(source, {
+                "version": "0.3.0rc1", "url": "https://huggingface.co/loom-fun/model/blob/head-commit/llm_config.json",
+            })
+        with patch.object(uplift, "pages", return_value=iter([{}])) as pages:
+            source = uplift.package_sdk("model", ("head-commit", {"catalog.json"}))
+            pages.assert_called_once_with("https://huggingface.co/loom-fun/model/raw/head-commit/catalog.json")
+            self.assertEqual(source["version"], "0.1.0")
+
+    def test_missing_config_uses_unambiguous_card_pin_and_never_guesses(self):
+        package = ("head-commit", {"README.md"})
+        with patch.object(uplift, "open_source", return_value=io.BytesIO(b'pipx install "hrx-loom[hf]==0.2.0"')):
+            self.assertEqual(uplift.package_sdk("model", package), {
+                "version": "0.2.0", "url": "https://huggingface.co/loom-fun/model/blob/head-commit/README.md",
+            })
+        with patch.object(uplift, "open_source", return_value=io.BytesIO(b"pipx install hrx-loom>=0.2.0")):
+            self.assertIsNone(uplift.package_sdk("model", package))
+
+    def test_latest_sdk_uses_highest_stable_official_loom_release(self):
+        releases = [
+            {"tag_name": tag, "name": name, "draft": draft, "prerelease": prerelease, "html_url": f"url/{tag}"}
+            for tag, name, draft, prerelease in [
+                ("v0.9.0", "Loom v0.9.0", False, False),
+                ("v0.10.0", "Loom v0.10.0", False, False),
+                ("v0.11.0rc1", "Loom v0.11.0rc1", False, True),
+                ("v0.11.0", "Loom v0.11.0", True, False),
+                ("v99.0.0", "Other project", False, False),
+            ]
+        ]
+        with patch.object(uplift, "pages", return_value=iter([releases])):
+            self.assertEqual(uplift.latest_sdk(), {"version": "0.10.0", "url": "url/v0.10.0"})
+
     def test_model_list_includes_packages_and_staging_evidence(self):
         listing = [{
             "id": f"loom-fun/{slug}",
@@ -40,7 +77,7 @@ class BuildUpliftTests(unittest.TestCase):
         version, row = uplift.summarize_record({
             "schema": 1,
             "baseline_repo": "loom-fun/Loom-model",
-            "baseline_sdk": "0.3.0",
+            "baseline_sdk": "0.3.0.dev1",
             "candidate_sdk": "v0.4.0",
             "metrics": {
                 "decode": {"old": 100, "new": 120},
@@ -56,6 +93,7 @@ class BuildUpliftTests(unittest.TestCase):
             },
         }, "loom-fun/Loom-model")
         self.assertEqual(version, "0.4.0")
+        self.assertEqual(row["baselineSdk"], "0.3.0.dev1")
         self.assertEqual(row["metricChanges"], {
             "decode": [20, 20], "prefill": [-10, 20], "streams4": None,
             "decode_2k": [20, 20], "spec_acceptance": [400, 400],

@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="assets/styles.css?v=1201">
   <link rel="stylesheet" href="assets/uplift.css">
   <script src="assets/navbar.js?v=16" defer></script>
-  <script src="assets/uplift.js" defer></script>
+  <script src="assets/uplift.js?v=2" defer></script>
 </head>
 <body>
   <div class="navbar-placeholder"></div>
@@ -21,6 +21,7 @@
       <div class="wrap">
         <h1>SDK uplift</h1>
         <p>Performance and passing gates for production Loom models compared with their previous SDK.</p>
+        <p class="uplift-latest" id="latest-sdk" hidden></p>
       </div>
     </header>
     <section class="wrap uplift" aria-label="Model comparisons">
@@ -34,6 +35,7 @@
           <thead>
             <tr>
               <th scope="col">Production model</th>
+              <th scope="col">Production SDK</th>
               <th scope="col">Staging</th>
               <th scope="col">Open issues</th>
               <th scope="col">Metric changes</th>

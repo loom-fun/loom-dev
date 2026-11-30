@@ -1,317 +1,573 @@
 {
+  "latestSdk": {
+    "url": "https://github.com/ROCm/hrx-system/releases/tag/v0.3.0",
+    "version": "0.3.0"
+  },
   "models": [
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/amd-Qwen3.8-27B-Quark-AWQ-MXFP4-loom/blob/a999be30c6539c77a030e961748416892b06ac73/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "amd-Qwen3.8-27B-Quark-AWQ-MXFP4-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-LFM3-1.7B-loom/blob/b2554fcb467b22105aff94eb4b63e2017bc76e4c/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-LFM3-1.7B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom/blob/5d172ab9262e8f7f64f14541d43b876f150132fe/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Mellum2.1-12B-A2.5B-Thinking-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom/blob/bb64688865697edb8b1f1329dc9bf1c32d520e71/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-MiniCPM-V-4.7-35B-A3B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Nanbeige4.3-33B-loom/blob/bfe6f26ea510f721ba5751dc5115e8fca18ef66b/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Nanbeige4.3-33B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Ornith-1.5-122B-loom/blob/549484e582abe6c5014b27d76a82fc5f63c7c45f/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Ornith-1.5-122B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Ornith-1.5-35B-A3B-loom/blob/a04f7adb325c45a30c8c9a5196bc4bac3e98fb9e/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Ornith-1.5-35B-A3B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Ornith-1.5-9B-loom/blob/fd3c6efebabc4ea9502c296326402a079bb84827/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Ornith-1.5-9B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Qwen2.5-0.5B-Instruct-loom/blob/6fe5ac03a656c4e5d51ecb270c7d7bedc56c2a57/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Qwen2.5-0.5B-Instruct-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Qwen2.5-1.5B-Instruct-loom/blob/a78f4fd5b9cda2a40ce321c2f60ea09228ca9950/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Qwen2.5-1.5B-Instruct-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Qwen2.5-32B-Instruct-loom/blob/07da8bface8f684e61d007ed15295e861c734a33/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Qwen2.5-32B-Instruct-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Qwen2.5-7B-Instruct-loom/blob/7a755e3f50d67b6bf97487135d025c19cce0f14c/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Qwen2.5-7B-Instruct-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Qwen3.8-27B-loom/blob/a73a11eba342bde5e2ab489b2687cf731b9c7128/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Qwen3.8-27B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/bartowski-Spark-X2.6-4B-loom/blob/d38e0b2578353ca0a7dc999b3c8ee44944ad1753/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "bartowski-Spark-X2.6-4B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/black-forest-labs-FLUX.2-klein-4B-loom/blob/ea52fe38c35bd8200dc14f29f35b0e2c18277109/README.md",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "black-forest-labs-FLUX.2-klein-4B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Flint-loom/blob/d60f073d32ca9f4c78fb20e79bb1187f8d60841f/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Flint-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-gemma-3-1b-it-loom/blob/ed544f633706e706da5098bd5f2fd3c1579921ac/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-gemma-3-1b-it-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Laguna-XS-2.1-loom/blob/640cfee4a72a1336888459ba83948d5d74ab9f44/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Laguna-XS-2.1-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-LFM2.5-24B-A2B-loom/blob/5dc159ccab5c1f446f7f5454ff5a94d9f78ac280/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-LFM2.5-24B-A2B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-LFM3-Omni-2B-loom/blob/82e3ff40dd639c936f2909111d73191b2d6d0da6/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-LFM3-Omni-2B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Muse-Glimmer-30B-loom/blob/40344e99e4b4d632b89c45278e5d1ffc46023cfb/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Muse-Glimmer-30B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Qwen2.5-VL-7B-Instruct-loom/blob/2611dac7db74f0042ce3fc06dd821ca613efe3fa/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Qwen2.5-VL-7B-Instruct-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Qwen3-1.7B-loom/blob/e1d356b458ad21cb476546c6454abbb4f32a3bf2/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Qwen3-1.7B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Qwen3-14B-loom/blob/71bad2d9362daa394f2ed58ae5fb97628a139021/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Qwen3-14B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Qwen3-4B-loom/blob/b0944ed9f7f284e15f31aa4a9d14473c193707a8/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Qwen3-4B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom/blob/90f4d2874d066ab7ad0c16daab9a383fa55f47a5/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Qwen3.6-27B-loom/blob/f86d908dd9e7caaf8312c4f753a600c3dfdc6ad8/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Qwen3.6-27B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/ggml-org-Qwen3.6-35B-A3B-loom/blob/9a06cc9ba5ca93e2de3a5fa40b2ad4e415d191fe/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "ggml-org-Qwen3.6-35B-A3B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/InternScience-Sage-A1.5-loom/blob/bfa32772063c03a549b3452520d3110e0d978f2f/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "InternScience-Sage-A1.5-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/jdopensource-JoyAI-LLM-Flash-loom/blob/b4787e7927e3863b612b50c13c69207efaa7806e/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "jdopensource-JoyAI-LLM-Flash-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/lmstudio-community-gemma-4-26B-A4B-it-loom/blob/eb2bd1117e4a1de4d949b39fb6ac217e7ef35e6a/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "lmstudio-community-gemma-4-26B-A4B-it-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/lmstudio-community-Ornith-1.0-35B-loom/blob/70e56c1cc62e13fda963337500228fded6ffdb9d/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "lmstudio-community-Ornith-1.0-35B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom/blob/3f36ed722f6c8bdb51d90526bc05e03a05f24dbf/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/rippertnt-HyperCLOVAX-SEED-Text-Instruct-1.5B-loom/blob/0c8e8831544e6625431a8177873fa531e75d0cc0/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "rippertnt-HyperCLOVAX-SEED-Text-Instruct-1.5B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/SenseNova-U1.6-MoT-R9700-loom/blob/924a9aa0c5a3d810389c8af20d1f84fc78a7d566/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "SenseNova-U1.6-MoT-R9700-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/thinkingmachines-TML-d24-varloop-research-loom/blob/140a0c4c7a9398ed5a3debdddfca0bee754a809e/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "thinkingmachines-TML-d24-varloop-research-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Tongyi-MAI-Z-Image-Turbo-loom/blob/62fe8741dafd51e83926a5c8d54c52c3b29bcf6d/README.md",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "Tongyi-MAI-Z-Image-Turbo-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-gemma-4-12B-it-loom/blob/34d4382c23b9357cd46894e7a6b1577aa86cf084/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-gemma-4-12B-it-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-gemma-4-26B-A4B-it-qat-loom/blob/da1e6ae137920f0565d989e0731128288eb712e3/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-gemma-4-26B-A4B-it-qat-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-gemma-4-31B-it-loom/blob/568071f2fbee4b39c45d10ed9ea2453d5eec7137/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-gemma-4-31B-it-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-gemma-4-31B-it-qat-loom/blob/0826c6e9d4cc3971f94f2730a07f6b33ad9982e2/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-gemma-4-31B-it-qat-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-gemma-4-E2B-it-loom/blob/3503abcf7cfff7bc58bd819ea32ccab8c18c075d/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-gemma-4-E2B-it-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-gemma-4-E4B-it-loom/blob/e53717d9759ed9faa3454a65818c8401b5ff9f14/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-gemma-4-E4B-it-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-gpt-oss-20b-loom/blob/caf72ae4ed037eeaeb9d818b7d3e358ba464c16a/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-gpt-oss-20b-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Inkling-2-Mini-loom/blob/53127fe1faac17eba76e1de3d608d41fbbadde99/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Inkling-2-Mini-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Inkling-2-Mini-loom-r9700/blob/661b934ab4b065350837a91e47db2a2591d83e3b/llm_config.json",
+        "version": "0.3.0"
+      },
       "reports": {},
       "slug": "unsloth-Inkling-2-Mini-loom-r9700"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Llama-3.2-3B-Instruct-loom/blob/c6defa4cd5a8764b2cd8d4c14cb81ca0f118a76c/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Llama-3.2-3B-Instruct-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Ornith-1.0-9B-loom/blob/dff6b66ed20512c86ec2f847bfe78fc6b5589149/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Ornith-1.0-9B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3-0.6B-loom/blob/564d578f4e487c6fbabd84915439f873651b5953/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3-0.6B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3-30B-A3B-Instruct-2507-loom/blob/c6598438289b2cbb1543e73e90b749136c888797/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3-30B-A3B-Instruct-2507-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3-4B-Instruct-2507-loom/blob/d0df214dfcbf73e905ad7930498e110bb5525e3d/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3-4B-Instruct-2507-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3-8B-loom/blob/35d393f359b50ec874e5f2d635bcf03fb48d080f/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3-8B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3-VL-4B-Instruct-loom/blob/c9e8f9868c0be8bbef11ee5f7bebf35f2feb419b/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3-VL-4B-Instruct-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3-VL-8B-Instruct-loom/blob/4c126a53d2beabbcd03700071be10ac811b6778a/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3-VL-8B-Instruct-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.5-0.8B-loom/blob/9131414f6d7c0e37a890bb23fb7a1693e82b4db3/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3.5-0.8B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.5-2B-loom/blob/5891a2d021871b4eb8e0e0adfd87bd20ab940c9e/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3.5-2B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.5-35B-A3B-loom/blob/ffb947112e5591eebd2b887dbdec8dc04d40cd1b/llm_config.json",
+        "version": "0.3.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3.5-35B-A3B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.5-4B-loom/blob/64bf40259117d99f3e6a9f43b7e80fb030300697/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3.5-4B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.5-9B-loom/blob/331114c19f4c4cbeb40ffac290659dbc8be7936c/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3.5-9B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.8-27B-UD-Q4_K_XL/blob/3e43d41d0bfae65f17a77794264f82a3b5f2c990/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3.8-27B-UD-Q4_K_XL"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.8-Flash-Next-loom/blob/d847c21bc93c0c6bc45752a9edaf91d80ac74490/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "unsloth-Qwen3.8-Flash-Next-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/XHToken-Spark-X2.5-4B-loom/blob/b2e87e163ac1e1db1912ea4aaed57bc3816b78a5/llm_config.json",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "XHToken-Spark-X2.5-4B-loom"
     },
     {
       "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/xinntao-Real-ESRGAN-x4plus-loom/blob/118fa5805a128b6636495b71d905880df863b054/README.md",
+        "version": "0.2.0"
+      },
       "reports": {},
       "slug": "xinntao-Real-ESRGAN-x4plus-loom"
     }

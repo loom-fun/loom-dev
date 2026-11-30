@@ -1,4 +1,5 @@
 .uplift { padding-bottom: 48px; }
+.page-head .uplift-latest { margin-top: 12px; }
 .uplift-toolbar { display: flex; align-items: center; gap: 12px 24px; flex-wrap: wrap; margin: 16px 0; }
 .uplift-toolbar p { margin: 0; color: var(--dim); }
 .uplift [hidden] { display: none; }

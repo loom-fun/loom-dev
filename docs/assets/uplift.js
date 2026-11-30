@@ -82,6 +82,12 @@ function render(data) {
     name.append(link(`https://huggingface.co/loom-fun/${slug}`, model.slug));
     row.append(name);
 
+    const productionSdk = row.insertCell();
+    if (model.productionSdk?.version) {
+      productionSdk.append(link(model.productionSdk.url, model.productionSdk.version));
+    } else {
+      productionSdk.textContent = 'Unknown';
+    }
     const staging = row.insertCell();
     const issues = row.insertCell();
     const issueLinks = Object.entries(releaseIssues[model.slug.toLowerCase()] || {});
@@ -122,6 +128,9 @@ async function load() {
   const response = await fetch('assets/uplift-data.json');
   if (!response.ok) throw new Error(`Dashboard data returned ${response.status}`);
   const data = await response.json();
+  const latest = document.getElementById('latest-sdk');
+  latest.append('Latest stable SDK ', link(data.latestSdk.url, data.latestSdk.version));
+  latest.hidden = false;
   const releases = Object.keys(data.releases).sort((left, right) => collator.compare(right, left));
   const requestedRelease = new URLSearchParams(location.search).get('sdk');
   for (const release of releases) releaseSelect.add(new Option(release, release));
