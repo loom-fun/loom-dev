@@ -2,7 +2,8 @@ name: Update summaries
 
 # Every hour, regenerate summaries/ from the loom-fun Hugging Face org (and summaries-staging/ from loom-fun-staging,
 # the site's ?org=loom-fun-staging view) and, when a model was added, updated or removed, rebuild
-# docs/assets/loom-data.js (and loom-data-staging.js) and push them straight to main.
+# docs/assets/loom-data.js (and loom-data-staging.js). Refresh the SDK uplift page from Hugging Face and GitHub.
+# Push any changed data directly to main.
 
 on:
   schedule:
@@ -37,23 +38,31 @@ jobs:
           python summarize_info.py --skip-unusable
           python summarize_info.py --skip-unusable --org loom-fun-staging --out summaries-staging
 
+      - name: Refresh SDK uplift dashboard
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python docs/build_uplift.py
+
       - name: Check for changes
         id: diff
         run: |
-          git add -A summaries summaries-staging
-          if git diff --cached --quiet -- summaries summaries-staging; then
+          git add -A summaries summaries-staging docs/assets/uplift-data.json
+          if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No model changes."
+            echo "No site data changes."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            git diff --cached --stat -- summaries summaries-staging
+            git diff --cached --stat
           fi
 
       - name: Rebuild website data
         if: steps.diff.outputs.changed == 'true'
         run: |
-          python docs/build_data.py
-          python docs/build_data.py --summaries summaries-staging --out docs/assets/loom-data-staging.js
+          if ! git diff --cached --quiet -- summaries summaries-staging; then
+            python docs/build_data.py
+            python docs/build_data.py --summaries summaries-staging --out docs/assets/loom-data-staging.js
+          fi
 
       - name: Commit and push
         if: steps.diff.outputs.changed == 'true'
@@ -61,6 +70,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A summaries summaries-staging docs/assets/loom-data.js docs/assets/loom-data-staging.js
-          git commit -m "Update summaries from Hugging Face" -m "$(git diff --cached --name-status -- summaries summaries-staging)"
+          git commit -m "Update site data" -m "$(git diff --cached --name-status)"
           git pull --rebase origin main
           git push origin HEAD:main
