@@ -114,13 +114,9 @@ def matching_issues(known_slugs):
     return releases
 
 
-def summarize_record(record, production_repo):
-    candidate = SDK.fullmatch(record.get("candidate_sdk") or "")
-    baseline = PIN.fullmatch(record.get("baseline_sdk") or "")
-    if record.get("schema") != 1 or not candidate or not baseline or record.get("baseline_repo") != production_repo:
-        raise ValueError(f"Invalid uplift record for {production_repo}")
+def metric_ranges(metrics):
     changes = {}
-    for name, metric in record["metrics"].items():
+    for name, metric in metrics.items():
         measurements = metric if isinstance(metric, list) else [metric]
         paired = [
             100 * (entry["new"] - entry["old"]) / entry["old"]
@@ -129,11 +125,33 @@ def summarize_record(record, production_repo):
             and isinstance(entry.get("new"), (int, float)) and entry["new"] >= 0
         ]
         changes[name] = [min(paired), max(paired)] if paired else None
+    return changes
+
+
+def summarize_record(record, production_repo):
+    candidate = SDK.fullmatch(record.get("candidate_sdk") or "")
+    baseline = PIN.fullmatch(record.get("baseline_sdk") or "")
+    if record.get("schema") != 1 or not candidate or not baseline or record.get("baseline_repo") != production_repo:
+        raise ValueError(f"Invalid uplift record for {production_repo}")
+    device_changes = {
+        device: metric_ranges(result["metrics"])
+        for device, result in (record.get("device_results") or {}).items()
+    }
+    if device_changes:
+        changes = {}
+        for metrics in device_changes.values():
+            for name, span in metrics.items():
+                previous = changes.setdefault(name, None)
+                if span:
+                    changes[name] = [min(previous[0], span[0]), max(previous[1], span[1])] if previous else span
+    else:
+        changes = metric_ranges(record["metrics"])
     gates = list(record["gates"].values())
     # Missing and skipped runs do not count as passing. Keep their total visible.
     return candidate[1], {
         "baselineSdk": baseline[1],
         "metricChanges": changes,
+        "deviceMetricChanges": device_changes,
         "oldPassing": sum(gate.get("old") == "pass" for gate in gates),
         "newPassing": sum(gate.get("new") == "pass" for gate in gates),
         "gateCount": len(gates),

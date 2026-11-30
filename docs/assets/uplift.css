@@ -14,6 +14,7 @@
 .uplift-table td.uplift-changes { min-width: 230px; white-space: normal; }
 .uplift-changes p { margin: 0 0 3px; }
 .uplift-changes summary { color: var(--dim); cursor: pointer; }
+.uplift-changes h3 { margin: 12px 0 0; font: 600 12px var(--mono); }
 .uplift-changes dl { display: grid; grid-template-columns: auto auto; gap: 4px 12px; margin: 8px 0 0; }
 .uplift-changes dd { margin: 0; text-align: right; white-space: nowrap; }
 .uplift-method { color: var(--dim); }

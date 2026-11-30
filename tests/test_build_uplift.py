@@ -98,4 +98,30 @@ class BuildUpliftTests(unittest.TestCase):
             "decode": [20, 20], "prefill": [-10, 20], "streams4": None,
             "decode_2k": [20, 20], "spec_acceptance": [400, 400],
         })
+        self.assertEqual(row["deviceMetricChanges"], {})
         self.assertEqual((row["newPassing"], row["oldPassing"], row["gateCount"]), (2, 1, 3))
+
+    def test_aggregate_retains_gpu_evidence_and_combines_matching_metric_names(self):
+        device_results = {
+            "strix-halo": {
+                "metrics": {"decode": {"old": 100, "new": 120}, "prefill_2k": {"old": 100, "new": None}},
+                "gates": {"golden": {"old": "pass", "new": "pass"}},
+            },
+            "radeon-r9700": {
+                "metrics": {"decode": {"old": 200, "new": 180}, "prefill_2k": {"old": 100, "new": 120}},
+                "gates": {"golden": {"old": "pass", "new": "fail"}},
+            },
+        }
+        record = {
+            "schema": 1, "baseline_repo": "loom-fun/Loom-model", "baseline_sdk": "0.2.0", "candidate_sdk": "0.3.0",
+            "device_results": device_results,
+            **{section: {f"{device}/{name}": result for device, evidence in device_results.items()
+                         for name, result in evidence[section].items()} for section in ("gates", "metrics")},
+        }
+        _, row = uplift.summarize_record(record, "loom-fun/Loom-model")
+        self.assertEqual(row["metricChanges"], {"decode": [-10, 20], "prefill_2k": [20, 20]})
+        self.assertEqual(row["deviceMetricChanges"], {
+            "strix-halo": {"decode": [20, 20], "prefill_2k": None},
+            "radeon-r9700": {"decode": [-10, -10], "prefill_2k": [20, 20]},
+        })
+        self.assertEqual((row["newPassing"], row["oldPassing"], row["gateCount"]), (1, 2, 2))

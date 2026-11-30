@@ -11,6 +11,7 @@ const metricLabels = {
   streams4_drafted: '4 streams (drafting on)',
   spec_acceptance: 'Speculative acceptance',
 };
+const deviceLabels = { 'strix-halo': 'Strix Halo', 'radeon-r9700': 'Radeon R9700' };
 
 function metricLabel(name) {
   const prefill = name.match(/^prefill_(\d+k)$/);
@@ -21,8 +22,33 @@ function formatChange(value) {
   return `${percentage.format(value)}%`;
 }
 
+function metricList(metrics) {
+  const list = document.createElement('dl');
+  for (const [metric, range] of Object.entries(metrics)) {
+    const name = document.createElement('dt');
+    const value = document.createElement('dd');
+    name.textContent = metricLabel(metric);
+    value.textContent = 'No paired measurements';
+    if (range) {
+      const [min, max] = range.map(formatChange);
+      value.textContent = min === max ? min : `${min} to ${max}`;
+    }
+    list.append(name, value);
+  }
+  return list;
+}
+
+function appendMetricGroup(details, label, metrics) {
+  const heading = document.createElement('h3');
+  heading.textContent = label;
+  details.append(heading);
+  if (Object.keys(metrics).length) details.append(metricList(metrics));
+  else breakdown(details, 'No paired measurements');
+}
+
 function renderMetrics(cell, report) {
   const metrics = Object.entries(report.metricChanges);
+  const devices = Object.entries(report.deviceMetricChanges || {});
   const paired = metrics.filter(([, range]) => range);
   if (paired.length) {
     for (const [label, index, extreme] of [['Best', 1, Math.max], ['Worst', 0, Math.min]]) {
@@ -37,20 +63,15 @@ function renderMetrics(cell, report) {
   const summary = document.createElement('summary');
   summary.textContent = `All metrics vs ${report.baselineSdk}`;
   details.append(summary);
-  const list = document.createElement('dl');
-  for (const [metric, range] of metrics) {
-    const name = document.createElement('dt');
-    const value = document.createElement('dd');
-    name.textContent = metricLabel(metric);
-    value.textContent = 'No paired measurements';
-    if (range) {
-      const [min, max] = range.map(formatChange);
-      value.textContent = min === max ? min : `${min} to ${max}`;
+  if (devices.length) {
+    appendMetricGroup(details, 'Across GPUs', report.metricChanges);
+    for (const [device, changes] of devices) {
+      appendMetricGroup(details, deviceLabels[device] || device, changes);
     }
-    list.append(name, value);
+  } else if (metrics.length) {
+    details.append(metricList(report.metricChanges));
   }
-  details.append(list);
-  if (metrics.length) cell.append(details);
+  if (metrics.length || devices.length) cell.append(details);
   if (!cell.childNodes.length) cell.textContent = '—';
 }
 

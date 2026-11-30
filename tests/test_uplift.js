@@ -57,3 +57,31 @@ test('metric rows show named extrema, ties, repeated ranges, and missing pairs',
     'Prefill (1k)', '-10.0% to +20.0%', '4 streams', 'No paired measurements',
   ]);
 });
+
+test('aggregate rows show cross-GPU ranges and labeled per-GPU metric details', () => {
+  const source = fs.readFileSync(path.join(__dirname, '../docs/assets/uplift.js'), 'utf8');
+  const cell = new Element('td');
+  const report = {
+    baselineSdk: '0.2.0',
+    metricChanges: { decode: [-10, 20], prefill_2k: [5, 5] },
+    deviceMetricChanges: {
+      'strix-halo': { decode: [20, 20], prefill_2k: null },
+      'radeon-r9700': { decode: [-10, -10], prefill_2k: [5, 5] },
+    },
+  };
+  const document = { getElementById: () => ({}), createElement: tag => new Element(tag) };
+  const fetch = () => new Promise(() => {});
+  vm.runInNewContext(`${source}\nrenderMetrics(cell, report);`, { cell, report, document, fetch });
+  const [best, worst, details] = cell.childNodes;
+  assert.equal(best.textContent, 'Best +20.0% · Decode');
+  assert.equal(worst.textContent, 'Worst -10.0% · Decode');
+  const [, combined, combinedMetrics, strix, strixMetrics, radeon, radeonMetrics] = details.childNodes;
+  assert.deepEqual([combined, strix, radeon].map(heading => [heading.tag, heading.textContent]), [
+    ['h3', 'Across GPUs'], ['h3', 'Strix Halo'], ['h3', 'Radeon R9700'],
+  ]);
+  assert.deepEqual([combinedMetrics, strixMetrics, radeonMetrics].map(list => list.childNodes.map(node => node.textContent)), [
+    ['Decode', '-10.0% to +20.0%', 'Prefill (2k)', '+5.0%'],
+    ['Decode', '+20.0%', 'Prefill (2k)', 'No paired measurements'],
+    ['Decode', '-10.0%', 'Prefill (2k)', '+5.0%'],
+  ]);
+});
