@@ -403,7 +403,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/unsloth-Inkling-2-Mini-loom/blob/53127fe1faac17eba76e1de3d608d41fbbadde99/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/unsloth-Inkling-2-Mini-loom/blob/a6f194e8afa5bb2894983c4c32b641583e4ea6cb/llm_config.json",
         "version": "0.2.0"
       },
       "reports": {},
@@ -439,105 +439,131 @@
     {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3-0.6B-loom/blob/564d578f4e487c6fbabd84915439f873651b5953/llm_config.json",
-        "version": "0.2.0"
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3-0.6B-loom/blob/539591c342d2d84d1d0056790ad4b5e77bada9f4/llm_config.json",
+        "version": "0.3.0"
       },
       "reports": {
         "0.3.0": {
           "baselineSdk": "0.2.0",
           "deviceMetricChanges": {
             "radeon-r9700": {
-              "decode": null,
-              "decode_2k": null,
-              "decode_32k": null,
-              "prefill_16k": null,
-              "prefill_1k": null,
-              "prefill_2k": null,
-              "prefill_32k": null,
-              "prefill_8k": null,
-              "streams4": null
+              "decode": [
+                -2.463171763268196,
+                -2.463171763268196
+              ],
+              "decode_2k": [
+                -2.0988867929541106,
+                -2.0988867929541106
+              ],
+              "decode_32k": [
+                -0.4474087576121563,
+                -0.4474087576121563
+              ],
+              "prefill_16k": [
+                0.10626535069830197,
+                0.10626535069830197
+              ],
+              "prefill_1k": [
+                -2.238824851895624,
+                -2.238824851895624
+              ],
+              "prefill_2k": [
+                -1.4896399458392937,
+                -1.4896399458392937
+              ],
+              "prefill_32k": [
+                -0.11089266717539462,
+                -0.11089266717539462
+              ],
+              "prefill_8k": [
+                0.21775049346060105,
+                0.21775049346060105
+              ],
+              "streams4": [
+                -3.0879575132086883,
+                -3.0879575132086883
+              ]
             },
             "strix-halo": {
               "decode": [
-                -0.46180211057994874,
-                -0.46180211057994874
+                10.302494952408418,
+                10.302494952408418
               ],
               "decode_2k": [
-                0.2784175757422273,
-                0.2784175757422273
+                7.452691390594083,
+                7.452691390594083
               ],
               "decode_32k": [
-                -1.3281792050748373,
-                -1.3281792050748373
+                0.10041168792046823,
+                0.10041168792046823
               ],
               "prefill_16k": [
-                1.117543708056113,
-                1.117543708056113
+                0.8685311418317777,
+                0.8685311418317777
               ],
               "prefill_1k": [
-                1.26483473238127,
-                1.26483473238127
+                2.1511925195170645,
+                2.1511925195170645
               ],
               "prefill_2k": [
-                -0.08101278844730983,
-                -0.08101278844730983
+                0.6967858666675245,
+                0.6967858666675245
               ],
               "prefill_32k": [
-                0.3837862759024721,
-                0.3837862759024721
+                0.2970517612694012,
+                0.2970517612694012
               ],
               "prefill_8k": [
-                0.34369953207174153,
-                0.34369953207174153
+                0.3492717841853657,
+                0.3492717841853657
               ],
               "streams4": [
-                -0.3058896723351236,
-                -0.3058896723351236
+                -5.570473075233127,
+                -5.570473075233127
               ]
             }
           },
-          "gateCount": 30,
+          "gateCount": 99,
           "metricChanges": {
             "decode": [
-              -0.46180211057994874,
-              -0.46180211057994874
+              -2.463171763268196,
+              10.302494952408418
             ],
             "decode_2k": [
-              0.2784175757422273,
-              0.2784175757422273
+              -2.0988867929541106,
+              7.452691390594083
             ],
             "decode_32k": [
-              -1.3281792050748373,
-              -1.3281792050748373
+              -0.4474087576121563,
+              0.10041168792046823
             ],
             "prefill_16k": [
-              1.117543708056113,
-              1.117543708056113
+              0.10626535069830197,
+              0.8685311418317777
             ],
             "prefill_1k": [
-              1.26483473238127,
-              1.26483473238127
+              -2.238824851895624,
+              2.1511925195170645
             ],
             "prefill_2k": [
-              -0.08101278844730983,
-              -0.08101278844730983
+              -1.4896399458392937,
+              0.6967858666675245
             ],
             "prefill_32k": [
-              0.3837862759024721,
-              0.3837862759024721
+              -0.11089266717539462,
+              0.2970517612694012
             ],
             "prefill_8k": [
-              0.34369953207174153,
-              0.34369953207174153
+              0.21775049346060105,
+              0.3492717841853657
             ],
             "streams4": [
-              -0.3058896723351236,
-              -0.3058896723351236
+              -5.570473075233127,
+              -3.0879575132086883
             ]
           },
-          "newPassing": 14,
-          "oldPassing": 24,
-          "stagingEvidenceOnly": false
+          "newPassing": 97,
+          "oldPassing": 94
         }
       },
       "slug": "unsloth-Qwen3-0.6B-loom"
@@ -608,7 +634,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.5-35B-A3B-loom/blob/ffb947112e5591eebd2b887dbdec8dc04d40cd1b/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.5-35B-A3B-loom/blob/8409f1120b1f45df5e060d2b86859287f4039c0c/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},
@@ -671,9 +697,6 @@
   ],
   "releases": {
     "0.3.0": {
-      "unsloth-qwen3-0.6b-loom": {
-        "1691": "https://github.com/loom-fun/loom-skills/issues/1691"
-      },
       "unsloth-qwen3.5-35b-a3b-loom": {
         "1690": "https://github.com/loom-fun/loom-skills/issues/1690"
       }
