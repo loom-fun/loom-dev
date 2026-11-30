@@ -322,7 +322,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/thinkingmachines-TML-d24-varloop-research-loom/blob/140a0c4c7a9398ed5a3debdddfca0bee754a809e/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/thinkingmachines-TML-d24-varloop-research-loom/blob/0d74aaed1f9c11b154c8bed464c310f2895a36b9/llm_config.json",
         "version": "0.2.0"
       },
       "reports": {},
@@ -437,12 +437,109 @@
       "slug": "unsloth-Ornith-1.0-9B-loom"
     },
     {
-      "hasStaging": false,
+      "hasStaging": true,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/unsloth-Qwen3-0.6B-loom/blob/564d578f4e487c6fbabd84915439f873651b5953/llm_config.json",
         "version": "0.2.0"
       },
-      "reports": {},
+      "reports": {
+        "0.3.0": {
+          "baselineSdk": "0.2.0",
+          "deviceMetricChanges": {
+            "radeon-r9700": {
+              "decode": null,
+              "decode_2k": null,
+              "decode_32k": null,
+              "prefill_16k": null,
+              "prefill_1k": null,
+              "prefill_2k": null,
+              "prefill_32k": null,
+              "prefill_8k": null,
+              "streams4": null
+            },
+            "strix-halo": {
+              "decode": [
+                -0.46180211057994874,
+                -0.46180211057994874
+              ],
+              "decode_2k": [
+                0.2784175757422273,
+                0.2784175757422273
+              ],
+              "decode_32k": [
+                -1.3281792050748373,
+                -1.3281792050748373
+              ],
+              "prefill_16k": [
+                1.117543708056113,
+                1.117543708056113
+              ],
+              "prefill_1k": [
+                1.26483473238127,
+                1.26483473238127
+              ],
+              "prefill_2k": [
+                -0.08101278844730983,
+                -0.08101278844730983
+              ],
+              "prefill_32k": [
+                0.3837862759024721,
+                0.3837862759024721
+              ],
+              "prefill_8k": [
+                0.34369953207174153,
+                0.34369953207174153
+              ],
+              "streams4": [
+                -0.3058896723351236,
+                -0.3058896723351236
+              ]
+            }
+          },
+          "gateCount": 30,
+          "metricChanges": {
+            "decode": [
+              -0.46180211057994874,
+              -0.46180211057994874
+            ],
+            "decode_2k": [
+              0.2784175757422273,
+              0.2784175757422273
+            ],
+            "decode_32k": [
+              -1.3281792050748373,
+              -1.3281792050748373
+            ],
+            "prefill_16k": [
+              1.117543708056113,
+              1.117543708056113
+            ],
+            "prefill_1k": [
+              1.26483473238127,
+              1.26483473238127
+            ],
+            "prefill_2k": [
+              -0.08101278844730983,
+              -0.08101278844730983
+            ],
+            "prefill_32k": [
+              0.3837862759024721,
+              0.3837862759024721
+            ],
+            "prefill_8k": [
+              0.34369953207174153,
+              0.34369953207174153
+            ],
+            "streams4": [
+              -0.3058896723351236,
+              -0.3058896723351236
+            ]
+          },
+          "newPassing": 14,
+          "oldPassing": 24,
+          "stagingEvidenceOnly": false
+        }
+      },
       "slug": "unsloth-Qwen3-0.6B-loom"
     },
     {
@@ -572,5 +669,14 @@
       "slug": "xinntao-Real-ESRGAN-x4plus-loom"
     }
   ],
-  "releases": {}
+  "releases": {
+    "0.3.0": {
+      "unsloth-qwen3-0.6b-loom": {
+        "1691": "https://github.com/loom-fun/loom-skills/issues/1691"
+      },
+      "unsloth-qwen3.5-35b-a3b-loom": {
+        "1690": "https://github.com/loom-fun/loom-skills/issues/1690"
+      }
+    }
+  }
 }
