@@ -1574,6 +1574,25 @@
     },
     {
       "hasStaging": false,
+      "productionSdk": null,
+      "reports": {
+        "0.3.0": {
+          "baselineSdk": "unknown SDK",
+          "deviceMetricChanges": {
+            "radeon-r9700": {},
+            "strix-halo": {}
+          },
+          "gateCount": 2,
+          "metricChanges": {},
+          "newPassing": 0,
+          "oldPassing": 0,
+          "stagingEvidenceOnly": true
+        }
+      },
+      "slug": "granite-vision-5.0-4b-GGUF"
+    },
+    {
+      "hasStaging": false,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/InternScience-Sage-A1.5-loom/blob/bfa32772063c03a549b3452520d3110e0d978f2f/llm_config.json",
         "version": "0.2.0"
@@ -1792,6 +1811,25 @@
         }
       },
       "slug": "thinkingmachines-TML-d24-varloop-research-loom"
+    },
+    {
+      "hasStaging": false,
+      "productionSdk": null,
+      "reports": {
+        "0.3.0": {
+          "baselineSdk": "unknown SDK",
+          "deviceMetricChanges": {
+            "radeon-r9700": {},
+            "strix-halo": {}
+          },
+          "gateCount": 2,
+          "metricChanges": {},
+          "newPassing": 0,
+          "oldPassing": 0,
+          "stagingEvidenceOnly": true
+        }
+      },
+      "slug": "TML-d24-varloop-research-GGUF"
     },
     {
       "hasStaging": false,
@@ -3813,11 +3851,17 @@
       "ggml-org-qwen3.6-27b-loom": {
         "1700": "https://github.com/loom-fun/loom-skills/issues/1700"
       },
+      "granite-vision-5.0-4b-gguf": {
+        "1709": "https://github.com/loom-fun/loom-skills/issues/1709"
+      },
       "sensenova-u1.6-mot-r9700-loom": {
         "1701": "https://github.com/loom-fun/loom-skills/issues/1701"
       },
       "thinkingmachines-tml-d24-varloop-research-loom": {
         "1703": "https://github.com/loom-fun/loom-skills/issues/1703"
+      },
+      "tml-d24-varloop-research-gguf": {
+        "1708": "https://github.com/loom-fun/loom-skills/issues/1708"
       },
       "tongyi-mai-z-image-turbo-loom": {
         "1706": "https://github.com/loom-fun/loom-skills/issues/1706"
