@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Loom: share a model</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=1201">
+  <script src="assets/data-source.js?v=1201"></script>
+  <script src="assets/loom-lib.js?v=1201"></script>
+  <style>
+    /* Camera-ready share card for one model: share.html#<checkpoint>. A fixed 1080×1080 (1:1) canvas, sized so it
+       stays legible when a portrait phone shows it at ~1/3 scale. At 1080×1080 or larger it renders 1:1 for a
+       screenshot; smaller windows scale it down to fit.
+       Highlight colors come only from the loom-skills logo (loom-fun/loom-skills docs/assets/loom-skills.png);
+       purple is the primary. */
+    html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+    .stage { position: absolute; left: 50%; top: 50%; width: 1080px; height: 1080px; transform: translate(-50%, -50%) scale(var(--k, 1)); }
+    .card {
+      --purple: #a078d5; --pink: #ff709f; --green: #a9d78d; --ink: #111016; --ref: #5c5866; --txt: #f1f1f1; --mute: #b4b0bd;
+      box-sizing: border-box; width: 1080px; height: 1080px; padding: 50px 56px 36px;
+      background: var(--ink) radial-gradient(circle at 100% 0, rgba(160, 120, 213, .18), transparent 50%);
+      color: var(--txt); display: flex; flex-direction: column; gap: 36px; overflow: hidden;
+    }
+
+    .c-head h1 { margin: 0; font: 700 62px/1.05 var(--sans); letter-spacing: -0.03em; }
+    .c-head h1 .m { color: var(--purple); }
+
+
+    .legend { display: flex; gap: 30px; font: 600 26px var(--mono); margin-top: 14px; padding-left: 92px; }
+    .legend .q { color: var(--mute); }
+    .legend i { display: inline-block; width: 24px; height: 24px; vertical-align: -3px; margin-right: 10px; border-radius: 4px; }
+    .grp + .grp { margin-top: 26px; }
+    .grp h2 { margin: 0 0 8px; font: 600 32px var(--sans); }
+    .grp h2 small { font: 500 24px var(--mono); color: var(--mute); margin-left: 10px; }
+    .row { display: grid; grid-template-columns: 78px minmax(0, 1fr) 130px; column-gap: 14px; align-items: center; margin-bottom: 12px; }
+    .row .lbl { font: 600 30px var(--mono); }
+    .row .pair { display: flex; flex-direction: column; gap: 6px; }
+    .bar { height: 44px; border-radius: 4px; display: flex; align-items: center; justify-content: flex-end; padding: 0 10px; box-sizing: border-box;
+      font: 700 28px var(--mono); min-width: 110px; white-space: nowrap; }
+    .bar.loom { background: var(--purple); color: var(--ink); }
+    .bar.ref { background: var(--ref); color: var(--txt); font-weight: 600; }
+    .row .x { font: 700 42px var(--mono); text-align: right; color: var(--purple); letter-spacing: -0.03em; }
+    .row .x.lo { color: var(--mute); }
+
+    .lists h3 { margin: 0 0 6px; font: 600 28px var(--sans); }
+    .lists { display: flex; flex-direction: column; gap: 22px; padding-top: 28px; border-top: 2px solid #2c2935; }
+    .lists ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px 26px; }
+    .lists ul.feats { display: grid; justify-content: start; }
+    .lists li { font: 500 24px/1.25 var(--sans); display: flex; gap: 8px; white-space: nowrap; }
+    .lists ul.gates { display: grid; justify-content: start; align-items: baseline; column-gap: 22px; }
+    .gt { font: 500 22px var(--mono); color: var(--mute); }
+    .lists li::before { content: '✓'; color: var(--green); font-weight: 700; }
+    .lists li.fail::before { content: '✗'; color: var(--pink); }
+
+    .card { position: relative; }
+    .card > .wm { margin-top: auto; align-self: flex-end; display: flex; align-items: center; gap: 12px; font: 700 28px var(--mono); color: var(--txt); }
+    .card > .wm img { width: 34px; height: 34px; }
+  </style>
+</head>
+<body>
+  <div class="stage" id="stage">
+    <div class="card" id="card"></div>
+  </div>
+  <script>
+    (() => {
+      const { esc, num, ctx } = LOOM;
+      // The workloads the card shows (a subset, so each bar stays readable on a phone).
+      const SHOW = {
+        prefill: { title: 'Prompt processing', unit: 'tok/s', rows: [['prefill_1k', '1k'], ['prefill_32k', '32k']] },
+        decode: { title: 'Generation', unit: 'tok/s', rows: [['decode_32k', '32k']] },
+      };
+      const FEATURE_LABELS = {
+        tool_calling: 'Tool calling', image_input: 'Vision', thinking: 'Thinking', reasoning_effort: 'Reasoning effort',
+        audio: 'Audio', speculative_decoding: 'Speculative decoding', sampling: 'Sampling', api: 'OpenAI API',
+      };
+      // Gates in two lines: the ones checked against llama.cpp on the same GGUF, then the ones checked against a
+      // reference implementation, the engine itself or the spec (see LOOM.GATES). Key order is display order.
+      const GATE_LINES = [
+        ['Match llama.cpp', { compare: 'Tokens', golden: 'Log-probs', vision: 'Images', agent: 'Tool calls',
+          agent_think_off: 'Tool calls, no thinking', decision: 'Decisions' }],
+        ['Pass', { kernel_tests: 'Kernel tests', consistency: 'Batch consistency', sampling: 'Sampling',
+          spec: 'Speculative decoding', logits: 'Logits readback', over_capacity: 'Context limit' }],
+      ];
+
+      function render() {
+        const id = decodeURIComponent(location.hash.slice(1));
+        const m = LOOM.models.find(x => x.id === id) || LOOM.models[0];
+        const card = document.getElementById('card');
+        if (!m) { card.textContent = 'No model.'; return; }
+
+        const groups = Object.values(SHOW).map(G => {
+          const rows = G.rows.map(([k, label]) => ({ label, p: m.pair(k) })).filter(r => r.p);
+          if (!rows.length) return '';
+          const max = Math.max(...rows.flatMap(r => [r.p.loom, r.p.llamacpp]));
+          const w = v => `${(100 * v / max).toFixed(1)}%`;
+          return `<div class="grp"><h2>${G.title}<small>${G.unit}</small></h2>${rows.map(({ label, p }) => `
+            <div class="row"><span class="lbl">${esc(label)}</span>
+              <div class="pair"><div class="bar loom" style="width:${w(p.loom)}">${num(p.loom)}</div><div class="bar ref" style="width:${w(p.llamacpp)}">${num(p.llamacpp)}</div></div>
+              <span class="x${p.speedup < 1 ? ' lo' : ''}">${p.speedup.toFixed(2)}×</span></div>`).join('')}</div>`;
+        }).join('');
+
+        const feats = Object.entries(m.features).filter(([, v]) => v === 'yes').map(([k]) => k);
+        const featList = [
+          `${ctx(m.serve.context_tokens)} context`,
+          ...(feats.includes('concurrency') ? [`${m.serve.rows} parallel requests`] : []),
+          ...feats.filter(k => FEATURE_LABELS[k]).map(k => FEATURE_LABELS[k]),
+        ];
+        const gateLines = GATE_LINES.map(([title, labels]) => [title, Object.entries(labels)
+          .map(([k, label]) => ({ label, s: m.gates.status[k] })).filter(g => g.s === 'pass' || g.s === 'fail')]).filter(([, gs]) => gs.length);
+        const gateCols = Math.max(...gateLines.map(([, gs]) => gs.length));   // one grid, so the two lines' columns align
+        const featCols = featList.length > 3 ? Math.ceil(featList.length / 2) : featList.length;   // two even rows, no orphan
+        const ref = LOOM.baselineName;
+
+        card.innerHTML = `
+          <header class="c-head">
+            <h1>Run <span class="m">${esc(m.name)}</span> on your ${esc(LOOM.GPU.short)} with Loom!</h1>
+          </header>
+          <div class="chart">
+            ${groups}
+            <div class="legend"><span><i style="background:var(--purple)"></i>Loom</span><span><i style="background:var(--ref)"></i>${esc(ref)}</span><span class="q">${esc(m.quant)} GGUF</span></div>
+          </div>
+          <div class="lists">
+            <section><h3>Features</h3><ul class="feats" style="grid-template-columns:repeat(${featCols}, auto)">${featList.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>
+            <section><h3>Gates</h3><ul class="gates" style="grid-template-columns:repeat(${gateCols + 1}, auto)">${gateLines.map(([title, gs]) =>
+              `<span class="gt">${esc(title)}</span>${gs.map(g => `<li class="${g.s}">${esc(g.label)}</li>`).join('')}${'<span></span>'.repeat(gateCols - gs.length)}`).join('')}</ul></section>
+          </div>
+          <span class="wm"><img src="assets/logo.svg" alt="">loom-fun.dev</span>`;
+        document.title = `Loom: ${m.name}`;
+      }
+
+      // Scale the fixed 1080×1080 card down to fit smaller windows; never up, so a full-size window screenshots 1:1.
+      const fitStage = () => document.getElementById('stage').style.setProperty('--k', Math.min(1, innerWidth / 1080, innerHeight / 1080));
+      addEventListener('resize', fitStage);
+      addEventListener('hashchange', render);
+      document.addEventListener('loom:baseline', render);
+      fitStage();
+      render();
+    })();
+  </script>
+</body>
+</html>
