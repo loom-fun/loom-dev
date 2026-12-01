@@ -16295,7 +16295,7 @@ window.LOOM_DATA = {
    "checkpoint": "Ornith-1.5-122B-Q4_K_M",
    "name": "Ornith-1.5-122B",
    "repo": "loom-fun/bartowski-Ornith-1.5-122B-loom",
-   "revision": "bab1687aca75ebed8d71eb76bfcf5574b18ecd9a",
+   "revision": "f189918e673b6449eb4e09a17646e65a0aaa3505",
    "status": null,
    "license": "mit",
    "service": {
@@ -16324,7 +16324,7 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 106000000000,
+    "memory_bytes": 104000000000,
     "context_tokens": 108544,
     "rows": 4,
     "max_tokens": 4096,
@@ -16334,7 +16334,7 @@ window.LOOM_DATA = {
    },
    "features": {
     "api": "yes",
-    "audio": "n/a",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
     "image_input": "yes",
@@ -16443,73 +16443,73 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "spec_acceptance": {
-      "loom": 0.76,
+      "loom": 0.85,
       "llamacpp": null,
       "speedup": null
      }
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-11-17",
+     "date": "2026-12-01",
      "source": {
       "kind": "devlab",
-      "run": "44088653570",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/44088653570/job/134057765599"
+      "run": "46729639960",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46729639960"
      },
      "metrics": {
       "decode": {
-       "loom": 27.9,
+       "loom": 27.98,
        "llamacpp": 10.2,
        "speedup": 2.74
       },
       "decode_2k": {
-       "loom": 25.5,
+       "loom": 25.43,
        "llamacpp": 10.1,
        "speedup": 2.52
       },
       "decode_32k": {
-       "loom": 19.5,
+       "loom": 19.7,
        "llamacpp": 9.3,
-       "speedup": 2.1
-      },
-      "prefill_1k": {
-       "loom": 777.8,
-       "llamacpp": 398.5,
-       "speedup": 1.95
-      },
-      "prefill_2k": {
-       "loom": 890.0,
-       "llamacpp": 420.0,
        "speedup": 2.12
       },
+      "prefill_1k": {
+       "loom": 789.1,
+       "llamacpp": 398.5,
+       "speedup": 1.98
+      },
+      "prefill_2k": {
+       "loom": 899.4,
+       "llamacpp": 420.0,
+       "speedup": 2.14
+      },
       "prefill_8k": {
-       "loom": 932.9,
+       "loom": 982.8,
        "llamacpp": 426.3,
-       "speedup": 2.19
+       "speedup": 2.31
       },
       "prefill_16k": {
-       "loom": 851.5,
+       "loom": 894.3,
        "llamacpp": 400.4,
-       "speedup": 2.13
+       "speedup": 2.23
       },
       "prefill_32k": {
-       "loom": 756.4,
+       "loom": 791.6,
        "llamacpp": 355.9,
-       "speedup": 2.13
+       "speedup": 2.22
       },
       "streams4": {
-       "loom": 53.8,
+       "loom": 54.099999999999994,
        "llamacpp": 47.9,
-       "speedup": 1.12
+       "speedup": 1.13
       }
      }
     },
-    "programs_sha256": "35c52a2e72e9d46a9d3bb71ef8615b71111acf009677789d7c8177113ce1edd9"
+    "programs_sha256": "61b8f7f33478b02d657db996816faf8bc25f0547b196f9d9f7eda8a26c96e395"
    },
    "gates": {
     "summary": {
-     "pass": 8,
-     "fail": 1,
+     "pass": 131,
+     "fail": 2,
      "unknown": 1,
      "n/a": 1
     },
@@ -16524,7 +16524,131 @@ window.LOOM_DATA = {
      "agent_think_off": "pass",
      "sampling": "pass",
      "decision": "n/a",
-     "logits": "unknown"
+     "logits": "unknown",
+     "build": "pass",
+     "compile": "pass",
+     "context_admit": "pass",
+     "functional:chat": "pass",
+     "functional:image_input": "pass",
+     "functional:tool_calling": "pass",
+     "kernel:attention_bigpool": "pass",
+     "kernel:attention_chain": "pass",
+     "kernel:attention_chain_listed": "pass",
+     "kernel:attention_chain_lv": "pass",
+     "kernel:cov_g_mv_f32_k3072_t4": "pass",
+     "kernel:cov_g_mv_q4_k_k24576_q8_r4": "pass",
+     "kernel:cov_g_mv_q4_k_k24576_t16_q8_r32": "pass",
+     "kernel:cov_g_mv_q4_k_k24576_t4_q8_r4": "pass",
+     "kernel:cov_g_mv_q4_k_k24576_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k3072_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k3072_swiglu_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k3072_swiglu_t16_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k3072_swiglu_t4_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k3072_swiglu_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k3072_t16_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k3072_t4_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k3072_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k4096_q8_r1": "pass",
+     "kernel:cov_g_mv_q4_k_k4096_t16_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k4096_t4_q8_r1": "pass",
+     "kernel:cov_g_mv_q4_k_k4096_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k9216_q8_r4": "pass",
+     "kernel:cov_g_mv_q4_k_k9216_t16_q8_r32": "pass",
+     "kernel:cov_g_mv_q4_k_k9216_t4_q8_r4": "pass",
+     "kernel:cov_g_mv_q4_k_k9216_t8_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k3072_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k3072_t16_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k3072_t4_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k3072_t8_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k9216_q8_r4": "pass",
+     "kernel:cov_g_mv_q6_k_k9216_t16_q8_r32": "pass",
+     "kernel:cov_g_mv_q6_k_k9216_t4_q8_r4": "pass",
+     "kernel:cov_g_mv_q6_k_k9216_t8_q8": "pass",
+     "kernel:cov_g_mv_q8_0_k3072_q8_r1": "pass",
+     "kernel:cov_g_mv_q8_0_k3072_q8_r4": "pass",
+     "kernel:cov_g_mv_q8_0_k3072_t4_q8_r1": "pass",
+     "kernel:cov_g_mv_q8_0_k3072_t4_q8_r4": "pass",
+     "kernel:embed": "pass",
+     "kernel:embed_media": "pass",
+     "kernel:flash_batch_invariant_order": "pass",
+     "kernel:flash_batch_invariant_s0": "pass",
+     "kernel:flash_batch_invariant_s5": "pass",
+     "kernel:flash_batch_invariant_szero": "pass",
+     "kernel:flash_cut_invariant_c48": "pass",
+     "kernel:flash_cut_invariant_c53": "pass",
+     "kernel:flash_cut_invariant_c75": "pass",
+     "kernel:flash_masked_keys_p0": "pass",
+     "kernel:flash_masked_keys_p301": "pass",
+     "kernel:flash_masked_keys_p40": "pass",
+     "kernel:flash_masked_keys_whole": "pass",
+     "kernel:flash_prefill": "pass",
+     "kernel:flash_prefill_rows": "pass",
+     "kernel:flash_prefill_runs": "pass",
+     "kernel:flash_prefill_stale": "pass",
+     "kernel:gdn_chain": "pass",
+     "kernel:gdn_chain_lv": "pass",
+     "kernel:gdn_recurrence_spans": "pass",
+     "kernel:gm_q8_0_st_128": "pass",
+     "kernel:gm_q8_0_st_256": "pass",
+     "kernel:gm_q8_0_st_512": "pass",
+     "kernel:head_argmax": "pass",
+     "kernel:head_spans12": "pass",
+     "kernel:head_spans16": "pass",
+     "kernel:logits_export": "pass",
+     "kernel:moe_chain_0": "pass",
+     "kernel:moe_chain_0_lv": "pass",
+     "kernel:moe_chain_12": "pass",
+     "kernel:moe_chain_39": "pass",
+     "kernel:moe_chain_4": "pass",
+     "kernel:moe_chain_47": "pass",
+     "kernel:moe_chain_9": "pass",
+     "kernel:moe_combine": "pass",
+     "kernel:moe_combine_sorted": "pass",
+     "kernel:moe_gemm_0": "pass",
+     "kernel:moe_gemm_12": "fail",
+     "kernel:moe_gemm_39": "pass",
+     "kernel:moe_gemm_4": "pass",
+     "kernel:moe_gemm_47": "pass",
+     "kernel:moe_gemm_9": "pass",
+     "kernel:moe_prefill_0": "pass",
+     "kernel:moe_prefill_0_lv": "pass",
+     "kernel:moe_prefill_12": "pass",
+     "kernel:moe_prefill_39": "pass",
+     "kernel:moe_prefill_4": "pass",
+     "kernel:moe_prefill_47": "pass",
+     "kernel:moe_prefill_9": "pass",
+     "kernel:moe_route": "pass",
+     "kernel:mv_blk_0_attn_qkv_weight_q8_t1": "pass",
+     "kernel:mv_blk_0_attn_qkv_weight_q8_t16": "pass",
+     "kernel:mv_blk_0_attn_qkv_weight_q8_t4": "pass",
+     "kernel:mv_blk_0_attn_qkv_weight_q8_t8": "pass",
+     "kernel:mv_blk_0_ffn_down_shexp_weight_q8_t1": "pass",
+     "kernel:mv_blk_0_ffn_down_shexp_weight_q8_t16": "pass",
+     "kernel:mv_blk_0_ffn_down_shexp_weight_q8_t4": "pass",
+     "kernel:mv_blk_0_ffn_down_shexp_weight_q8_t8": "pass",
+     "kernel:mv_blk_0_ssm_alpha_weight_t1": "pass",
+     "kernel:mv_blk_0_ssm_alpha_weight_t4": "pass",
+     "kernel:mv_blk_0_ssm_out_weight_q8_t1": "pass",
+     "kernel:mv_blk_0_ssm_out_weight_q8_t16": "pass",
+     "kernel:mv_blk_0_ssm_out_weight_q8_t4": "pass",
+     "kernel:mv_blk_0_ssm_out_weight_q8_t8": "pass",
+     "kernel:pan_plain": "pass",
+     "kernel:pan_plain_lv": "pass",
+     "kernel:post_add_norm_rs": "pass",
+     "kernel:post_add_norm_rs_live": "pass",
+     "kernel:post_add_norm_rs_live_lv": "pass",
+     "kernel:propose_head_q4": "pass",
+     "kernel:qk_rope": "pass",
+     "kernel:row_scale_f16": "pass",
+     "kernel:row_scale_f16_live": "pass",
+     "kernel:row_scale_f16_live_all": "pass",
+     "kernel:row_scale_f16_live_all_lv": "pass",
+     "kernel:row_scale_f16_tiles": "pass",
+     "kernel:spec_accept_mrope": "pass",
+     "kernel:spec_accept_mrope_mixed": "pass",
+     "kernel:spec_rmsnorm": "pass",
+     "kernel:spec_rows": "pass",
+     "kernel:spec_token_info": "pass"
     }
    },
    "primary_device": "strix-halo",
@@ -16540,17 +16664,17 @@ window.LOOM_DATA = {
      "blocks": [
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-122B-loom:chat --materialize=copy --output=Ornith-1.5-122B\nloom-serve --model=Ornith-1.5-122B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-122B-loom:chat --output=Ornith-1.5-122B\nloom-serve --model=Ornith-1.5-122B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n\nOn a stock host (8 MiB memlock) start loom-serve as `systemd-run --user --pty --same-dir -p SystemCallFilter=~io_uring_setup -p SystemCallErrorNumber=ENOSYS loom-serve ...` (no root; IREE falls back to its POSIX proactor), or raise `ulimit -l`.\n\nAMD Radeon AI PRO R9700 (gfx1201, 32 GB): this package does not fit its 32 GB (it needs about 82 GB)."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-122B-loom:chat --materialize=copy --output=Ornith-1.5-122B",
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-122B-loom:chat --output=Ornith-1.5-122B",
      "serve": "loom-serve --model=Ornith-1.5-122B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "bab1687aca75ebed8d71eb76bfcf5574b18ecd9a"
+     "source_revision": "f189918e673b6449eb4e09a17646e65a0aaa3505"
     }
    },
    "shared_request": {
@@ -16563,9 +16687,13 @@ window.LOOM_DATA = {
      {
       "kind": "code",
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ornith-ai/Ornith-1.5-122B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
+     },
+     {
+      "kind": "text",
+      "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): this package does not fit its 32 GB (it needs about 82 GB)."
      }
     ],
-    "source_revision": "bab1687aca75ebed8d71eb76bfcf5574b18ecd9a"
+    "source_revision": "f189918e673b6449eb4e09a17646e65a0aaa3505"
    }
   },
   {
