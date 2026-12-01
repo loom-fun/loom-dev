@@ -13,7 +13,7 @@ window.LOOM_DATA = {
    "short": "Strix Halo",
    "spec": "gfx1151, 128 GB unified memory",
    "preset_suffix": "",
-   "models": 10
+   "models": 11
   },
   {
    "id": "radeon-r9700",
@@ -2990,6 +2990,318 @@ window.LOOM_DATA = {
      }
     ],
     "source_revision": "f1f7d7ca14e78ac308ba5b16ac9df2162214b776"
+   }
+  },
+  {
+   "schema": "loom-summary/1",
+   "checkpoint": "Ornith-1.0-9B-Q4_K_M",
+   "name": "Ornith-1.0-9B",
+   "repo": "loom-fun-staging/unsloth-Ornith-1.0-9B-loom",
+   "revision": "c709066efd1a1b92dfa12a434e8f061e95938879",
+   "status": null,
+   "license": "mit",
+   "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+   },
+   "weights": {
+    "checkpoint": {
+     "repo": "unsloth/Ornith-1.0-9B-GGUF",
+     "file": "Ornith-1.0-9B-Q4_K_M.gguf",
+     "quant": "Q4_K_M",
+     "revision": "a674c5a128bb74049b1bb3619f1355073db5b48c",
+     "sha256": "641675b356a4463677a02a0d703f7b571b39f0b747fbd270b379c848edc29e84",
+     "size": 5701067872
+    },
+    "drafter": null,
+    "projector": {
+     "repo": "unsloth/Ornith-1.0-9B-GGUF",
+     "file": "mmproj-F16.gguf",
+     "quant": "F16"
+    }
+   },
+   "serve": {
+    "device": "amdgpu",
+    "memory_bytes": 20000000000,
+    "context_tokens": 262144,
+    "rows": 4,
+    "max_tokens": 4096,
+    "presets": [
+     "chat",
+     "chat-16gb"
+    ]
+   },
+   "features": {
+    "api": "yes",
+    "audio": "unknown",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "yes",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "n/a",
+    "sampling": "yes",
+    "speculative_decoding": "n/a",
+    "thinking": "yes",
+    "tool_calling": "yes"
+   },
+   "performance": {
+    "baselines": {
+     "vulkan": {
+      "args": "1-stream rows: -ngl 99 -cram 0 -c 36864 -np 1; 4 streams: -ngl 99 -cram 0 -c 147456 -np 4",
+      "name": "llama.cpp",
+      "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
+      "version": "llamacpp-vulkan/b12211",
+      "date": "2026-11-13",
+      "source": {
+       "kind": "devlab",
+       "run": "43376548212",
+       "url": "https://github.com/loom-fun/loom-skills/actions/runs/43376548212/job/131724300499"
+      },
+      "metrics": {
+       "decode": {
+        "llamacpp": 35.4
+       },
+       "decode_2k": {
+        "llamacpp": 35.4
+       },
+       "decode_32k": {
+        "llamacpp": 29.8
+       },
+       "prefill_16k": {
+        "llamacpp": 834.1
+       },
+       "prefill_1k": {
+        "llamacpp": 846.7
+       },
+       "prefill_2k": {
+        "llamacpp": 873.6
+       },
+       "prefill_32k": {
+        "llamacpp": 750.4
+       },
+       "prefill_8k": {
+        "llamacpp": 876.5
+       },
+       "streams4": {
+        "llamacpp": 110.0
+       }
+      }
+     }
+    },
+    "date": null,
+    "llamacpp_build": "b1374",
+    "drafting": {
+     "loom": null,
+     "llamacpp": null
+    },
+    "source": null,
+    "metrics": {
+     "decode": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "decode_2k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "decode_32k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_1k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_2k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_8k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_16k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_32k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "streams4": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "spec_acceptance": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     }
+    },
+    "not_applicable": [
+     "spec_acceptance"
+    ],
+    "devlab": {
+     "date": "2026-12-01",
+     "source": {
+      "kind": "devlab",
+      "run": "46560683264",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46560683264"
+     },
+     "metrics": {
+      "decode": {
+       "loom": 40.14,
+       "llamacpp": 37.2,
+       "speedup": 1.08
+      },
+      "decode_2k": {
+       "loom": 39.37,
+       "llamacpp": 36.6,
+       "speedup": 1.08
+      },
+      "decode_32k": {
+       "loom": 33.43,
+       "llamacpp": 31.0,
+       "speedup": 1.08
+      },
+      "prefill_1k": {
+       "loom": 1698.5,
+       "llamacpp": 1046.1,
+       "speedup": 1.62
+      },
+      "prefill_2k": {
+       "loom": 1713.2,
+       "llamacpp": 1082.6,
+       "speedup": 1.58
+      },
+      "prefill_8k": {
+       "loom": 1735.9,
+       "llamacpp": 1089.5,
+       "speedup": 1.59
+      },
+      "prefill_16k": {
+       "loom": 1657.8,
+       "llamacpp": 1029.7,
+       "speedup": 1.61
+      },
+      "prefill_32k": {
+       "loom": 1510.3,
+       "llamacpp": 915.5,
+       "speedup": 1.65
+      },
+      "streams4": {
+       "loom": 144.75,
+       "llamacpp": 111.0,
+       "speedup": 1.3
+      }
+     }
+    },
+    "programs_sha256": "a42bdf5d21458d36b53d4f397158c442c6d499ff19195a2abb40a74589dec540"
+   },
+   "gates": {
+    "summary": {
+     "pass": 14,
+     "fail": 2,
+     "unknown": 0,
+     "n/a": 2
+    },
+    "status": {
+     "kernel_tests": "fail",
+     "golden": "pass",
+     "compare": "pass",
+     "vision": "pass",
+     "consistency": "pass",
+     "spec": "n/a",
+     "agent": "pass",
+     "agent_think_off": "pass",
+     "sampling": "pass",
+     "decision": "n/a",
+     "logits": "pass",
+     "build": "pass",
+     "compile": "pass",
+     "context_admit": "pass",
+     "functional:chat": "pass",
+     "functional:image_input": "pass",
+     "functional:tool_calling": "pass",
+     "kernel:compile": "fail"
+    }
+   },
+   "primary_device": "strix-halo",
+   "remeasure": null,
+   "devices": {
+    "radeon-r9700": {
+     "state": "not_measured",
+     "required_bytes": null
+    },
+    "gfx1201-16gb": {
+     "state": "not_measured",
+     "required_bytes": null
+    }
+   },
+   "quickstart": {
+    "strix-halo": {
+     "blocks": [
+      {
+       "kind": "text",
+       "text": "Open your GPU and copy its commands."
+      },
+      {
+       "kind": "code",
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/unsloth-Ornith-1.0-9B-loom:chat --output=Ornith-1.0-9B\nloom-serve --model=Ornith-1.0-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+      },
+      {
+       "kind": "text",
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+      }
+     ],
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun-staging/unsloth-Ornith-1.0-9B-loom:chat --output=Ornith-1.0-9B",
+     "serve": "loom-serve --model=Ornith-1.0-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "c709066efd1a1b92dfa12a434e8f061e95938879"
+    },
+    "radeon-r9700": {
+     "blocks": [
+      {
+       "kind": "text",
+       "text": "Open your GPU and copy its commands."
+      },
+      {
+       "kind": "code",
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/unsloth-Ornith-1.0-9B-loom:chat --output=Ornith-1.0-9B\nloom-serve --model=Ornith-1.0-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+      },
+      {
+       "kind": "text",
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+      }
+     ],
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun-staging/unsloth-Ornith-1.0-9B-loom:chat --output=Ornith-1.0-9B",
+     "serve": "loom-serve --model=Ornith-1.0-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "c709066efd1a1b92dfa12a434e8f061e95938879"
+    }
+   },
+   "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "In another terminal (optional thinking is turned off):"
+     },
+     {
+      "kind": "code",
+      "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"deepreinforce-ai/Ornith-1.0-9B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
+     }
+    ],
+    "source_revision": "c709066efd1a1b92dfa12a434e8f061e95938879"
    }
   },
   {
