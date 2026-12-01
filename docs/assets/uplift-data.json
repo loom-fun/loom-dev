@@ -1169,14 +1169,51 @@
     {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/bartowski-Spark-X2.6-4B-loom/blob/d38e0b2578353ca0a7dc999b3c8ee44944ad1753/llm_config.json",
-        "version": "0.2.0"
+        "url": "https://huggingface.co/loom-fun/bartowski-Spark-X2.6-4B-loom/blob/2000b4fa5c92b4b7f36a1f567cafd2829c5780c0/llm_config.json",
+        "version": "0.3.0"
       },
       "reports": {
         "0.3.0": {
           "baselineSdk": "0.2.0",
           "deviceMetricChanges": {
-            "radeon-r9700": {},
+            "radeon-r9700": {
+              "decode": [
+                -1.2688318103235234,
+                -1.2688318103235234
+              ],
+              "decode_2k": [
+                -1.3052770014795234,
+                -1.3052770014795234
+              ],
+              "decode_32k": [
+                -0.0914952945277011,
+                -0.0914952945277011
+              ],
+              "prefill_16k": [
+                0.058466354440106595,
+                0.058466354440106595
+              ],
+              "prefill_1k": [
+                -0.05312445250729228,
+                -0.05312445250729228
+              ],
+              "prefill_2k": [
+                -2.0070721331426542e-14,
+                -2.0070721331426542e-14
+              ],
+              "prefill_32k": [
+                0.018789521228548246,
+                0.018789521228548246
+              ],
+              "prefill_8k": [
+                0.04052426182003493,
+                0.04052426182003493
+              ],
+              "streams4": [
+                -0.1269150575650316,
+                -0.1269150575650316
+              ]
+            },
             "strix-halo": {
               "decode": [
                 -0.43302137169996124,
@@ -1216,48 +1253,47 @@
               ]
             }
           },
-          "gateCount": 110,
+          "gateCount": 218,
           "metricChanges": {
             "decode": [
-              -0.43302137169996124,
+              -1.2688318103235234,
               -0.43302137169996124
             ],
             "decode_2k": [
-              -0.05946187007580206,
+              -1.3052770014795234,
               -0.05946187007580206
             ],
             "decode_32k": [
-              1.3576494427558292,
+              -0.0914952945277011,
               1.3576494427558292
             ],
             "prefill_16k": [
-              0.45080986196442124,
+              0.058466354440106595,
               0.45080986196442124
             ],
             "prefill_1k": [
-              0.5747749701767573,
+              -0.05312445250729228,
               0.5747749701767573
             ],
             "prefill_2k": [
-              0.6688001150623821,
+              -2.0070721331426542e-14,
               0.6688001150623821
             ],
             "prefill_32k": [
-              0.47209497990090254,
+              0.018789521228548246,
               0.47209497990090254
             ],
             "prefill_8k": [
-              0.34373057373752486,
+              0.04052426182003493,
               0.34373057373752486
             ],
             "streams4": [
               -0.6087662337662338,
-              -0.6087662337662338
+              -0.1269150575650316
             ]
           },
-          "newPassing": 108,
-          "oldPassing": 108,
-          "stagingEvidenceOnly": false
+          "newPassing": 216,
+          "oldPassing": 216
         }
       },
       "slug": "bartowski-Spark-X2.6-4B-loom"
@@ -2873,12 +2909,99 @@
       "slug": "lmstudio-community-gemma-4-26B-A4B-it-loom"
     },
     {
-      "hasStaging": false,
+      "hasStaging": true,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/lmstudio-community-Ornith-1.0-35B-loom/blob/70e56c1cc62e13fda963337500228fded6ffdb9d/llm_config.json",
         "version": "0.2.0"
       },
-      "reports": {},
+      "reports": {
+        "0.3.0": {
+          "baselineSdk": "0.2.0",
+          "deviceMetricChanges": {
+            "radeon-r9700": {},
+            "strix-halo": {
+              "decode": [
+                -0.07998933475536897,
+                -0.07998933475536897
+              ],
+              "decode_2k": [
+                -0.3182950456684251,
+                -0.3182950456684251
+              ],
+              "decode_32k": [
+                -2.787087669783028,
+                -2.787087669783028
+              ],
+              "prefill_16k": [
+                1.44011816354162,
+                1.44011816354162
+              ],
+              "prefill_1k": [
+                0.5984907624251767,
+                0.5984907624251767
+              ],
+              "prefill_2k": [
+                1.7986037155366192,
+                1.7986037155366192
+              ],
+              "prefill_32k": [
+                1.3363662212112726,
+                1.3363662212112726
+              ],
+              "prefill_8k": [
+                2.190182698657268,
+                2.190182698657268
+              ],
+              "streams4": [
+                -1.5199311729280216,
+                -1.5199311729280216
+              ]
+            }
+          },
+          "gateCount": 18,
+          "metricChanges": {
+            "decode": [
+              -0.07998933475536897,
+              -0.07998933475536897
+            ],
+            "decode_2k": [
+              -0.3182950456684251,
+              -0.3182950456684251
+            ],
+            "decode_32k": [
+              -2.787087669783028,
+              -2.787087669783028
+            ],
+            "prefill_16k": [
+              1.44011816354162,
+              1.44011816354162
+            ],
+            "prefill_1k": [
+              0.5984907624251767,
+              0.5984907624251767
+            ],
+            "prefill_2k": [
+              1.7986037155366192,
+              1.7986037155366192
+            ],
+            "prefill_32k": [
+              1.3363662212112726,
+              1.3363662212112726
+            ],
+            "prefill_8k": [
+              2.190182698657268,
+              2.190182698657268
+            ],
+            "streams4": [
+              -1.5199311729280216,
+              -1.5199311729280216
+            ]
+          },
+          "newPassing": 14,
+          "oldPassing": 14,
+          "stagingEvidenceOnly": false
+        }
+      },
       "slug": "lmstudio-community-Ornith-1.0-35B-loom"
     },
     {
@@ -5573,9 +5696,6 @@
       "bartowski-minicpm-v-4.7-35b-a3b-loom": {
         "1720": "https://github.com/loom-fun/loom-skills/issues/1720"
       },
-      "bartowski-spark-x2.6-4b-loom": {
-        "1717": "https://github.com/loom-fun/loom-skills/issues/1717"
-      },
       "black-forest-labs-flux.2-klein-4b-loom": {
         "1705": "https://github.com/loom-fun/loom-skills/issues/1705"
       },
@@ -5599,6 +5719,9 @@
       },
       "lmstudio-community-gemma-4-26b-a4b-it-loom": {
         "1716": "https://github.com/loom-fun/loom-skills/issues/1716"
+      },
+      "lmstudio-community-ornith-1.0-35b-loom": {
+        "1725": "https://github.com/loom-fun/loom-skills/issues/1725"
       },
       "sensenova-u1.6-mot-r9700-loom": {
         "1701": "https://github.com/loom-fun/loom-skills/issues/1701"
