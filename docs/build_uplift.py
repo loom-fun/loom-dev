@@ -40,7 +40,7 @@ def models(org):
     for page in pages(f"{HF}/api/models?{params}", paginate=True):
         for model in page:
             files = {item["rfilename"] for item in model.get("siblings", [])}
-            if "model.json" in files or (org == STAGING and "uplift.json" in files):
+            if org == PRODUCTION or "model.json" in files or "uplift.json" in files:
                 packages[model["id"].split("/", 1)[1]] = (model["sha"], files)
     return packages
 

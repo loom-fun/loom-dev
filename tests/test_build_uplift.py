@@ -52,7 +52,7 @@ class BuildUpliftTests(unittest.TestCase):
         with patch.object(uplift, "pages", return_value=iter([releases])):
             self.assertEqual(uplift.latest_sdk(), {"version": "0.10.0", "url": "url/v0.10.0"})
 
-    def test_model_list_includes_packages_and_staging_evidence(self):
+    def test_model_list_includes_full_production_org_and_staging_evidence(self):
         listing = [{
             "id": f"loom-fun/{slug}",
             "sha": "abc123",
@@ -63,7 +63,7 @@ class BuildUpliftTests(unittest.TestCase):
             ("Standalone-GGUF", ["model.gguf"]),
         ]]
         with patch.object(uplift, "pages", side_effect=lambda *args, **kwargs: iter([listing])):
-            self.assertEqual(set(uplift.models(uplift.PRODUCTION)), {"Loom-model"})
+            self.assertEqual(set(uplift.models(uplift.PRODUCTION)), {"Loom-model", "Evidence-only", "Standalone-GGUF"})
             self.assertEqual(set(uplift.models(uplift.STAGING)), {"Loom-model", "Evidence-only"})
 
     def test_open_issue_links_require_exact_package_and_uplift_milestone(self):
