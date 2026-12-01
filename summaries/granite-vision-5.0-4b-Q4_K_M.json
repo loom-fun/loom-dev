@@ -3,7 +3,7 @@
   "checkpoint": "granite-vision-5.0-4b-Q4_K_M",
   "name": "granite-vision-5.0-4b",
   "repo": "loom-fun/ibm-granite-granite-vision-5.0-4b-loom",
-  "revision": "1613d8cb4c32457d1ac524bd9e95e249cd8d6cef",
+  "revision": "e67923e8fc55c9acddac7026b60fd4b032d84eb2",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -50,11 +50,57 @@
     "tool_calling": "yes"
   },
   "performance": {
+    "baselines": {
+      "vulkan": {
+        "args": "-ngl 99 -cram 0 -c 36864 -np 1",
+        "differs": [
+          "KV layout: per-slot caches (the ROCm baseline uses one unified pool)"
+        ],
+        "name": "llama.cpp",
+        "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
+        "version": "llamacpp-vulkan/b12211",
+        "date": "2026-12-01",
+        "source": {
+          "kind": "devlab",
+          "run": "46576290740",
+          "url": "https://github.com/loom-fun/loom-skills/actions/runs/46576290740/job/142399541684"
+        },
+        "metrics": {
+          "decode": {
+            "llamacpp": 86.1
+          },
+          "decode_2k": {
+            "llamacpp": 74.9
+          },
+          "decode_32k": {
+            "llamacpp": 37.3
+          },
+          "prefill_16k": {
+            "llamacpp": 1073.1
+          },
+          "prefill_1k": {
+            "llamacpp": 2043.0
+          },
+          "prefill_2k": {
+            "llamacpp": 1890.9
+          },
+          "prefill_32k": {
+            "llamacpp": 710.5
+          },
+          "prefill_8k": {
+            "llamacpp": 1461.9
+          },
+          "streams4": {
+            "llamacpp": 252.4
+          }
+        }
+      }
+    },
     "date": null,
     "llamacpp_build": "b1393",
     "drafting": {
       "loom": null,
-      "llamacpp": "ngram-simple"
+      "llamacpp": null
     },
     "source": null,
     "metrics": {
@@ -116,54 +162,54 @@
       "date": "2026-12-01",
       "source": {
         "kind": "devlab",
-        "run": "46569156716",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46569156716"
+        "run": "46576290740",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46576290740/job/142399541759"
       },
       "metrics": {
         "decode": {
-          "loom": 90.0,
-          "llamacpp": 65.5,
-          "speedup": 1.37
+          "loom": 90.5,
+          "llamacpp": 80.3,
+          "speedup": 1.13
         },
         "decode_2k": {
-          "loom": 75.6,
-          "llamacpp": 49.7,
-          "speedup": 1.52
+          "loom": 77.9,
+          "llamacpp": 69.1,
+          "speedup": 1.13
         },
         "decode_32k": {
-          "loom": 35.4,
-          "llamacpp": 23.5,
-          "speedup": 1.51
+          "loom": 35.8,
+          "llamacpp": 23.9,
+          "speedup": 1.5
         },
         "prefill_1k": {
-          "loom": 3260.3,
-          "llamacpp": 1761.6,
-          "speedup": 1.85
+          "loom": 3553.5,
+          "llamacpp": 2191.3,
+          "speedup": 1.62
         },
         "prefill_2k": {
-          "loom": 3350.2,
-          "llamacpp": 1486.6,
-          "speedup": 2.25
+          "loom": 3573.9,
+          "llamacpp": 2129.5,
+          "speedup": 1.68
         },
         "prefill_8k": {
-          "loom": 2860.2,
-          "llamacpp": 1287.9,
-          "speedup": 2.22
+          "loom": 3104.7,
+          "llamacpp": 1781.2,
+          "speedup": 1.74
         },
         "prefill_16k": {
-          "loom": 2283.7,
-          "llamacpp": 863.4,
-          "speedup": 2.65
+          "loom": 2395.7,
+          "llamacpp": 1392.9,
+          "speedup": 1.72
         },
         "prefill_32k": {
-          "loom": 1619.0,
-          "llamacpp": 552.6,
-          "speedup": 2.93
+          "loom": 1691.7,
+          "llamacpp": 944.2,
+          "speedup": 1.79
         },
         "streams4": {
-          "loom": 304.5,
-          "llamacpp": 151.7,
-          "speedup": 2.01
+          "loom": 305.8,
+          "llamacpp": 241.2,
+          "speedup": 1.27
         }
       }
     },
@@ -208,7 +254,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ibm-granite-granite-vision-5.0-4b-loom:chat --materialize=copy --output=granite-vision-5.0-4b",
       "serve": "loom-serve --model=granite-vision-5.0-4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-      "source_revision": "1613d8cb4c32457d1ac524bd9e95e249cd8d6cef"
+      "source_revision": "e67923e8fc55c9acddac7026b60fd4b032d84eb2"
     }
   },
   "shared_request": {
@@ -223,6 +269,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ibm-granite/granite-vision-5.0-4b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "1613d8cb4c32457d1ac524bd9e95e249cd8d6cef"
+    "source_revision": "e67923e8fc55c9acddac7026b60fd4b032d84eb2"
   }
 }
