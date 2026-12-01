@@ -8,6 +8,7 @@ window.LOOM_DATA = {
   "InternScience": "https://cdn-avatars.huggingface.co/v1/production/uploads/65f2a4198404ac0e4c0f175f/XIPU4aCPBogXSrj6NrfLk.png",
   "jdopensource": "https://cdn-avatars.huggingface.co/v1/production/uploads/68c0e2ab44ea28a974e3074b/g-4gTubd16qUtwmGZ0n4h.png",
   "lmstudio-community": "https://cdn-avatars.huggingface.co/v1/production/uploads/64445e5f1bc692d87b27e183/Quwh3tlKXa1y7aduVfxZi.png",
+  "loom-fun": "https://www.gravatar.com/avatar/e9483ce11dc85f5f8a5fcac409eef797?d=retro&size=100",
   "nvidia": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png",
   "rippertnt": "https://huggingface.co/avatars/5ae2752145714e78a5dd15f0060f1800.svg",
   "unsloth": "https://cdn-avatars.huggingface.co/v1/production/uploads/62ecdc18b72a69615d6bd857/E4lkPz1TZNLzIFr_dR273.png",
@@ -20,7 +21,7 @@ window.LOOM_DATA = {
    "short": "Strix Halo",
    "spec": "gfx1151, 128 GB unified memory",
    "preset_suffix": "",
-   "models": 57
+   "models": 58
   },
   {
    "id": "radeon-r9700",
@@ -6113,6 +6114,234 @@ window.LOOM_DATA = {
      }
     ],
     "source_revision": "17eaf6ad130f6849a511101a161043bedae2f185"
+   }
+  },
+  {
+   "schema": "loom-summary/1",
+   "checkpoint": "granite-vision-5.0-4b-Q4_K_M",
+   "name": "granite-vision-5.0-4b",
+   "repo": "loom-fun/ibm-granite-granite-vision-5.0-4b-loom",
+   "revision": "1613d8cb4c32457d1ac524bd9e95e249cd8d6cef",
+   "status": null,
+   "license": "apache-2.0",
+   "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+   },
+   "weights": {
+    "checkpoint": {
+     "repo": "loom-fun/granite-vision-5.0-4b-GGUF",
+     "file": "granite-vision-5.0-4b-Q4_K_M.gguf",
+     "quant": "Q4_K_M",
+     "revision": "6b70f60a5a8666630cdb285e6a878d9d2b3f6d4a",
+     "sha256": "4e5f315f4e3d0618429f22b3e8806a6b952a46061dda4195317ba2aed887172b",
+     "size": 2099508800
+    },
+    "drafter": null,
+    "projector": {
+     "repo": "loom-fun/granite-vision-5.0-4b-GGUF",
+     "file": "mmproj-granite-vision-5.0-4b-F16.gguf",
+     "quant": "F16"
+    }
+   },
+   "serve": {
+    "device": "amdgpu",
+    "memory_bytes": 23000000000,
+    "context_tokens": 131072,
+    "rows": 4,
+    "max_tokens": 4096,
+    "presets": [
+     "chat"
+    ]
+   },
+   "features": {
+    "api": "yes",
+    "audio": "n/a",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "yes",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "n/a",
+    "sampling": "yes",
+    "speculative_decoding": "n/a",
+    "thinking": "n/a",
+    "tool_calling": "yes"
+   },
+   "performance": {
+    "date": null,
+    "llamacpp_build": "b1393",
+    "drafting": {
+     "loom": null,
+     "llamacpp": "ngram-simple"
+    },
+    "source": null,
+    "metrics": {
+     "decode": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "decode_2k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "decode_32k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_1k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_2k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_8k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_16k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_32k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "streams4": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "spec_acceptance": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     }
+    },
+    "not_applicable": [
+     "spec_acceptance"
+    ],
+    "devlab": {
+     "date": "2026-12-01",
+     "source": {
+      "kind": "devlab",
+      "run": "46569156716",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46569156716"
+     },
+     "metrics": {
+      "decode": {
+       "loom": 90.0,
+       "llamacpp": 65.5,
+       "speedup": 1.37
+      },
+      "decode_2k": {
+       "loom": 75.6,
+       "llamacpp": 49.7,
+       "speedup": 1.52
+      },
+      "decode_32k": {
+       "loom": 35.4,
+       "llamacpp": 23.5,
+       "speedup": 1.51
+      },
+      "prefill_1k": {
+       "loom": 3260.3,
+       "llamacpp": 1761.6,
+       "speedup": 1.85
+      },
+      "prefill_2k": {
+       "loom": 3350.2,
+       "llamacpp": 1486.6,
+       "speedup": 2.25
+      },
+      "prefill_8k": {
+       "loom": 2860.2,
+       "llamacpp": 1287.9,
+       "speedup": 2.22
+      },
+      "prefill_16k": {
+       "loom": 2283.7,
+       "llamacpp": 863.4,
+       "speedup": 2.65
+      },
+      "prefill_32k": {
+       "loom": 1619.0,
+       "llamacpp": 552.6,
+       "speedup": 2.93
+      },
+      "streams4": {
+       "loom": 304.5,
+       "llamacpp": 151.7,
+       "speedup": 2.01
+      }
+     }
+    },
+    "programs_sha256": "1712db52c99cea205319f79323696e450fffa5e4352133546c5cbaf88ac1d20e"
+   },
+   "gates": {
+    "summary": {
+     "pass": 7,
+     "fail": 0,
+     "unknown": 1,
+     "n/a": 3
+    },
+    "status": {
+     "kernel_tests": "pass",
+     "golden": "pass",
+     "compare": "pass",
+     "vision": "pass",
+     "consistency": "pass",
+     "spec": "n/a",
+     "agent": "pass",
+     "agent_think_off": "n/a",
+     "sampling": "pass",
+     "decision": "n/a",
+     "logits": "unknown"
+    }
+   },
+   "primary_device": "strix-halo",
+   "remeasure": null,
+   "devices": {},
+   "quickstart": {
+    "strix-halo": {
+     "blocks": [
+      {
+       "kind": "code",
+       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/ibm-granite-granite-vision-5.0-4b-loom:chat --materialize=copy --output=granite-vision-5.0-4b\nloom-serve --model=granite-vision-5.0-4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+      },
+      {
+       "kind": "text",
+       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+      }
+     ],
+     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/ibm-granite-granite-vision-5.0-4b-loom:chat --materialize=copy --output=granite-vision-5.0-4b",
+     "serve": "loom-serve --model=granite-vision-5.0-4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
+     "source_revision": "1613d8cb4c32457d1ac524bd9e95e249cd8d6cef"
+    }
+   },
+   "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "In another terminal:"
+     },
+     {
+      "kind": "code",
+      "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ibm-granite/granite-vision-5.0-4b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+     }
+    ],
+    "source_revision": "1613d8cb4c32457d1ac524bd9e95e249cd8d6cef"
    }
   },
   {
