@@ -39,7 +39,6 @@ jobs:
           python summarize_info.py --skip-unusable --org loom-fun-staging --out summaries-staging
 
       - name: Refresh SDK uplift dashboard
-        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python docs/build_uplift.py

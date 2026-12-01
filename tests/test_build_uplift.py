@@ -6,6 +6,16 @@ from docs import build_uplift as uplift
 
 
 class BuildUpliftTests(unittest.TestCase):
+    def test_unknown_baseline_is_only_valid_for_report_only_failures(self):
+        repo = "loom-fun/example"
+        record = {"schema": 1, "baseline_repo": repo, "baseline_sdk": None, "candidate_sdk": "0.3.0",
+                  "verdict": "fail", "candidate_available": False, "gates": {}, "metrics": {}}
+        version, report = uplift.summarize_record(record, repo)
+        self.assertEqual((version, report["baselineSdk"]), ("0.3.0", "unknown SDK"))
+        for changes in ({"verdict": "pass"}, {"candidate_available": True}, {"baseline_sdk": "broken"}):
+            with self.assertRaisesRegex(ValueError, "Invalid uplift record"):
+                uplift.summarize_record({**record, **changes}, repo)
+
     def test_production_sdk_uses_head_config_or_catalog_and_preserves_prerelease(self):
         package = ("head-commit", {"llm_config.json", "catalog.json", "README.md"})
         with patch.object(uplift, "pages", return_value=iter([{"sdk": {"hrx_loom": "0.3.0rc1"}}])) as pages:

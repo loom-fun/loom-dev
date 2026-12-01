@@ -131,7 +131,12 @@ def metric_ranges(metrics):
 def summarize_record(record, production_repo):
     candidate = SDK.fullmatch(record.get("candidate_sdk") or "")
     baseline = PIN.fullmatch(record.get("baseline_sdk") or "")
-    if record.get("schema") != 1 or not candidate or not baseline or record.get("baseline_repo") != production_repo:
+    unknown_baseline = (
+        "baseline_sdk" in record and record["baseline_sdk"] is None
+        and record.get("verdict") == "fail" and record.get("candidate_available") is False
+    )
+    if (record.get("schema") != 1 or not candidate or (not baseline and not unknown_baseline)
+            or record.get("baseline_repo") != production_repo):
         raise ValueError(f"Invalid uplift record for {production_repo}")
     device_changes = {
         device: metric_ranges(result["metrics"])
@@ -149,7 +154,7 @@ def summarize_record(record, production_repo):
     gates = list(record["gates"].values())
     # Missing and skipped runs do not count as passing. Keep their total visible.
     return candidate[1], {
-        "baselineSdk": baseline[1],
+        "baselineSdk": baseline[1] if baseline else "unknown SDK",
         "metricChanges": changes,
         "deviceMetricChanges": device_changes,
         "oldPassing": sum(gate.get("old") == "pass" for gate in gates),
