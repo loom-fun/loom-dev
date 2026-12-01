@@ -3051,7 +3051,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-4-31B-it-Q4_K_M",
    "name": "gemma-4-31B-it",
    "repo": "loom-fun/unsloth-gemma-4-31B-it-loom",
-   "revision": "568071f2fbee4b39c45d10ed9ea2453d5eec7137",
+   "revision": "52c690603ef728754ba8d9ebf972f08dfbb5a64a",
    "status": null,
    "license": "mit",
    "service": {
@@ -3076,7 +3076,7 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 80000000000,
+    "memory_bytes": 78000000000,
     "context_tokens": 53248,
     "rows": 4,
     "max_tokens": 4096,
@@ -3087,10 +3087,10 @@ window.LOOM_DATA = {
    },
    "features": {
     "api": "yes",
-    "audio": "no",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
-    "image_input": "no",
+    "image_input": "unknown",
     "max_output_tokens": "yes",
     "reasoning_effort": "n/a",
     "sampling": "yes",
@@ -3196,59 +3196,59 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "spec_acceptance": {
-      "loom": 0.48,
+      "loom": 0.7,
       "llamacpp": null,
       "speedup": null
      }
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-11-17",
+     "date": "2026-12-01",
      "source": {
       "kind": "devlab",
-      "run": "44088715568",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/44088715568/job/134058001826"
+      "run": "46562391941",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46562391941"
      },
      "metrics": {
       "decode": {
-       "loom": 24.2,
+       "loom": 24.17,
        "llamacpp": 16.1,
        "speedup": 1.5
       },
       "decode_2k": {
-       "loom": 18.3,
+       "loom": 19.08,
        "llamacpp": 12.6,
-       "speedup": 1.45
-      },
-      "decode_32k": {
-       "loom": 14.4,
-       "llamacpp": 8.9,
-       "speedup": 1.62
-      },
-      "prefill_1k": {
-       "loom": 393.0,
-       "llamacpp": 266.5,
-       "speedup": 1.47
-      },
-      "prefill_2k": {
-       "loom": 413.7,
-       "llamacpp": 274.4,
        "speedup": 1.51
       },
-      "prefill_8k": {
-       "loom": 389.6,
-       "llamacpp": 267.1,
-       "speedup": 1.46
+      "decode_32k": {
+       "loom": 14.28,
+       "llamacpp": 8.9,
+       "speedup": 1.6
       },
-      "prefill_16k": {
-       "loom": 364.5,
-       "llamacpp": 238.2,
+      "prefill_1k": {
+       "loom": 398.1,
+       "llamacpp": 266.5,
+       "speedup": 1.49
+      },
+      "prefill_2k": {
+       "loom": 420.3,
+       "llamacpp": 274.4,
        "speedup": 1.53
       },
+      "prefill_8k": {
+       "loom": 394.0,
+       "llamacpp": 267.1,
+       "speedup": 1.48
+      },
+      "prefill_16k": {
+       "loom": 367.1,
+       "llamacpp": 238.2,
+       "speedup": 1.54
+      },
       "prefill_32k": {
-       "loom": 314.7,
+       "loom": 318.1,
        "llamacpp": 195.2,
-       "speedup": 1.61
+       "speedup": 1.63
       },
       "streams4": {
        "loom": 43.1,
@@ -3257,13 +3257,13 @@ window.LOOM_DATA = {
       }
      }
     },
-    "programs_sha256": "a94d2a3e23c431b279124494629062db61f93917fd23e80deb2cc2037aef0f73"
+    "programs_sha256": "efc78f8e0ccc56f388ce38de159c6f8c4afba630d8915bd3245dcb548ed845cf"
    },
    "gates": {
     "summary": {
-     "pass": 8,
+     "pass": 107,
      "fail": 0,
-     "unknown": 1,
+     "unknown": 0,
      "n/a": 2
     },
     "status": {
@@ -3277,7 +3277,105 @@ window.LOOM_DATA = {
      "agent_think_off": "pass",
      "sampling": "pass",
      "decision": "n/a",
-     "logits": "unknown"
+     "logits": "pass",
+     "build": "pass",
+     "compile": "pass",
+     "context_admit": "pass",
+     "functional:chat": "pass",
+     "functional:tool_calling": "pass",
+     "kernel:attention_chain_d256": "pass",
+     "kernel:attention_chain_d256_listed": "pass",
+     "kernel:attention_chain_d256_lv": "pass",
+     "kernel:attention_chain_d512": "pass",
+     "kernel:attention_chain_d512_listed": "pass",
+     "kernel:attention_chain_d512_lv": "pass",
+     "kernel:cov_g_mv_q4_k_k10752_q8_r8": "pass",
+     "kernel:cov_g_mv_q4_k_k10752_t16_q8_r32": "pass",
+     "kernel:cov_g_mv_q4_k_k10752_t4_q8_r8": "pass",
+     "kernel:cov_g_mv_q4_k_k10752_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k32256_q8_r8": "pass",
+     "kernel:cov_g_mv_q4_k_k32256_t4_q8_r8": "pass",
+     "kernel:cov_g_mv_q4_k_k32256_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_q8_r1": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_q8_r4": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_swiglu_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_swiglu_t16_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_swiglu_t4_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_swiglu_t4_q8_r4": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_t4_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_t4_q8_r1": "pass",
+     "kernel:cov_g_mv_q4_k_k5376_t4_q8_r4": "pass",
+     "kernel:cov_g_mv_q6_k_k10752_q8_r8": "pass",
+     "kernel:cov_g_mv_q6_k_k10752_t16_q8_r32": "pass",
+     "kernel:cov_g_mv_q6_k_k10752_t4_q8_r8": "pass",
+     "kernel:cov_g_mv_q6_k_k10752_t8_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k5376_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k5376_t4_q8": "pass",
+     "kernel:embed": "pass",
+     "kernel:flash_prefill_d512": "pass",
+     "kernel:flash_prefill_d512_negcontrol": "pass",
+     "kernel:flash_prefill_rows_d512": "pass",
+     "kernel:flash_prefill_rows_swa": "pass",
+     "kernel:flash_prefill_swa": "pass",
+     "kernel:flash_prefill_window_swa": "pass",
+     "kernel:gm_q4_k_st_128": "pass",
+     "kernel:gm_q4_k_st_256": "pass",
+     "kernel:gm_q4_k_st_512": "pass",
+     "kernel:gm_q4_k_sw_128": "pass",
+     "kernel:gm_q4_k_sw_256": "pass",
+     "kernel:gm_q4_k_sw_512": "pass",
+     "kernel:gm_q6_k_st_128": "pass",
+     "kernel:gm_q6_k_st_256": "pass",
+     "kernel:gm_q6_k_st_512": "pass",
+     "kernel:head_argmax": "pass",
+     "kernel:head_spans12": "pass",
+     "kernel:head_spans16": "pass",
+     "kernel:logits_export": "pass",
+     "kernel:mv_blk_0_attn_output_weight_q8_t1": "pass",
+     "kernel:mv_blk_0_attn_output_weight_q8_t16": "pass",
+     "kernel:mv_blk_0_attn_output_weight_q8_t4": "pass",
+     "kernel:mv_blk_0_attn_output_weight_q8_t8": "pass",
+     "kernel:mv_blk_0_attn_q_weight_q8_t1": "pass",
+     "kernel:mv_blk_0_attn_q_weight_q8_t16": "pass",
+     "kernel:mv_blk_0_attn_q_weight_q8_t4": "pass",
+     "kernel:mv_blk_0_attn_q_weight_q8_t8": "pass",
+     "kernel:mv_blk_0_attn_v_weight_q8_t1": "pass",
+     "kernel:mv_blk_0_attn_v_weight_q8_t16": "pass",
+     "kernel:mv_blk_0_attn_v_weight_q8_t4": "pass",
+     "kernel:mv_blk_0_attn_v_weight_q8_t8": "pass",
+     "kernel:mv_blk_0_ffn_down_weight_q8_t1": "pass",
+     "kernel:mv_blk_0_ffn_down_weight_q8_t16": "pass",
+     "kernel:mv_blk_0_ffn_down_weight_q8_t4": "pass",
+     "kernel:mv_blk_0_ffn_down_weight_q8_t8": "pass",
+     "kernel:mv_blk_5_attn_output_weight_q8_t1": "pass",
+     "kernel:mv_blk_5_attn_output_weight_q8_t16": "pass",
+     "kernel:mv_blk_5_attn_output_weight_q8_t4": "pass",
+     "kernel:mv_blk_5_attn_output_weight_q8_t8": "pass",
+     "kernel:mv_blk_7_ffn_down_weight_q8_t1": "pass",
+     "kernel:mv_blk_7_ffn_down_weight_q8_t16": "pass",
+     "kernel:mv_blk_7_ffn_down_weight_q8_t4": "pass",
+     "kernel:mv_blk_7_ffn_down_weight_q8_t8": "pass",
+     "kernel:mvsw_ref_t1": "pass",
+     "kernel:mvsw_same_t16": "pass",
+     "kernel:mvsw_same_t8": "pass",
+     "kernel:pan_plain": "pass",
+     "kernel:pan_s": "pass",
+     "kernel:pan_s_lv": "pass",
+     "kernel:post_add_norm_rs": "pass",
+     "kernel:post_add_norm_rs_live": "pass",
+     "kernel:post_add_norm_rs_live_lv": "pass",
+     "kernel:qk_rope_d256": "pass",
+     "kernel:qk_rope_d512": "pass",
+     "kernel:row_scale_f16": "pass",
+     "kernel:row_scale_f16_live": "pass",
+     "kernel:row_scale_f16_live_all": "pass",
+     "kernel:row_scale_f16_live_all_lv": "pass",
+     "kernel:spec_accept": "pass",
+     "kernel:spec_accept_mixed": "pass",
+     "kernel:spec_rmsnorm": "pass",
+     "kernel:spec_rows": "pass",
+     "kernel:spec_token_info": "pass"
     }
    },
    "primary_device": "strix-halo",
@@ -3287,7 +3385,7 @@ window.LOOM_DATA = {
      "state": null,
      "remeasure": null,
      "memory_bytes": 34000000000,
-     "context_tokens": 8192,
+     "context_tokens": 53248,
      "performance": {
       "baselines": {
        "vulkan": {
@@ -3386,29 +3484,29 @@ window.LOOM_DATA = {
         "speedup": null
        },
        "spec_acceptance": {
-        "loom": 0.48,
+        "loom": 0.7,
         "llamacpp": null,
         "speedup": null
        }
       },
       "not_applicable": [],
       "devlab": {
-       "date": "2026-11-17",
+       "date": "2026-12-01",
        "source": {
         "kind": "devlab",
-        "run": "43993264125",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/43993264125/job/133738991652"
+        "run": "46562391941",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46562391941"
        },
        "metrics": {
         "decode": {
-         "loom": 63.7,
+         "loom": 62.73,
          "llamacpp": 43.2,
-         "speedup": 1.47
+         "speedup": 1.45
         },
         "decode_2k": {
-         "loom": 46.4,
+         "loom": 47.2,
          "llamacpp": 34.6,
-         "speedup": 1.34
+         "speedup": 1.36
         },
         "decode_32k": {
          "loom": null,
@@ -3416,14 +3514,14 @@ window.LOOM_DATA = {
          "speedup": null
         },
         "prefill_1k": {
-         "loom": 1359.4,
+         "loom": 1330.5,
          "llamacpp": 783.2,
-         "speedup": 1.74
+         "speedup": 1.7
         },
         "prefill_2k": {
-         "loom": 1436.9,
+         "loom": 1401.8,
          "llamacpp": 835.0,
-         "speedup": 1.72
+         "speedup": 1.68
         },
         "prefill_8k": {
          "loom": null,
@@ -3441,19 +3539,19 @@ window.LOOM_DATA = {
          "speedup": null
         },
         "streams4": {
-         "loom": 110.0,
+         "loom": 108.95,
          "llamacpp": 75.1,
-         "speedup": 1.46
+         "speedup": 1.45
         }
        }
       },
-      "programs_sha256": "a94d2a3e23c431b279124494629062db61f93917fd23e80deb2cc2037aef0f73"
+      "programs_sha256": "efc78f8e0ccc56f388ce38de159c6f8c4afba630d8915bd3245dcb548ed845cf"
      },
      "gates": {
       "summary": {
-       "pass": 8,
+       "pass": 107,
        "fail": 0,
-       "unknown": 1,
+       "unknown": 0,
        "n/a": 2
       },
       "status": {
@@ -3467,7 +3565,105 @@ window.LOOM_DATA = {
        "agent_think_off": "pass",
        "sampling": "pass",
        "decision": "n/a",
-       "logits": "unknown"
+       "logits": "pass",
+       "build": "pass",
+       "compile": "pass",
+       "context_admit": "pass",
+       "functional:chat": "pass",
+       "functional:tool_calling": "pass",
+       "kernel:attention_chain_d256": "pass",
+       "kernel:attention_chain_d256_listed": "pass",
+       "kernel:attention_chain_d256_lv": "pass",
+       "kernel:attention_chain_d512": "pass",
+       "kernel:attention_chain_d512_listed": "pass",
+       "kernel:attention_chain_d512_lv": "pass",
+       "kernel:cov_g_mv_q4_k_k10752_q8_r8": "pass",
+       "kernel:cov_g_mv_q4_k_k10752_t16_q8_r32": "pass",
+       "kernel:cov_g_mv_q4_k_k10752_t4_q8_r8": "pass",
+       "kernel:cov_g_mv_q4_k_k10752_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k32256_q8_r8": "pass",
+       "kernel:cov_g_mv_q4_k_k32256_t4_q8_r8": "pass",
+       "kernel:cov_g_mv_q4_k_k32256_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_q8_r4": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_swiglu_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_swiglu_t16_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_swiglu_t4_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_swiglu_t4_q8_r4": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_t4_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_t4_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k5376_t4_q8_r4": "pass",
+       "kernel:cov_g_mv_q6_k_k10752_q8_r8": "pass",
+       "kernel:cov_g_mv_q6_k_k10752_t16_q8_r32": "pass",
+       "kernel:cov_g_mv_q6_k_k10752_t4_q8_r8": "pass",
+       "kernel:cov_g_mv_q6_k_k10752_t8_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k5376_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k5376_t4_q8": "pass",
+       "kernel:embed": "pass",
+       "kernel:flash_prefill_d512": "pass",
+       "kernel:flash_prefill_d512_negcontrol": "pass",
+       "kernel:flash_prefill_rows_d512": "pass",
+       "kernel:flash_prefill_rows_swa": "pass",
+       "kernel:flash_prefill_swa": "pass",
+       "kernel:flash_prefill_window_swa": "pass",
+       "kernel:gm_q4_k_st_128": "pass",
+       "kernel:gm_q4_k_st_256": "pass",
+       "kernel:gm_q4_k_st_512": "pass",
+       "kernel:gm_q4_k_sw_128": "pass",
+       "kernel:gm_q4_k_sw_256": "pass",
+       "kernel:gm_q4_k_sw_512": "pass",
+       "kernel:gm_q6_k_st_128": "pass",
+       "kernel:gm_q6_k_st_256": "pass",
+       "kernel:gm_q6_k_st_512": "pass",
+       "kernel:head_argmax": "pass",
+       "kernel:head_spans12": "pass",
+       "kernel:head_spans16": "pass",
+       "kernel:logits_export": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t1": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t16": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t4": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t8": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t1": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t16": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t4": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t8": "pass",
+       "kernel:mv_blk_0_attn_v_weight_q8_t1": "pass",
+       "kernel:mv_blk_0_attn_v_weight_q8_t16": "pass",
+       "kernel:mv_blk_0_attn_v_weight_q8_t4": "pass",
+       "kernel:mv_blk_0_attn_v_weight_q8_t8": "pass",
+       "kernel:mv_blk_0_ffn_down_weight_q8_t1": "pass",
+       "kernel:mv_blk_0_ffn_down_weight_q8_t16": "pass",
+       "kernel:mv_blk_0_ffn_down_weight_q8_t4": "pass",
+       "kernel:mv_blk_0_ffn_down_weight_q8_t8": "pass",
+       "kernel:mv_blk_5_attn_output_weight_q8_t1": "pass",
+       "kernel:mv_blk_5_attn_output_weight_q8_t16": "pass",
+       "kernel:mv_blk_5_attn_output_weight_q8_t4": "pass",
+       "kernel:mv_blk_5_attn_output_weight_q8_t8": "pass",
+       "kernel:mv_blk_7_ffn_down_weight_q8_t1": "pass",
+       "kernel:mv_blk_7_ffn_down_weight_q8_t16": "pass",
+       "kernel:mv_blk_7_ffn_down_weight_q8_t4": "pass",
+       "kernel:mv_blk_7_ffn_down_weight_q8_t8": "pass",
+       "kernel:mvsw_ref_t1": "pass",
+       "kernel:mvsw_same_t16": "pass",
+       "kernel:mvsw_same_t8": "pass",
+       "kernel:pan_plain": "pass",
+       "kernel:pan_s": "pass",
+       "kernel:pan_s_lv": "pass",
+       "kernel:post_add_norm_rs": "pass",
+       "kernel:post_add_norm_rs_live": "pass",
+       "kernel:post_add_norm_rs_live_lv": "pass",
+       "kernel:qk_rope_d256": "pass",
+       "kernel:qk_rope_d512": "pass",
+       "kernel:row_scale_f16": "pass",
+       "kernel:row_scale_f16_live": "pass",
+       "kernel:row_scale_f16_live_all": "pass",
+       "kernel:row_scale_f16_live_all_lv": "pass",
+       "kernel:spec_accept": "pass",
+       "kernel:spec_accept_mixed": "pass",
+       "kernel:spec_rmsnorm": "pass",
+       "kernel:spec_rows": "pass",
+       "kernel:spec_token_info": "pass"
       }
      }
     }
@@ -3481,17 +3677,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat --materialize=copy --output=gemma-4-31B-it\nloom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat --output=gemma-4-31B-it\nloom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat --materialize=copy --output=gemma-4-31B-it",
-     "serve": "loom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "568071f2fbee4b39c45d10ed9ea2453d5eec7137"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat --output=gemma-4-31B-it",
+     "serve": "loom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "52c690603ef728754ba8d9ebf972f08dfbb5a64a"
     },
     "radeon-r9700": {
      "blocks": [
@@ -3501,17 +3697,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat-r9700 --materialize=copy --output=gemma-4-31B-it\nloom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat-r9700 --output=gemma-4-31B-it\nloom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it.\n\nOn this GPU, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 8,192 tokens per request (its native context is 262,144)."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat-r9700 --materialize=copy --output=gemma-4-31B-it",
-     "serve": "loom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "568071f2fbee4b39c45d10ed9ea2453d5eec7137"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat-r9700 --output=gemma-4-31B-it",
+     "serve": "loom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "52c690603ef728754ba8d9ebf972f08dfbb5a64a"
     }
    },
    "shared_request": {
@@ -3526,7 +3722,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-31B-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "568071f2fbee4b39c45d10ed9ea2453d5eec7137"
+    "source_revision": "52c690603ef728754ba8d9ebf972f08dfbb5a64a"
    }
   },
   {
