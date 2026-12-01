@@ -14868,7 +14868,7 @@ window.LOOM_DATA = {
    "checkpoint": "Ornith-1.0-35B-Q4_K_M",
    "name": "Ornith-1.0-35B",
    "repo": "loom-fun/lmstudio-community-Ornith-1.0-35B-loom",
-   "revision": "70e56c1cc62e13fda963337500228fded6ffdb9d",
+   "revision": "4d53e87747a10d7ef6c7adc0858e6d30e54989b8",
    "status": null,
    "license": "mit",
    "service": {
@@ -14893,7 +14893,7 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 36000000000,
+    "memory_bytes": 35000000000,
     "context_tokens": 262144,
     "rows": 4,
     "max_tokens": 4096,
@@ -14904,7 +14904,7 @@ window.LOOM_DATA = {
    },
    "features": {
     "api": "yes",
-    "audio": "n/a",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
     "image_input": "yes",
@@ -15022,71 +15022,71 @@ window.LOOM_DATA = {
      "spec_acceptance"
     ],
     "devlab": {
-     "date": "2026-11-17",
+     "date": "2026-12-01",
      "source": {
       "kind": "devlab",
-      "run": "44088689861",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/44088689861/job/134057909898"
+      "run": "46580269502",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46580269502"
      },
      "metrics": {
       "decode": {
-       "loom": 75.1,
+       "loom": 74.97,
        "llamacpp": 65.7,
        "speedup": 1.14
       },
       "decode_2k": {
-       "loom": 72.1,
+       "loom": 71.91,
        "llamacpp": 64.3,
        "speedup": 1.12
       },
       "decode_32k": {
-       "loom": 56.7,
+       "loom": 54.67,
        "llamacpp": 53.7,
-       "speedup": 1.06
+       "speedup": 1.02
       },
       "prefill_1k": {
-       "loom": 2309.5,
+       "loom": 2306.6,
        "llamacpp": 1268.2,
        "speedup": 1.82
       },
       "prefill_2k": {
-       "loom": 2538.1,
+       "loom": 2564.5,
        "llamacpp": 1354.2,
-       "speedup": 1.87
+       "speedup": 1.89
       },
       "prefill_8k": {
-       "loom": 2726.9,
+       "loom": 2747.1,
        "llamacpp": 1360.3,
-       "speedup": 2.0
+       "speedup": 2.02
       },
       "prefill_16k": {
-       "loom": 2438.6,
+       "loom": 2454.0,
        "llamacpp": 1247.8,
-       "speedup": 1.95
+       "speedup": 1.97
       },
       "prefill_32k": {
-       "loom": 2111.3,
+       "loom": 2119.2,
        "llamacpp": 1058.2,
        "speedup": 2.0
       },
       "streams4": {
-       "loom": 173.8,
+       "loom": 172.7,
        "llamacpp": 139.4,
-       "speedup": 1.25
+       "speedup": 1.24
       }
      }
     },
-    "programs_sha256": "b67f9f9426d1ea2748089a644b68d24077f7d7d56d9bfb98431fc190f7507f60"
+    "programs_sha256": "e9367e522b6cf2cb111639962ee58b79126511d67788c19fb377cbfd66f18870"
    },
    "gates": {
     "summary": {
-     "pass": 8,
-     "fail": 0,
-     "unknown": 1,
+     "pass": 14,
+     "fail": 2,
+     "unknown": 0,
      "n/a": 2
     },
     "status": {
-     "kernel_tests": "pass",
+     "kernel_tests": "fail",
      "golden": "pass",
      "compare": "pass",
      "vision": "pass",
@@ -15096,7 +15096,14 @@ window.LOOM_DATA = {
      "agent_think_off": "pass",
      "sampling": "pass",
      "decision": "n/a",
-     "logits": "unknown"
+     "logits": "pass",
+     "build": "pass",
+     "compile": "pass",
+     "context_admit": "pass",
+     "functional:chat": "pass",
+     "functional:image_input": "pass",
+     "functional:tool_calling": "pass",
+     "kernel:compile": "fail"
     }
    },
    "primary_device": "strix-halo",
@@ -15214,71 +15221,71 @@ window.LOOM_DATA = {
        "spec_acceptance"
       ],
       "devlab": {
-       "date": "2026-11-17",
+       "date": "2026-12-01",
        "source": {
         "kind": "devlab",
-        "run": "43993245028",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/43993245028/job/133738926296"
+        "run": "46580269502",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46580269502"
        },
        "metrics": {
         "decode": {
-         "loom": 152.2,
+         "loom": 151.265,
          "llamacpp": 102.9,
-         "speedup": 1.48
+         "speedup": 1.47
         },
         "decode_2k": {
-         "loom": 144.1,
+         "loom": 144.35500000000002,
          "llamacpp": 99.7,
          "speedup": 1.45
         },
         "decode_32k": {
-         "loom": 124.7,
+         "loom": 123.9,
          "llamacpp": 87.4,
-         "speedup": 1.43
+         "speedup": 1.42
         },
         "prefill_1k": {
-         "loom": 6723.7,
+         "loom": 6657.15,
          "llamacpp": 3298.1,
-         "speedup": 2.04
+         "speedup": 2.02
         },
         "prefill_2k": {
-         "loom": 6886.2,
+         "loom": 6801.0,
          "llamacpp": 3689.9,
-         "speedup": 1.87
+         "speedup": 1.84
         },
         "prefill_8k": {
-         "loom": 7393.8,
+         "loom": 7350.2,
          "llamacpp": 3946.8,
-         "speedup": 1.87
+         "speedup": 1.86
         },
         "prefill_16k": {
-         "loom": 6732.7,
+         "loom": 6673.95,
          "llamacpp": 3710.9,
-         "speedup": 1.81
+         "speedup": 1.8
         },
         "prefill_32k": {
-         "loom": 5847.1,
+         "loom": 5793.2,
          "llamacpp": 3319.8,
-         "speedup": 1.76
+         "speedup": 1.75
         },
         "streams4": {
-         "loom": 381.8,
+         "loom": 378.25,
          "llamacpp": 268.8,
-         "speedup": 1.42
+         "speedup": 1.41
         }
        }
       },
-      "programs_sha256": "b67f9f9426d1ea2748089a644b68d24077f7d7d56d9bfb98431fc190f7507f60"
+      "programs_sha256": "e9367e522b6cf2cb111639962ee58b79126511d67788c19fb377cbfd66f18870"
      },
      "gates": {
       "summary": {
-       "pass": 8,
-       "fail": 0,
-       "unknown": 1,
+       "pass": 14,
+       "fail": 2,
+       "unknown": 0,
        "n/a": 2
       },
       "status": {
-       "kernel_tests": "pass",
+       "kernel_tests": "fail",
        "golden": "pass",
        "compare": "pass",
        "vision": "pass",
@@ -15288,7 +15295,14 @@ window.LOOM_DATA = {
        "agent_think_off": "pass",
        "sampling": "pass",
        "decision": "n/a",
-       "logits": "unknown"
+       "logits": "pass",
+       "build": "pass",
+       "compile": "pass",
+       "context_admit": "pass",
+       "functional:chat": "pass",
+       "functional:image_input": "pass",
+       "functional:tool_calling": "pass",
+       "kernel:compile": "fail"
       }
      }
     }
@@ -15302,17 +15316,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat --materialize=copy --output=Ornith-1.0-35B\nloom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat --output=Ornith-1.0-35B\nloom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat --materialize=copy --output=Ornith-1.0-35B",
-     "serve": "loom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "70e56c1cc62e13fda963337500228fded6ffdb9d"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat --output=Ornith-1.0-35B",
+     "serve": "loom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "4d53e87747a10d7ef6c7adc0858e6d30e54989b8"
     },
     "radeon-r9700": {
      "blocks": [
@@ -15322,17 +15336,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat-r9700 --materialize=copy --output=Ornith-1.0-35B\nloom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat-r9700 --output=Ornith-1.0-35B\nloom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat-r9700 --materialize=copy --output=Ornith-1.0-35B",
-     "serve": "loom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "70e56c1cc62e13fda963337500228fded6ffdb9d"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat-r9700 --output=Ornith-1.0-35B",
+     "serve": "loom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "4d53e87747a10d7ef6c7adc0858e6d30e54989b8"
     }
    },
    "shared_request": {
@@ -15347,7 +15361,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ornith-ai/Ornith-1.0-35B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "70e56c1cc62e13fda963337500228fded6ffdb9d"
+    "source_revision": "4d53e87747a10d7ef6c7adc0858e6d30e54989b8"
    }
   },
   {
