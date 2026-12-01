@@ -3,7 +3,7 @@
   "checkpoint": "JoyAI-LLM-Flash-IQ4_XS",
   "name": "JoyAI-LLM-Flash",
   "repo": "loom-fun/jdopensource-JoyAI-LLM-Flash-loom",
-  "revision": "560cb4ae38392cff5e0f6ed557a3f13f77d84c71",
+  "revision": "2b2245d6e3c5d79c85698a0d16d09841d2f89e8b",
   "status": null,
   "license": "mit",
   "service": {
@@ -24,7 +24,7 @@
   },
   "serve": {
     "device": "amdgpu",
-    "memory_bytes": 47000000000,
+    "memory_bytes": 41000000000,
     "context_tokens": 131072,
     "rows": 4,
     "max_tokens": 4096,
@@ -34,10 +34,10 @@
   },
   "features": {
     "api": "yes",
-    "audio": "n/a",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
-    "image_input": "n/a",
+    "image_input": "unknown",
     "max_output_tokens": "yes",
     "reasoning_effort": "n/a",
     "sampling": "yes",
@@ -109,67 +109,67 @@
       "spec_acceptance"
     ],
     "devlab": {
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "source": {
         "kind": "devlab",
-        "run": "45330254276",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/45330254276"
+        "run": "46729645701",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46729645701"
       },
       "metrics": {
         "decode": {
-          "loom": 86.3,
+          "loom": 90.64,
           "llamacpp": 73.3,
-          "speedup": 1.18
+          "speedup": 1.24
         },
         "decode_2k": {
-          "loom": 79.0,
+          "loom": 82.98,
           "llamacpp": 66.8,
-          "speedup": 1.18
+          "speedup": 1.24
         },
         "decode_32k": {
-          "loom": 51.0,
+          "loom": 51.92,
           "llamacpp": 35.2,
-          "speedup": 1.45
+          "speedup": 1.47
         },
         "prefill_1k": {
-          "loom": 2375.8,
+          "loom": 2387.5,
           "llamacpp": 841.8,
-          "speedup": 2.82
+          "speedup": 2.84
         },
         "prefill_2k": {
-          "loom": 2631.1,
+          "loom": 2608.9,
           "llamacpp": 758.0,
-          "speedup": 3.47
+          "speedup": 3.44
         },
         "prefill_8k": {
-          "loom": 2248.4,
+          "loom": 2369.9,
           "llamacpp": 432.0,
-          "speedup": 5.2
+          "speedup": 5.49
         },
         "prefill_16k": {
-          "loom": 1685.8,
+          "loom": 1718.1,
           "llamacpp": 265.1,
-          "speedup": 6.36
+          "speedup": 6.48
         },
         "prefill_32k": {
-          "loom": 1148.2,
+          "loom": 1167.8,
           "llamacpp": 147.3,
-          "speedup": 7.79
+          "speedup": 7.93
         },
         "streams4": {
-          "loom": 150.9,
+          "loom": 153.64999999999998,
           "llamacpp": 137.8,
-          "speedup": 1.1
+          "speedup": 1.12
         }
       }
     },
-    "programs_sha256": "bf2c516bdedc09998b86e9a48e240b4a7cde001881c77fcb0c3c4b5d530c28c6"
+    "programs_sha256": "1f92fb8c2af5e846606e3f76f68c9c04ed82a360618b89421d723dccbad38900"
   },
   "gates": {
     "summary": {
-      "pass": 6,
+      "pass": 88,
       "fail": 0,
-      "unknown": 1,
+      "unknown": 0,
       "n/a": 4
     },
     "status": {
@@ -183,28 +183,114 @@
       "agent_think_off": "n/a",
       "sampling": "pass",
       "decision": "n/a",
-      "logits": "unknown"
+      "logits": "pass",
+      "build": "pass",
+      "compile": "pass",
+      "context_admit": "pass",
+      "functional:chat": "pass",
+      "functional:tool_calling": "pass",
+      "kernel:cov_g_mv_iq4_xs_k2048_r2": "pass",
+      "kernel:cov_g_mv_iq4_xs_k2048_r4": "pass",
+      "kernel:cov_g_mv_iq4_xs_k2048_swiglu": "pass",
+      "kernel:cov_g_mv_iq4_xs_k2048_swiglu_r2": "pass",
+      "kernel:cov_g_mv_iq4_xs_k2048_swiglu_t4": "pass",
+      "kernel:cov_g_mv_iq4_xs_k2048_swiglu_t4_r2": "pass",
+      "kernel:embed": "pass",
+      "kernel:flash_batch_invariant_order": "pass",
+      "kernel:flash_cut_invariant_c48": "pass",
+      "kernel:flash_cut_invariant_c53": "pass",
+      "kernel:flash_cut_invariant_c75": "pass",
+      "kernel:flash_masked_keys_p0": "pass",
+      "kernel:flash_masked_keys_p301": "pass",
+      "kernel:flash_masked_keys_p40": "pass",
+      "kernel:flash_masked_keys_whole": "pass",
+      "kernel:gm_iq4_xs_st_128": "pass",
+      "kernel:gm_iq4_xs_st_256": "pass",
+      "kernel:gm_iq4_xs_st_512": "pass",
+      "kernel:gm_iq4_xs_sw_128": "pass",
+      "kernel:gm_iq4_xs_sw_256": "pass",
+      "kernel:gm_iq4_xs_sw_512": "pass",
+      "kernel:gm_q5_k_st_128": "pass",
+      "kernel:gm_q5_k_st_256": "pass",
+      "kernel:gm_q5_k_st_512": "pass",
+      "kernel:head_argmax": "pass",
+      "kernel:head_spans12": "pass",
+      "kernel:head_spans16": "pass",
+      "kernel:logits_export": "pass",
+      "kernel:mla_chain": "pass",
+      "kernel:mla_chain_long": "pass",
+      "kernel:mla_flash_long": "pass",
+      "kernel:mla_flash_part": "pass",
+      "kernel:mla_flash_whole": "pass",
+      "kernel:mla_kb": "pass",
+      "kernel:mla_kbm": "pass",
+      "kernel:mla_layer0": "pass",
+      "kernel:mla_rms_q": "pass",
+      "kernel:mla_rms_q_lv": "pass",
+      "kernel:mla_rope_store": "pass",
+      "kernel:mla_rope_store_lv": "pass",
+      "kernel:mla_vb": "pass",
+      "kernel:mla_vbm": "pass",
+      "kernel:moe_chain_1": "pass",
+      "kernel:moe_chain_5": "pass",
+      "kernel:moe_combine": "pass",
+      "kernel:moe_combine_sorted": "pass",
+      "kernel:moe_gemm_1": "pass",
+      "kernel:moe_gemm_5": "pass",
+      "kernel:moe_prefill_1": "pass",
+      "kernel:moe_prefill_1_lv": "pass",
+      "kernel:moe_prefill_5": "pass",
+      "kernel:moe_prefill_5_lv": "pass",
+      "kernel:mv_blk_0_attn_output_weight_t1": "pass",
+      "kernel:mv_blk_0_attn_output_weight_t4": "pass",
+      "kernel:mv_blk_0_attn_q_b_weight_t1": "pass",
+      "kernel:mv_blk_0_attn_q_b_weight_t4": "pass",
+      "kernel:mv_blk_0_ffn_down_weight_q8_t1": "pass",
+      "kernel:mv_blk_0_ffn_down_weight_q8_t16": "pass",
+      "kernel:mv_blk_0_ffn_down_weight_q8_t4": "pass",
+      "kernel:mv_blk_0_ffn_down_weight_q8_t8": "pass",
+      "kernel:mv_blk_1_ffn_down_shexp_weight_q8_t1": "pass",
+      "kernel:mv_blk_1_ffn_down_shexp_weight_q8_t16": "pass",
+      "kernel:mv_blk_1_ffn_down_shexp_weight_q8_t4": "pass",
+      "kernel:mv_blk_1_ffn_down_shexp_weight_q8_t8": "pass",
+      "kernel:mv_blk_5_ffn_down_shexp_weight_t1": "pass",
+      "kernel:mv_blk_5_ffn_down_shexp_weight_t4": "pass",
+      "kernel:pan_plain": "pass",
+      "kernel:pan_plain_lv": "pass",
+      "kernel:post_add_norm_rs_live": "pass",
+      "kernel:post_add_norm_rs_live_lv": "pass",
+      "kernel:row_scale_f16": "pass",
+      "kernel:row_scale_f16_live": "pass",
+      "kernel:row_scale_f16_live_all": "pass",
+      "kernel:row_scale_f16_live_all_lv": "pass",
+      "kernel:row_scale_f16_tiles": "pass",
+      "kernel:spec_token_info": "pass"
     }
   },
   "primary_device": "strix-halo",
   "remeasure": null,
-  "devices": {},
+  "devices": {
+    "radeon-r9700": {
+      "state": "not_a_target",
+      "required_bytes": null
+    }
+  },
   "quickstart": {
     "strix-halo": {
       "blocks": [
         {
           "kind": "code",
-          "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/jdopensource-JoyAI-LLM-Flash-loom:chat --materialize=copy --output=JoyAI-LLM-Flash-loom\nloom-serve --model=JoyAI-LLM-Flash-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/jdopensource-JoyAI-LLM-Flash-loom:chat --output=JoyAI-LLM-Flash-loom\nloom-serve --model=JoyAI-LLM-Flash-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
         },
         {
           "kind": "text",
-          "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
         }
       ],
-      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-      "fetch": "loom-fetch huggingface:loom-fun/jdopensource-JoyAI-LLM-Flash-loom:chat --materialize=copy --output=JoyAI-LLM-Flash-loom",
-      "serve": "loom-serve --model=JoyAI-LLM-Flash-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-      "source_revision": "560cb4ae38392cff5e0f6ed557a3f13f77d84c71"
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun/jdopensource-JoyAI-LLM-Flash-loom:chat --output=JoyAI-LLM-Flash-loom",
+      "serve": "loom-serve --model=JoyAI-LLM-Flash-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+      "source_revision": "2b2245d6e3c5d79c85698a0d16d09841d2f89e8b"
     }
   },
   "shared_request": {
@@ -217,8 +303,12 @@
       {
         "kind": "code",
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"jdopensource/JoyAI-LLM-Flash\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+      },
+      {
+        "kind": "text",
+        "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 (low priority): its MLA decode kernel does not compile for RDNA4 on SDK 0.3.0."
       }
     ],
-    "source_revision": "560cb4ae38392cff5e0f6ed557a3f13f77d84c71"
+    "source_revision": "2b2245d6e3c5d79c85698a0d16d09841d2f89e8b"
   }
 }
