@@ -3,7 +3,7 @@
   "checkpoint": "Inkling-2-Mini-UD-Q4_K_XL.gguf_file",
   "name": "Inkling-2-Mini",
   "repo": "local/unsloth-Inkling-2-Mini-loom",
-  "revision": "c4514f9cf9190a6e92f4e04ff93f3604f339478c",
+  "revision": "f618f76f643328add7ac16f9b4e002e883dead73",
   "status": null,
   "license": "mit",
   "service": {
@@ -471,7 +471,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:local/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=unsloth-Inkling-2-Mini-loom",
       "serve": "loom-serve --model=unsloth-Inkling-2-Mini-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "c4514f9cf9190a6e92f4e04ff93f3604f339478c"
+      "source_revision": "f618f76f643328add7ac16f9b4e002e883dead73"
     },
     "radeon-r9700": {
       "blocks": [
@@ -491,7 +491,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:local/unsloth-Inkling-2-Mini-loom:chat-r9700 --materialize=copy --output=unsloth-Inkling-2-Mini-loom",
       "serve": "loom-serve --model=unsloth-Inkling-2-Mini-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-      "source_revision": "c4514f9cf9190a6e92f4e04ff93f3604f339478c"
+      "source_revision": "f618f76f643328add7ac16f9b4e002e883dead73"
     }
   },
   "shared_request": {
@@ -506,6 +506,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"thinkingmachines/Inkling-2-Mini\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"none\"}'"
       }
     ],
-    "source_revision": "c4514f9cf9190a6e92f4e04ff93f3604f339478c"
+    "source_revision": "f618f76f643328add7ac16f9b4e002e883dead73"
   }
 }
