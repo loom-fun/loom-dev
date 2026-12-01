@@ -25251,7 +25251,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M",
    "name": "Qwen3-Coder-30B-A3B-Instruct",
    "repo": "loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom",
-   "revision": "90f4d2874d066ab7ad0c16daab9a383fa55f47a5",
+   "revision": "56ac4bd1fa944b6fd467ccf46128f79949cdbd15",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -25276,7 +25276,7 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 62000000000,
+    "memory_bytes": 55000000000,
     "context_tokens": 262144,
     "rows": 4,
     "max_tokens": 4096,
@@ -25287,10 +25287,10 @@ window.LOOM_DATA = {
    },
    "features": {
     "api": "yes",
-    "audio": "n/a",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
-    "image_input": "n/a",
+    "image_input": "unknown",
     "max_output_tokens": "yes",
     "reasoning_effort": "n/a",
     "sampling": "yes",
@@ -25396,74 +25396,74 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "spec_acceptance": {
-      "loom": 0.58,
+      "loom": 0.76,
       "llamacpp": null,
       "speedup": null
      }
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-11-17",
+     "date": "2026-12-01",
      "source": {
       "kind": "devlab",
-      "run": "44088689861",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/44088689861/job/134057909660"
+      "run": "46586054050",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46586054050"
      },
      "metrics": {
       "decode": {
-       "loom": 68.0,
+       "loom": 67.12,
        "llamacpp": 28.9,
-       "speedup": 2.35
+       "speedup": 2.32
       },
       "decode_2k": {
-       "loom": 60.4,
+       "loom": 59.54,
        "llamacpp": 33.5,
-       "speedup": 1.8
+       "speedup": 1.78
       },
       "decode_32k": {
-       "loom": 34.5,
+       "loom": 34.64,
        "llamacpp": 18.9,
        "speedup": 1.83
       },
       "prefill_1k": {
-       "loom": 2275.2,
+       "loom": 2397.3,
        "llamacpp": 1498.6,
-       "speedup": 1.52
+       "speedup": 1.6
       },
       "prefill_2k": {
-       "loom": 2323.2,
+       "loom": 2304.2,
        "llamacpp": 1517.0,
-       "speedup": 1.53
+       "speedup": 1.52
       },
       "prefill_8k": {
-       "loom": 2046.2,
+       "loom": 2076.5,
        "llamacpp": 1256.0,
-       "speedup": 1.63
+       "speedup": 1.65
       },
       "prefill_16k": {
-       "loom": 1525.5,
+       "loom": 1529.7,
        "llamacpp": 963.3,
-       "speedup": 1.58
+       "speedup": 1.59
       },
       "prefill_32k": {
-       "loom": 961.3,
+       "loom": 965.5,
        "llamacpp": 648.4,
-       "speedup": 1.48
+       "speedup": 1.49
       },
       "streams4": {
-       "loom": 187.9,
+       "loom": 187.0,
        "llamacpp": 131.7,
-       "speedup": 1.43
+       "speedup": 1.42
       }
      }
     },
-    "programs_sha256": "6800f442df0dde69131323f30b67202a3b950b095a55c4fba452016e272d63f6"
+    "programs_sha256": "c87a2347cbcee5c2547a5cec3d0131133a7ec3e5e92ca3d49f0ea5bbfaaf88c7"
    },
    "gates": {
     "summary": {
-     "pass": 7,
+     "pass": 107,
      "fail": 0,
-     "unknown": 1,
+     "unknown": 0,
      "n/a": 3
     },
     "status": {
@@ -25477,7 +25477,106 @@ window.LOOM_DATA = {
      "agent_think_off": "n/a",
      "sampling": "pass",
      "decision": "n/a",
-     "logits": "unknown"
+     "logits": "pass",
+     "build": "pass",
+     "compile": "pass",
+     "context_admit": "pass",
+     "functional:chat": "pass",
+     "functional:tool_calling": "pass",
+     "kernel:attention_bigpool": "pass",
+     "kernel:attention_chain": "pass",
+     "kernel:attention_chain_listed": "pass",
+     "kernel:attention_chain_lv": "pass",
+     "kernel:attention_gqa": "pass",
+     "kernel:cov_g_mv_q4_k_k10240_q8_r2": "pass",
+     "kernel:cov_g_mv_q4_k_k10240_t16_q8_r32": "pass",
+     "kernel:cov_g_mv_q4_k_k10240_t4_q8_r2": "pass",
+     "kernel:cov_g_mv_q4_k_k10240_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k2048_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k2048_swiglu_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k2048_swiglu_t16_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k2048_swiglu_t4_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k2048_swiglu_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k2048_t16_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k2048_t4_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k2048_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k4096_q8_r1": "pass",
+     "kernel:cov_g_mv_q4_k_k4096_t16_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k4096_t4_q8_r1": "pass",
+     "kernel:cov_g_mv_q4_k_k4096_t8_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k6144_q8_r1": "pass",
+     "kernel:cov_g_mv_q4_k_k6144_t16_q8": "pass",
+     "kernel:cov_g_mv_q4_k_k6144_t4_q8_r1": "pass",
+     "kernel:cov_g_mv_q4_k_k6144_t8_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k2048_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k2048_t16_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k2048_t4_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k2048_t8_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k6144_q8_r1": "pass",
+     "kernel:cov_g_mv_q6_k_k6144_t16_q8": "pass",
+     "kernel:cov_g_mv_q6_k_k6144_t4_q8_r1": "pass",
+     "kernel:cov_g_mv_q6_k_k6144_t8_q8": "pass",
+     "kernel:dfl_attention": "pass",
+     "kernel:embed": "pass",
+     "kernel:flash_batch_invariant_order": "pass",
+     "kernel:flash_batch_invariant_s0": "pass",
+     "kernel:flash_batch_invariant_s5": "pass",
+     "kernel:flash_batch_invariant_szero": "pass",
+     "kernel:flash_cut_invariant_c48": "pass",
+     "kernel:flash_cut_invariant_c53": "pass",
+     "kernel:flash_cut_invariant_c75": "pass",
+     "kernel:flash_masked_keys_p0": "pass",
+     "kernel:flash_masked_keys_p301": "pass",
+     "kernel:flash_masked_keys_p40": "pass",
+     "kernel:flash_masked_keys_whole": "pass",
+     "kernel:flash_prefill": "pass",
+     "kernel:flash_prefill_deep_both": "pass",
+     "kernel:flash_prefill_deep_deep": "pass",
+     "kernel:flash_prefill_deep_one": "pass",
+     "kernel:flash_prefill_rows": "pass",
+     "kernel:flash_prefill_runs": "pass",
+     "kernel:flash_prefill_stale": "pass",
+     "kernel:gm_q8_0_st_128": "pass",
+     "kernel:gm_q8_0_st_256": "pass",
+     "kernel:gm_q8_0_st_512": "pass",
+     "kernel:head_argmax": "pass",
+     "kernel:head_spans12": "pass",
+     "kernel:head_spans16": "pass",
+     "kernel:logits_export": "pass",
+     "kernel:moe_chain_0": "pass",
+     "kernel:moe_combine": "pass",
+     "kernel:moe_combine_sorted": "pass",
+     "kernel:moe_gemm_0": "pass",
+     "kernel:moe_prefill_0": "pass",
+     "kernel:moe_prefill_0_lv": "pass",
+     "kernel:moe_route": "pass",
+     "kernel:mv_blk_0_attn_output_weight_q8_t1": "pass",
+     "kernel:mv_blk_0_attn_output_weight_q8_t16": "pass",
+     "kernel:mv_blk_0_attn_output_weight_q8_t4": "pass",
+     "kernel:mv_blk_0_attn_output_weight_q8_t8": "pass",
+     "kernel:mv_blk_0_attn_q_weight_q8_t1": "pass",
+     "kernel:mv_blk_0_attn_q_weight_q8_t16": "pass",
+     "kernel:mv_blk_0_attn_q_weight_q8_t4": "pass",
+     "kernel:mv_blk_0_attn_q_weight_q8_t8": "pass",
+     "kernel:pan_plain": "pass",
+     "kernel:pan_plain_lv": "pass",
+     "kernel:pc_gqa": "pass",
+     "kernel:post_add_norm_rs": "pass",
+     "kernel:post_add_norm_rs_live": "pass",
+     "kernel:post_add_norm_rs_live_lv": "pass",
+     "kernel:propose_head_q4": "pass",
+     "kernel:qk_rope": "pass",
+     "kernel:row_scale_f16": "pass",
+     "kernel:row_scale_f16_live": "pass",
+     "kernel:row_scale_f16_live_all": "pass",
+     "kernel:row_scale_f16_live_all_lv": "pass",
+     "kernel:row_scale_f16_tiles": "pass",
+     "kernel:seg_batch_0": "pass",
+     "kernel:spec_accept": "pass",
+     "kernel:spec_accept_mixed": "pass",
+     "kernel:spec_rmsnorm": "pass",
+     "kernel:spec_rows": "pass",
+     "kernel:spec_token_info": "pass"
     }
    },
    "primary_device": "strix-halo",
@@ -25487,7 +25586,7 @@ window.LOOM_DATA = {
      "state": null,
      "remeasure": null,
      "memory_bytes": 34000000000,
-     "context_tokens": 94208,
+     "context_tokens": 262144,
      "performance": {
       "baselines": {
        "vulkan": {
@@ -25586,74 +25685,74 @@ window.LOOM_DATA = {
         "speedup": null
        },
        "spec_acceptance": {
-        "loom": 0.56,
+        "loom": 0.75,
         "llamacpp": null,
         "speedup": null
        }
       },
       "not_applicable": [],
       "devlab": {
-       "date": "2026-11-17",
+       "date": "2026-12-01",
        "source": {
         "kind": "devlab",
-        "run": "43993245028",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/43993245028/job/133738926272"
+        "run": "46586054050",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46586054050"
        },
        "metrics": {
         "decode": {
-         "loom": 158.3,
+         "loom": 158.52,
          "llamacpp": 54.8,
          "speedup": 2.89
         },
         "decode_2k": {
-         "loom": 134.2,
+         "loom": 133.53,
          "llamacpp": 64.1,
-         "speedup": 2.09
+         "speedup": 2.08
         },
         "decode_32k": {
-         "loom": 67.0,
+         "loom": 67.635,
          "llamacpp": 42.7,
-         "speedup": 1.57
+         "speedup": 1.58
         },
         "prefill_1k": {
-         "loom": 7072.0,
+         "loom": 6849.1,
          "llamacpp": 4423.0,
-         "speedup": 1.6
+         "speedup": 1.55
         },
         "prefill_2k": {
-         "loom": 6900.7,
+         "loom": 6749.55,
          "llamacpp": 4506.0,
-         "speedup": 1.53
+         "speedup": 1.5
         },
         "prefill_8k": {
-         "loom": 6335.6,
+         "loom": 6219.4,
          "llamacpp": 3819.8,
-         "speedup": 1.66
-        },
-        "prefill_16k": {
-         "loom": 4899.0,
-         "llamacpp": 3005.8,
          "speedup": 1.63
         },
+        "prefill_16k": {
+         "loom": 4830.9,
+         "llamacpp": 3005.8,
+         "speedup": 1.61
+        },
         "prefill_32k": {
-         "loom": 3107.3,
+         "loom": 3080.55,
          "llamacpp": 2106.8,
-         "speedup": 1.47
+         "speedup": 1.46
         },
         "streams4": {
-         "loom": 464.5,
+         "loom": 464.0,
          "llamacpp": 277.6,
          "speedup": 1.67
         }
        }
       },
-      "programs_sha256": "6800f442df0dde69131323f30b67202a3b950b095a55c4fba452016e272d63f6"
+      "programs_sha256": "c87a2347cbcee5c2547a5cec3d0131133a7ec3e5e92ca3d49f0ea5bbfaaf88c7"
      },
      "gates": {
       "summary": {
-       "pass": 7,
-       "fail": 0,
-       "unknown": 1,
+       "pass": 106,
+       "fail": 1,
+       "unknown": 0,
        "n/a": 3
       },
       "status": {
@@ -25667,7 +25766,106 @@ window.LOOM_DATA = {
        "agent_think_off": "n/a",
        "sampling": "pass",
        "decision": "n/a",
-       "logits": "unknown"
+       "logits": "fail",
+       "build": "pass",
+       "compile": "pass",
+       "context_admit": "pass",
+       "functional:chat": "pass",
+       "functional:tool_calling": "pass",
+       "kernel:attention_bigpool": "pass",
+       "kernel:attention_chain": "pass",
+       "kernel:attention_chain_listed": "pass",
+       "kernel:attention_chain_lv": "pass",
+       "kernel:attention_gqa": "pass",
+       "kernel:cov_g_mv_q4_k_k10240_q8_r2": "pass",
+       "kernel:cov_g_mv_q4_k_k10240_t16_q8_r32": "pass",
+       "kernel:cov_g_mv_q4_k_k10240_t4_q8_r2": "pass",
+       "kernel:cov_g_mv_q4_k_k10240_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_swiglu_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_swiglu_t16_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_swiglu_t4_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_swiglu_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_t16_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_t4_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k4096_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k4096_t16_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k4096_t4_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k4096_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k6144_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k6144_t16_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k6144_t4_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k6144_t8_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k2048_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k2048_t16_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k2048_t4_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k2048_t8_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k6144_q8_r1": "pass",
+       "kernel:cov_g_mv_q6_k_k6144_t16_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k6144_t4_q8_r1": "pass",
+       "kernel:cov_g_mv_q6_k_k6144_t8_q8": "pass",
+       "kernel:dfl_attention": "pass",
+       "kernel:embed": "pass",
+       "kernel:flash_batch_invariant_order": "pass",
+       "kernel:flash_batch_invariant_s0": "pass",
+       "kernel:flash_batch_invariant_s5": "pass",
+       "kernel:flash_batch_invariant_szero": "pass",
+       "kernel:flash_cut_invariant_c48": "pass",
+       "kernel:flash_cut_invariant_c53": "pass",
+       "kernel:flash_cut_invariant_c75": "pass",
+       "kernel:flash_masked_keys_p0": "pass",
+       "kernel:flash_masked_keys_p301": "pass",
+       "kernel:flash_masked_keys_p40": "pass",
+       "kernel:flash_masked_keys_whole": "pass",
+       "kernel:flash_prefill": "pass",
+       "kernel:flash_prefill_deep_both": "pass",
+       "kernel:flash_prefill_deep_deep": "pass",
+       "kernel:flash_prefill_deep_one": "pass",
+       "kernel:flash_prefill_rows": "pass",
+       "kernel:flash_prefill_runs": "pass",
+       "kernel:flash_prefill_stale": "pass",
+       "kernel:gm_q8_0_st_128": "pass",
+       "kernel:gm_q8_0_st_256": "pass",
+       "kernel:gm_q8_0_st_512": "pass",
+       "kernel:head_argmax": "pass",
+       "kernel:head_spans12": "pass",
+       "kernel:head_spans16": "pass",
+       "kernel:logits_export": "pass",
+       "kernel:moe_chain_0": "pass",
+       "kernel:moe_combine": "pass",
+       "kernel:moe_combine_sorted": "pass",
+       "kernel:moe_gemm_0": "pass",
+       "kernel:moe_prefill_0": "pass",
+       "kernel:moe_prefill_0_lv": "pass",
+       "kernel:moe_route": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t1": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t16": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t4": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t8": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t1": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t16": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t4": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t8": "pass",
+       "kernel:pan_plain": "pass",
+       "kernel:pan_plain_lv": "pass",
+       "kernel:pc_gqa": "pass",
+       "kernel:post_add_norm_rs": "pass",
+       "kernel:post_add_norm_rs_live": "pass",
+       "kernel:post_add_norm_rs_live_lv": "pass",
+       "kernel:propose_head_q4": "pass",
+       "kernel:qk_rope": "pass",
+       "kernel:row_scale_f16": "pass",
+       "kernel:row_scale_f16_live": "pass",
+       "kernel:row_scale_f16_live_all": "pass",
+       "kernel:row_scale_f16_live_all_lv": "pass",
+       "kernel:row_scale_f16_tiles": "pass",
+       "kernel:seg_batch_0": "pass",
+       "kernel:spec_accept": "pass",
+       "kernel:spec_accept_mixed": "pass",
+       "kernel:spec_rmsnorm": "pass",
+       "kernel:spec_rows": "pass",
+       "kernel:spec_token_info": "pass"
       }
      }
     }
@@ -25681,17 +25879,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat --materialize=copy --output=Qwen3-Coder-30B-A3B-Instruct\nloom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat --output=Qwen3-Coder-30B-A3B-Instruct\nloom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat --materialize=copy --output=Qwen3-Coder-30B-A3B-Instruct",
-     "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "90f4d2874d066ab7ad0c16daab9a383fa55f47a5"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat --output=Qwen3-Coder-30B-A3B-Instruct",
+     "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "56ac4bd1fa944b6fd467ccf46128f79949cdbd15"
     },
     "radeon-r9700": {
      "blocks": [
@@ -25701,17 +25899,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat-r9700 --materialize=copy --output=Qwen3-Coder-30B-A3B-Instruct\nloom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat-r9700 --output=Qwen3-Coder-30B-A3B-Instruct\nloom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it.\n\nOn this GPU, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 94,208 tokens per request (its native context is 262,144)."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat-r9700 --materialize=copy --output=Qwen3-Coder-30B-A3B-Instruct",
-     "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "90f4d2874d066ab7ad0c16daab9a383fa55f47a5"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat-r9700 --output=Qwen3-Coder-30B-A3B-Instruct",
+     "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "56ac4bd1fa944b6fd467ccf46128f79949cdbd15"
     }
    },
    "shared_request": {
@@ -25726,7 +25924,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-Coder-30B-A3B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "90f4d2874d066ab7ad0c16daab9a383fa55f47a5"
+    "source_revision": "56ac4bd1fa944b6fd467ccf46128f79949cdbd15"
    }
   },
   {
