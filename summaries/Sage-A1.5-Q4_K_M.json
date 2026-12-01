@@ -3,7 +3,7 @@
   "checkpoint": "Sage-A1.5-Q4_K_M",
   "name": "Sage-A1.5-Q4_K_M",
   "repo": "loom-fun/InternScience-Sage-A1.5-loom",
-  "revision": "bfa32772063c03a549b3452520d3110e0d978f2f",
+  "revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258",
   "status": null,
   "license": "mit",
   "service": {
@@ -28,7 +28,7 @@
   },
   "serve": {
     "device": "amdgpu",
-    "memory_bytes": 41000000000,
+    "memory_bytes": 40000000000,
     "context_tokens": 262144,
     "rows": 4,
     "max_tokens": 4096,
@@ -39,7 +39,7 @@
   },
   "features": {
     "api": "yes",
-    "audio": "n/a",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
     "image_input": "yes",
@@ -148,78 +148,78 @@
         "speedup": null
       },
       "spec_acceptance": {
-        "loom": 0.46,
+        "loom": 0.55,
         "llamacpp": null,
         "speedup": null
       }
     },
     "not_applicable": [],
     "devlab": {
-      "date": "2026-11-17",
+      "date": "2026-12-01",
       "source": {
         "kind": "devlab",
-        "run": "44088653570",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/44088653570/job/134057765597"
+        "run": "46569061104",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46569061104"
       },
       "metrics": {
         "decode": {
-          "loom": 87.9,
+          "loom": 87.65,
           "llamacpp": 71.2,
           "speedup": 1.23
         },
         "decode_2k": {
-          "loom": 79.7,
+          "loom": 74.51,
           "llamacpp": 69.5,
-          "speedup": 1.15
+          "speedup": 1.07
         },
         "decode_32k": {
-          "loom": 70.3,
+          "loom": 69.37,
           "llamacpp": 76.3,
-          "speedup": 0.92
+          "speedup": 0.91
         },
         "prefill_1k": {
-          "loom": 2209.4,
+          "loom": 2204.4,
           "llamacpp": 1200.6,
           "speedup": 1.84
         },
         "prefill_2k": {
-          "loom": 2472.6,
+          "loom": 2490.5,
           "llamacpp": 1284.3,
-          "speedup": 1.93
+          "speedup": 1.94
         },
         "prefill_8k": {
-          "loom": 2680.9,
+          "loom": 2671.6,
           "llamacpp": 1291.5,
-          "speedup": 2.08
+          "speedup": 2.07
         },
         "prefill_16k": {
-          "loom": 2423.4,
+          "loom": 2435.1,
           "llamacpp": 1175.5,
-          "speedup": 2.06
+          "speedup": 2.07
         },
         "prefill_32k": {
-          "loom": 2102.6,
+          "loom": 2106.1,
           "llamacpp": 993.6,
           "speedup": 2.12
         },
         "streams4": {
-          "loom": 172.2,
+          "loom": 171.1,
           "llamacpp": 140.4,
-          "speedup": 1.23
+          "speedup": 1.22
         }
       }
     },
-    "programs_sha256": "b84b9c64d8af6d0c8889cb4e85a93b3e9f3ee0db2618d251063552175b0c019a"
+    "programs_sha256": "0f040eb821eb2640a48bc1cc62efe71bbf9e3a08c65d6c10eae88587bc96d845"
   },
   "gates": {
     "summary": {
-      "pass": 9,
-      "fail": 0,
-      "unknown": 1,
+      "pass": 15,
+      "fail": 2,
+      "unknown": 0,
       "n/a": 1
     },
     "status": {
-      "kernel_tests": "pass",
+      "kernel_tests": "fail",
       "golden": "pass",
       "compare": "pass",
       "vision": "pass",
@@ -229,7 +229,14 @@
       "agent_think_off": "pass",
       "sampling": "pass",
       "decision": "n/a",
-      "logits": "unknown"
+      "logits": "pass",
+      "build": "pass",
+      "compile": "pass",
+      "context_admit": "pass",
+      "functional:chat": "pass",
+      "functional:image_input": "pass",
+      "functional:tool_calling": "pass",
+      "kernel:compile": "fail"
     }
   },
   "primary_device": "strix-halo",
@@ -239,7 +246,7 @@
       "state": null,
       "remeasure": null,
       "memory_bytes": 34000000000,
-      "context_tokens": 138240,
+      "context_tokens": 262144,
       "performance": {
         "baselines": {
           "vulkan": {
@@ -338,78 +345,78 @@
             "speedup": null
           },
           "spec_acceptance": {
-            "loom": 0.46,
+            "loom": 0.54,
             "llamacpp": null,
             "speedup": null
           }
         },
         "not_applicable": [],
         "devlab": {
-          "date": "2026-11-17",
+          "date": "2026-12-01",
           "source": {
             "kind": "devlab",
-            "run": "43993211976",
-            "url": "https://github.com/loom-fun/loom-skills/actions/runs/43993211976/job/133738799933"
+            "run": "46569061104",
+            "url": "https://github.com/loom-fun/loom-skills/actions/runs/46569061104"
           },
           "metrics": {
             "decode": {
-              "loom": 189.8,
+              "loom": 188.48000000000002,
               "llamacpp": 122.6,
-              "speedup": 1.55
+              "speedup": 1.54
             },
             "decode_2k": {
-              "loom": 170.4,
+              "loom": 169.34,
               "llamacpp": 121.3,
               "speedup": 1.4
             },
             "decode_32k": {
-              "loom": 167.1,
+              "loom": 164.965,
               "llamacpp": 143.8,
-              "speedup": 1.16
+              "speedup": 1.15
             },
             "prefill_1k": {
-              "loom": 6392.0,
+              "loom": 6317.5,
               "llamacpp": 3152.8,
-              "speedup": 2.03
+              "speedup": 2.0
             },
             "prefill_2k": {
-              "loom": 6664.8,
+              "loom": 6600.85,
               "llamacpp": 3569.0,
-              "speedup": 1.87
+              "speedup": 1.85
             },
             "prefill_8k": {
-              "loom": 7282.2,
+              "loom": 7246.85,
               "llamacpp": 3763.7,
               "speedup": 1.93
             },
             "prefill_16k": {
-              "loom": 6648.5,
+              "loom": 6623.299999999999,
               "llamacpp": 3520.6,
-              "speedup": 1.89
+              "speedup": 1.88
             },
             "prefill_32k": {
-              "loom": 5780.7,
+              "loom": 5770.85,
               "llamacpp": 3131.4,
-              "speedup": 1.85
+              "speedup": 1.84
             },
             "streams4": {
-              "loom": 386.0,
+              "loom": 387.35,
               "llamacpp": 275.8,
               "speedup": 1.4
             }
           }
         },
-        "programs_sha256": "b84b9c64d8af6d0c8889cb4e85a93b3e9f3ee0db2618d251063552175b0c019a"
+        "programs_sha256": "0f040eb821eb2640a48bc1cc62efe71bbf9e3a08c65d6c10eae88587bc96d845"
       },
       "gates": {
         "summary": {
-          "pass": 9,
-          "fail": 0,
-          "unknown": 1,
+          "pass": 15,
+          "fail": 2,
+          "unknown": 0,
           "n/a": 1
         },
         "status": {
-          "kernel_tests": "pass",
+          "kernel_tests": "fail",
           "golden": "pass",
           "compare": "pass",
           "vision": "pass",
@@ -419,7 +426,14 @@
           "agent_think_off": "pass",
           "sampling": "pass",
           "decision": "n/a",
-          "logits": "unknown"
+          "logits": "pass",
+          "build": "pass",
+          "compile": "pass",
+          "context_admit": "pass",
+          "functional:chat": "pass",
+          "functional:image_input": "pass",
+          "functional:tool_calling": "pass",
+          "kernel:compile": "fail"
         }
       }
     }
@@ -433,17 +447,17 @@
         },
         {
           "kind": "code",
-          "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat --materialize=copy --output=Sage-A1.5\nloom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat --output=Sage-A1.5\nloom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
         },
         {
           "kind": "text",
-          "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
         }
       ],
-      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-      "fetch": "loom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat --materialize=copy --output=Sage-A1.5",
-      "serve": "loom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-      "source_revision": "bfa32772063c03a549b3452520d3110e0d978f2f"
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat --output=Sage-A1.5",
+      "serve": "loom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+      "source_revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258"
     },
     "radeon-r9700": {
       "blocks": [
@@ -453,17 +467,17 @@
         },
         {
           "kind": "code",
-          "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat-r9700 --materialize=copy --output=Sage-A1.5\nloom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat-r9700 --output=Sage-A1.5\nloom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
         },
         {
           "kind": "text",
-          "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it.\n\nOn this GPU, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 138,240 tokens per request (its native context is 262,144)."
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
         }
       ],
-      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-      "fetch": "loom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat-r9700 --materialize=copy --output=Sage-A1.5",
-      "serve": "loom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-      "source_revision": "bfa32772063c03a549b3452520d3110e0d978f2f"
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat-r9700 --output=Sage-A1.5",
+      "serve": "loom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+      "source_revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258"
     }
   },
   "shared_request": {
@@ -478,6 +492,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"InternScience/Sage-A1.5\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "bfa32772063c03a549b3452520d3110e0d978f2f"
+    "source_revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258"
   }
 }
