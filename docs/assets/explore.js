@@ -225,6 +225,7 @@
         <a class="btn solid" href="${hf(m.repo)}" target="_blank" rel="noopener">model card ↗</a>
         <a class="btn" href="${hf(m.baseRepo)}" target="_blank" rel="noopener">source gguf ↗</a>
         ${src && src.url ? `<a class="btn" href="${esc(src.url)}" target="_blank" rel="noopener">benchmark run ↗</a>` : ''}
+        <a class="btn share" href="${esc(LOOM.link(`share.html#${encodeURIComponent(m.id)}`))}" target="_blank" rel="noopener">share card ↗</a>
       </div>`;
     LOOM.fit(el('drPrefill'), 640, w => LOOM.curve(m, 'prefill', { w, h: 190, axes: true }), 600);
     LOOM.fit(el('drDecode'), 640, w => LOOM.curve(m, 'decode', { w, h: 150, axes: true }), 600);
