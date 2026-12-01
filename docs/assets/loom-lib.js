@@ -103,6 +103,15 @@ const LOOM = (() => {
     decision: ['dec', 'decision answers vs llama.cpp'],
   };
 
+  // Only the named gates above are shown or counted. Cards may also carry fine-grained entries (kernel:*, build,
+  // compile, functional:*, ...) that the site ignores.
+  const namedGates = gates => Object.keys(GATES).filter(k => k in gates.status).map(k => [k, gates.status[k]]);
+  function gateCounts(gates) {
+    const c = { pass: 0, fail: 0, unknown: 0 };
+    for (const [, s] of namedGates(gates)) if (s in c) c[s]++;
+    return c;
+  }
+
   const geomean = xs => xs.length ? Math.exp(xs.reduce((s, x) => s + Math.log(x), 0) / xs.length) : null;
   const median = xs => {
     if (!xs.length) return null;
@@ -176,7 +185,7 @@ const LOOM = (() => {
     const pair = k => metrics[k] && metrics[k].speedup != null ? { ...METRIC[k], ...metrics[k] } : null;
     const measured = METRICS.map(m => pair(m.key)).filter(Boolean);
     const byGroup = g => geomean(measured.filter(m => m.group === g).map(m => m.speedup));
-    const g = s.gates.summary;
+    const g = gateCounts(s.gates);
     const applicable = g.pass + g.fail + g.unknown;
     const val = k => (metrics[k] || {}).loom;
     return {
@@ -248,7 +257,7 @@ const LOOM = (() => {
     const w = r >= 1 ? Math.min(1, (r - 1) / 0.8) * 50 : Math.min(1, (1 - r) / 0.5) * 50;
     return `<span class="rb"><i class="${r >= 1 ? 'pos' : 'neg'}" style="width:${w.toFixed(1)}%"></i></span>`;
   }
-  const gateStrip = m => Object.values(m.gates.status).filter(s => s !== 'n/a')
+  const gateStrip = m => namedGates(m.gates).map(([, s]) => s).filter(s => s !== 'n/a')
     .map(s => `<i class="g g-${s}"></i>`).join('');
   const flags = m => FLAGS.map(([l, k, label]) => {
     const on = m.features[k] === 'yes';
@@ -657,7 +666,7 @@ const LOOM = (() => {
   return {
     get BASELINE() { return BASELINE; }, get baselineName() { return BASELINES[BASELINE]; }, BASELINES, setBaseline, baselineToggle,
     get GPU() { return GPU; }, GPUS, gpuOf, gpuLink, link, views, preset, gpuToggle, setGpu, all: DATA.models,
-    METRICS, METRIC, DECODE, PREFILL, FEATURES, FLAGS, GATES, models, stats, median, geomean, bench,
+    METRICS, METRIC, DECODE, PREFILL, FEATURES, FLAGS, GATES, namedGates, gateCounts, models, stats, median, geomean, bench,
     pct, times, num, gb, ctx, esc, hf, rk, href, niceStep, avatar,
     ratioBar, gateStrip, flags, sub, hot, profile, curve, fit, card, mountTable, quickstart, quickstartHtml,
     fetchCmd, serveCmd, installCmd, sourceQuickstart, referencePanel, measurementProvenance, copyButtons, reveal,

@@ -106,7 +106,7 @@
       if (!d.performance) return [name, `<span class="faint">${esc((d.state || 'not measured').replace(/_/g, ' '))}</span>`];
       const mm = LOOM.bench(d.performance).metrics, t = k => (mm[k] || {}).loom, sp = k => (mm[k] || {}).speedup;
       const cell = (label, k) => t(k) != null ? `${label} ${num(t(k))} tok/s${sp(k) != null ? ` (${times(sp(k))})` : ''}` : null;
-      const gs = d.gates.summary;
+      const gs = LOOM.gateCounts(d.gates);
       const go = `<a class="u" data-keep-href data-gpu-id="${esc(g)}" href="${esc(LOOM.gpuLink(gpu, `models.html#${encodeURIComponent(m.id)}`))}">show →</a>`;
       return [name, [d.remeasure ? '<span title="re-measured or carried over from an earlier build">↻</span>' : null, cell('decode', 'decode'), cell('prefill 2k', 'prefill_2k'), cell('4 streams', 'streams4'), `gates ${gs.pass}/${gs.pass + gs.fail + gs.unknown}`, go].filter(Boolean).join(' · ')];
     });
@@ -217,7 +217,7 @@
       }).join('')}</div>
 
       <h3>correctness gates · ${m.gatesPass}/${m.gatesApplicable}</h3>
-      <div class="gate-list">${Object.entries(m.gates.status).map(([g, st]) => `
+      <div class="gate-list">${LOOM.namedGates(m.gates).map(([g, st]) => `
         <div class="gate-row ${st === 'n/a' ? 'na' : st}"><span class="st">[${LABEL[st]}]</span><code>${g}</code><span>${esc((GATES[g] || [])[1] || '')}</span></div>`).join('')}
       </div>
 
