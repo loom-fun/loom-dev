@@ -3,7 +3,7 @@
   "checkpoint": "Qwen2.5-1.5B-Instruct-Q4_K_M",
   "name": "Qwen2.5-1.5B-Instruct",
   "repo": "loom-fun/bartowski-Qwen2.5-1.5B-Instruct-loom",
-  "revision": "a8d93a29029f6f659f82ad010686ea9d2e7f55f6",
+  "revision": "b0af45147007aaa30487857a3277e10bdd00ca33",
   "status": null,
   "license": "mit",
   "service": {
@@ -594,7 +594,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-1.5B-Instruct-loom:chat --output=Qwen2.5-1.5B-Instruct",
       "serve": "loom-serve --model=Qwen2.5-1.5B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "a8d93a29029f6f659f82ad010686ea9d2e7f55f6"
+      "source_revision": "b0af45147007aaa30487857a3277e10bdd00ca33"
     },
     "radeon-r9700": {
       "blocks": [
@@ -614,7 +614,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-1.5B-Instruct-loom:chat-r9700 --output=Qwen2.5-1.5B-Instruct",
       "serve": "loom-serve --model=Qwen2.5-1.5B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "a8d93a29029f6f659f82ad010686ea9d2e7f55f6"
+      "source_revision": "b0af45147007aaa30487857a3277e10bdd00ca33"
     }
   },
   "shared_request": {
@@ -629,6 +629,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen2.5-1.5B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "a8d93a29029f6f659f82ad010686ea9d2e7f55f6"
+    "source_revision": "b0af45147007aaa30487857a3277e10bdd00ca33"
   }
 }

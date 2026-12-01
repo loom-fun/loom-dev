@@ -3,7 +3,7 @@
   "checkpoint": "Sage-A1.5-Q4_K_M",
   "name": "Sage-A1.5-Q4_K_M",
   "repo": "loom-fun/InternScience-Sage-A1.5-loom",
-  "revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258",
+  "revision": "723c1b88e7088c4c5508a1f11fa1ee607fe10138",
   "status": null,
   "license": "mit",
   "service": {
@@ -457,7 +457,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat --output=Sage-A1.5",
       "serve": "loom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258"
+      "source_revision": "723c1b88e7088c4c5508a1f11fa1ee607fe10138"
     },
     "radeon-r9700": {
       "blocks": [
@@ -477,7 +477,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat-r9700 --output=Sage-A1.5",
       "serve": "loom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258"
+      "source_revision": "723c1b88e7088c4c5508a1f11fa1ee607fe10138"
     }
   },
   "shared_request": {
@@ -492,6 +492,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"InternScience/Sage-A1.5\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258"
+    "source_revision": "723c1b88e7088c4c5508a1f11fa1ee607fe10138"
   }
 }

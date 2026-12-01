@@ -3,7 +3,7 @@
   "checkpoint": "LFM2.5-24B-A2B-Q4_K_M",
   "name": "LFM2.5-24B-A2B",
   "repo": "loom-fun/ggml-org-LFM2.5-24B-A2B-loom",
-  "revision": "3b49cd0dae777287b865fea27e82f2dae3577567",
+  "revision": "2c7ea601f523c21e78ccf87d0ec9db7c3e475fce",
   "status": null,
   "license": "mit",
   "service": {
@@ -593,7 +593,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-LFM2.5-24B-A2B-loom:chat --output=LFM2.5-24B-A2B",
       "serve": "loom-serve --model=LFM2.5-24B-A2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "3b49cd0dae777287b865fea27e82f2dae3577567"
+      "source_revision": "2c7ea601f523c21e78ccf87d0ec9db7c3e475fce"
     },
     "radeon-r9700": {
       "blocks": [
@@ -613,7 +613,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-LFM2.5-24B-A2B-loom:chat --output=LFM2.5-24B-A2B",
       "serve": "loom-serve --model=LFM2.5-24B-A2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "3b49cd0dae777287b865fea27e82f2dae3577567"
+      "source_revision": "2c7ea601f523c21e78ccf87d0ec9db7c3e475fce"
     }
   },
   "shared_request": {
@@ -628,6 +628,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"LiquidAI/LFM2.5-24B-A2B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "3b49cd0dae777287b865fea27e82f2dae3577567"
+    "source_revision": "2c7ea601f523c21e78ccf87d0ec9db7c3e475fce"
   }
 }

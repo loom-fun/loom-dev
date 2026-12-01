@@ -3,7 +3,7 @@
   "checkpoint": "Nemotron-3.5-Bolt-E4B-Q4_K_M",
   "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
   "repo": "loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom",
-  "revision": "cf9059843cc2f5f5f0759c18e28015e90a678a76",
+  "revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa",
   "status": null,
   "license": "mit",
   "service": {
@@ -675,7 +675,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom:chat --output=nemotron-3.5-bolt-e4b",
       "serve": "loom-serve --model=nemotron-3.5-bolt-e4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "cf9059843cc2f5f5f0759c18e28015e90a678a76"
+      "source_revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa"
     },
     "radeon-r9700": {
       "blocks": [
@@ -695,7 +695,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom:chat --output=nemotron-3.5-bolt-e4b",
       "serve": "loom-serve --model=nemotron-3.5-bolt-e4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "cf9059843cc2f5f5f0759c18e28015e90a678a76"
+      "source_revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa"
     }
   },
   "shared_request": {
@@ -710,6 +710,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"nemotron-3.5-bolt-e4b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "cf9059843cc2f5f5f0759c18e28015e90a678a76"
+    "source_revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa"
   }
 }

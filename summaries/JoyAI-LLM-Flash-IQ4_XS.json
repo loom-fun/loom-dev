@@ -3,7 +3,7 @@
   "checkpoint": "JoyAI-LLM-Flash-IQ4_XS",
   "name": "JoyAI-LLM-Flash",
   "repo": "loom-fun/jdopensource-JoyAI-LLM-Flash-loom",
-  "revision": "b4787e7927e3863b612b50c13c69207efaa7806e",
+  "revision": "560cb4ae38392cff5e0f6ed557a3f13f77d84c71",
   "status": null,
   "license": "mit",
   "service": {
@@ -204,7 +204,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/jdopensource-JoyAI-LLM-Flash-loom:chat --materialize=copy --output=JoyAI-LLM-Flash-loom",
       "serve": "loom-serve --model=JoyAI-LLM-Flash-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-      "source_revision": "b4787e7927e3863b612b50c13c69207efaa7806e"
+      "source_revision": "560cb4ae38392cff5e0f6ed557a3f13f77d84c71"
     }
   },
   "shared_request": {
@@ -219,6 +219,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"jdopensource/JoyAI-LLM-Flash\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "b4787e7927e3863b612b50c13c69207efaa7806e"
+    "source_revision": "560cb4ae38392cff5e0f6ed557a3f13f77d84c71"
   }
 }

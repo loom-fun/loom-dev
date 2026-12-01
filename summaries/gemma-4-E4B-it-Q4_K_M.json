@@ -3,7 +3,7 @@
   "checkpoint": "gemma-4-E4B-it-Q4_K_M",
   "name": "gemma-4-E4B-it",
   "repo": "loom-fun/unsloth-gemma-4-E4B-it-loom",
-  "revision": "8e2f6c7392acb79543dd5b87a37df9824ac103cd",
+  "revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -697,7 +697,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-E4B-it-loom:chat --output=gemma-4-E4B-it",
       "serve": "loom-serve --model=gemma-4-E4B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "8e2f6c7392acb79543dd5b87a37df9824ac103cd"
+      "source_revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f"
     },
     "radeon-r9700": {
       "blocks": [
@@ -717,7 +717,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-E4B-it-loom:chat --output=gemma-4-E4B-it",
       "serve": "loom-serve --model=gemma-4-E4B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "8e2f6c7392acb79543dd5b87a37df9824ac103cd"
+      "source_revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f"
     }
   },
   "shared_request": {
@@ -732,6 +732,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-E4B-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "8e2f6c7392acb79543dd5b87a37df9824ac103cd"
+    "source_revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f"
   }
 }

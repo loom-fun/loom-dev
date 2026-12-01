@@ -21,7 +21,7 @@ window.LOOM_DATA = {
    "short": "Strix Halo",
    "spec": "gfx1151, 128 GB unified memory",
    "preset_suffix": "",
-   "models": 58
+   "models": 57
   },
   {
    "id": "radeon-r9700",
@@ -29,7 +29,7 @@ window.LOOM_DATA = {
    "short": "Radeon R9700",
    "spec": "gfx1201, 32 GB",
    "preset_suffix": "-r9700",
-   "models": 54
+   "models": 53
   },
   {
    "id": "gfx1201-16gb",
@@ -46,7 +46,7 @@ window.LOOM_DATA = {
    "checkpoint": "Flint-Q4_K_M",
    "name": "Flint",
    "repo": "loom-fun/ggml-org-Flint-loom",
-   "revision": "d60f073d32ca9f4c78fb20e79bb1187f8d60841f",
+   "revision": "b5426e21a320e91f750177c6131a4d195b773b7a",
    "status": null,
    "license": "mit",
    "service": {
@@ -486,7 +486,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Flint-loom:chat --materialize=copy --output=flint",
      "serve": "loom-serve --model=flint '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "d60f073d32ca9f4c78fb20e79bb1187f8d60841f"
+     "source_revision": "b5426e21a320e91f750177c6131a4d195b773b7a"
     },
     "radeon-r9700": {
      "blocks": [
@@ -506,7 +506,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Flint-loom:chat-r9700 --materialize=copy --output=flint",
      "serve": "loom-serve --model=flint '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "d60f073d32ca9f4c78fb20e79bb1187f8d60841f"
+     "source_revision": "b5426e21a320e91f750177c6131a4d195b773b7a"
     }
    },
    "shared_request": {
@@ -521,7 +521,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"flint\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "d60f073d32ca9f4c78fb20e79bb1187f8d60841f"
+    "source_revision": "b5426e21a320e91f750177c6131a4d195b773b7a"
    }
   },
   {
@@ -529,7 +529,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-3-1b-it-Q4_K_M",
    "name": "gemma-3-1b-it",
    "repo": "loom-fun/ggml-org-gemma-3-1b-it-loom",
-   "revision": "df5ac82c0e6f11c0ccf39fd54e89c116cbe259ee",
+   "revision": "2f4e4c653ed429eeaf493584c90ebd744c74cf68",
    "status": null,
    "license": "gemma",
    "service": {
@@ -1124,7 +1124,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-gemma-3-1b-it-loom:chat --output=gemma-3-1b-it",
      "serve": "loom-serve --model=gemma-3-1b-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "df5ac82c0e6f11c0ccf39fd54e89c116cbe259ee"
+     "source_revision": "2f4e4c653ed429eeaf493584c90ebd744c74cf68"
     },
     "radeon-r9700": {
      "blocks": [
@@ -1144,7 +1144,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-gemma-3-1b-it-loom:chat-r9700 --output=gemma-3-1b-it",
      "serve": "loom-serve --model=gemma-3-1b-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "df5ac82c0e6f11c0ccf39fd54e89c116cbe259ee"
+     "source_revision": "2f4e4c653ed429eeaf493584c90ebd744c74cf68"
     }
    },
    "shared_request": {
@@ -1159,7 +1159,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-3-1b-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "df5ac82c0e6f11c0ccf39fd54e89c116cbe259ee"
+    "source_revision": "2f4e4c653ed429eeaf493584c90ebd744c74cf68"
    }
   },
   {
@@ -1167,7 +1167,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-4-12b-it-Q4_K_M",
    "name": "gemma-4-12B-it",
    "repo": "loom-fun/unsloth-gemma-4-12B-it-loom",
-   "revision": "400e5dd7ab54911bdd2b8d2683e9deb662aaa4c7",
+   "revision": "658a0726ef93041a33071b6e847eced9a7597439",
    "status": null,
    "license": "mit",
    "service": {
@@ -1806,7 +1806,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-12B-it-loom:chat --output=gemma-4-12B-it",
      "serve": "loom-serve --model=gemma-4-12B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "400e5dd7ab54911bdd2b8d2683e9deb662aaa4c7"
+     "source_revision": "658a0726ef93041a33071b6e847eced9a7597439"
     },
     "radeon-r9700": {
      "blocks": [
@@ -1826,7 +1826,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-12B-it-loom:chat-r9700 --output=gemma-4-12B-it",
      "serve": "loom-serve --model=gemma-4-12B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "400e5dd7ab54911bdd2b8d2683e9deb662aaa4c7"
+     "source_revision": "658a0726ef93041a33071b6e847eced9a7597439"
     }
    },
    "shared_request": {
@@ -1841,7 +1841,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-12B-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "400e5dd7ab54911bdd2b8d2683e9deb662aaa4c7"
+    "source_revision": "658a0726ef93041a33071b6e847eced9a7597439"
    }
   },
   {
@@ -1849,7 +1849,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-4-26B-A4B-it-Q4_K_M",
    "name": "gemma-4-26B-A4B-it",
    "repo": "loom-fun/lmstudio-community-gemma-4-26B-A4B-it-loom",
-   "revision": "ee2d45555aa3ebb00377dbbba2ac5000c28c77d9",
+   "revision": "9684145c17aaadae91b22773f70ddf0aa4704696",
    "status": null,
    "license": "mit",
    "service": {
@@ -2511,7 +2511,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/lmstudio-community-gemma-4-26B-A4B-it-loom:chat --output=gemma-4-26B-A4B-it",
      "serve": "loom-serve --model=gemma-4-26B-A4B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "ee2d45555aa3ebb00377dbbba2ac5000c28c77d9"
+     "source_revision": "9684145c17aaadae91b22773f70ddf0aa4704696"
     },
     "radeon-r9700": {
      "blocks": [
@@ -2531,7 +2531,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/lmstudio-community-gemma-4-26B-A4B-it-loom:chat-r9700 --output=gemma-4-26B-A4B-it",
      "serve": "loom-serve --model=gemma-4-26B-A4B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "ee2d45555aa3ebb00377dbbba2ac5000c28c77d9"
+     "source_revision": "9684145c17aaadae91b22773f70ddf0aa4704696"
     }
    },
    "shared_request": {
@@ -2546,7 +2546,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-26B-A4B-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "ee2d45555aa3ebb00377dbbba2ac5000c28c77d9"
+    "source_revision": "9684145c17aaadae91b22773f70ddf0aa4704696"
    }
   },
   {
@@ -2554,7 +2554,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-4-26B-A4B-it-qat-UD-Q4_K_XL",
    "name": "gemma-4-26B-A4B-it-qat",
    "repo": "loom-fun/unsloth-gemma-4-26B-A4B-it-qat-loom",
-   "revision": "faa58c1b3131812cfdc929af609692704b6f4064",
+   "revision": "850f916bf0a831bd244cd13f8be24c102c5a422b",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -3234,7 +3234,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-26B-A4B-it-qat-loom:chat --output=gemma-4-26B-A4B-it-qat-q4_0-unquantized",
      "serve": "loom-serve --model=gemma-4-26B-A4B-it-qat-q4_0-unquantized '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "faa58c1b3131812cfdc929af609692704b6f4064"
+     "source_revision": "850f916bf0a831bd244cd13f8be24c102c5a422b"
     },
     "radeon-r9700": {
      "blocks": [
@@ -3254,7 +3254,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-26B-A4B-it-qat-loom:chat-r9700 --output=gemma-4-26B-A4B-it-qat-q4_0-unquantized",
      "serve": "loom-serve --model=gemma-4-26B-A4B-it-qat-q4_0-unquantized '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "faa58c1b3131812cfdc929af609692704b6f4064"
+     "source_revision": "850f916bf0a831bd244cd13f8be24c102c5a422b"
     }
    },
    "shared_request": {
@@ -3269,7 +3269,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-26B-A4B-it-qat-q4_0-unquantized\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "faa58c1b3131812cfdc929af609692704b6f4064"
+    "source_revision": "850f916bf0a831bd244cd13f8be24c102c5a422b"
    }
   },
   {
@@ -3277,7 +3277,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-4-31B-it-Q4_K_M",
    "name": "gemma-4-31B-it",
    "repo": "loom-fun/unsloth-gemma-4-31B-it-loom",
-   "revision": "52c690603ef728754ba8d9ebf972f08dfbb5a64a",
+   "revision": "2ffc13375716bdd748703231ab76de5bdee36c61",
    "status": null,
    "license": "mit",
    "service": {
@@ -3913,7 +3913,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat --output=gemma-4-31B-it",
      "serve": "loom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "52c690603ef728754ba8d9ebf972f08dfbb5a64a"
+     "source_revision": "2ffc13375716bdd748703231ab76de5bdee36c61"
     },
     "radeon-r9700": {
      "blocks": [
@@ -3933,7 +3933,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-loom:chat-r9700 --output=gemma-4-31B-it",
      "serve": "loom-serve --model=gemma-4-31B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "52c690603ef728754ba8d9ebf972f08dfbb5a64a"
+     "source_revision": "2ffc13375716bdd748703231ab76de5bdee36c61"
     }
    },
    "shared_request": {
@@ -3948,7 +3948,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-31B-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "52c690603ef728754ba8d9ebf972f08dfbb5a64a"
+    "source_revision": "2ffc13375716bdd748703231ab76de5bdee36c61"
    }
   },
   {
@@ -3956,7 +3956,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-4-31B-it-qat-UD-Q4_K_XL",
    "name": "gemma-4-31B-it-qat",
    "repo": "loom-fun/unsloth-gemma-4-31B-it-qat-loom",
-   "revision": "f8c78e53fc414ebe4343a0417ea707290fd4d1ca",
+   "revision": "42004ffac542841be6529f40ecc7b98667b7d6ae",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -4613,7 +4613,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-qat-loom:chat --output=gemma-4-31B-it-qat-q4_0-unquantized",
      "serve": "loom-serve --model=gemma-4-31B-it-qat-q4_0-unquantized '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "f8c78e53fc414ebe4343a0417ea707290fd4d1ca"
+     "source_revision": "42004ffac542841be6529f40ecc7b98667b7d6ae"
     },
     "radeon-r9700": {
      "blocks": [
@@ -4633,7 +4633,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-31B-it-qat-loom:chat-r9700 --output=gemma-4-31B-it-qat-q4_0-unquantized",
      "serve": "loom-serve --model=gemma-4-31B-it-qat-q4_0-unquantized '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "f8c78e53fc414ebe4343a0417ea707290fd4d1ca"
+     "source_revision": "42004ffac542841be6529f40ecc7b98667b7d6ae"
     }
    },
    "shared_request": {
@@ -4648,7 +4648,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-31B-it-qat-q4_0-unquantized\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "f8c78e53fc414ebe4343a0417ea707290fd4d1ca"
+    "source_revision": "42004ffac542841be6529f40ecc7b98667b7d6ae"
    }
   },
   {
@@ -4656,7 +4656,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-4-E2B-it-Q4_K_M",
    "name": "gemma-4-E2B-it",
    "repo": "loom-fun/unsloth-gemma-4-E2B-it-loom",
-   "revision": "921577dc8f3e5f411f38dc1842cf9e21974b9cf1",
+   "revision": "b240d45fe8024ac3d075283fab45ad872cec859c",
    "status": null,
    "license": "mit",
    "service": {
@@ -5378,7 +5378,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-E2B-it-loom:chat --output=gemma-4-E2B-it",
      "serve": "loom-serve --model=gemma-4-E2B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "921577dc8f3e5f411f38dc1842cf9e21974b9cf1"
+     "source_revision": "b240d45fe8024ac3d075283fab45ad872cec859c"
     },
     "radeon-r9700": {
      "blocks": [
@@ -5398,7 +5398,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-E2B-it-loom:chat-r9700 --output=gemma-4-E2B-it",
      "serve": "loom-serve --model=gemma-4-E2B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "921577dc8f3e5f411f38dc1842cf9e21974b9cf1"
+     "source_revision": "b240d45fe8024ac3d075283fab45ad872cec859c"
     }
    },
    "shared_request": {
@@ -5413,7 +5413,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-E2B-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "921577dc8f3e5f411f38dc1842cf9e21974b9cf1"
+    "source_revision": "b240d45fe8024ac3d075283fab45ad872cec859c"
    }
   },
   {
@@ -5421,7 +5421,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-4-E4B-it-Q4_K_M",
    "name": "gemma-4-E4B-it",
    "repo": "loom-fun/unsloth-gemma-4-E4B-it-loom",
-   "revision": "8e2f6c7392acb79543dd5b87a37df9824ac103cd",
+   "revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -6115,7 +6115,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-E4B-it-loom:chat --output=gemma-4-E4B-it",
      "serve": "loom-serve --model=gemma-4-E4B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "8e2f6c7392acb79543dd5b87a37df9824ac103cd"
+     "source_revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f"
     },
     "radeon-r9700": {
      "blocks": [
@@ -6135,7 +6135,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-E4B-it-loom:chat --output=gemma-4-E4B-it",
      "serve": "loom-serve --model=gemma-4-E4B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "8e2f6c7392acb79543dd5b87a37df9824ac103cd"
+     "source_revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f"
     }
    },
    "shared_request": {
@@ -6150,7 +6150,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-E4B-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "8e2f6c7392acb79543dd5b87a37df9824ac103cd"
+    "source_revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f"
    }
   },
   {
@@ -6158,7 +6158,7 @@ window.LOOM_DATA = {
    "checkpoint": "gpt-oss-20b-Q4_K_M",
    "name": "gpt-oss-20b",
    "repo": "loom-fun/unsloth-gpt-oss-20b-loom",
-   "revision": "17eaf6ad130f6849a511101a161043bedae2f185",
+   "revision": "15aca71484647c94e5efccb6187c4a3145472449",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -6712,7 +6712,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gpt-oss-20b-loom:chat --output=gpt-oss-20b",
      "serve": "loom-serve --model=gpt-oss-20b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "17eaf6ad130f6849a511101a161043bedae2f185"
+     "source_revision": "15aca71484647c94e5efccb6187c4a3145472449"
     },
     "radeon-r9700": {
      "blocks": [
@@ -6732,7 +6732,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gpt-oss-20b-loom:chat --output=gpt-oss-20b",
      "serve": "loom-serve --model=gpt-oss-20b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "17eaf6ad130f6849a511101a161043bedae2f185"
+     "source_revision": "15aca71484647c94e5efccb6187c4a3145472449"
     }
    },
    "shared_request": {
@@ -6747,7 +6747,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"openai/gpt-oss-20b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "17eaf6ad130f6849a511101a161043bedae2f185"
+    "source_revision": "15aca71484647c94e5efccb6187c4a3145472449"
    }
   },
   {
@@ -6755,7 +6755,7 @@ window.LOOM_DATA = {
    "checkpoint": "granite-vision-5.0-4b-Q4_K_M",
    "name": "granite-vision-5.0-4b",
    "repo": "loom-fun/ibm-granite-granite-vision-5.0-4b-loom",
-   "revision": "52d243cc4b87a2baff664e6d03f031c19955d265",
+   "revision": "bcbb565be4d1f721b793ed73c11c1f857ac5c4ca",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -7092,7 +7092,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ibm-granite-granite-vision-5.0-4b-loom:chat --materialize=copy --output=granite-vision-5.0-4b",
      "serve": "loom-serve --model=granite-vision-5.0-4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "52d243cc4b87a2baff664e6d03f031c19955d265"
+     "source_revision": "bcbb565be4d1f721b793ed73c11c1f857ac5c4ca"
     },
     "radeon-r9700": {
      "blocks": [
@@ -7112,7 +7112,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ibm-granite-granite-vision-5.0-4b-loom:chat --materialize=copy --output=granite-vision-5.0-4b",
      "serve": "loom-serve --model=granite-vision-5.0-4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "52d243cc4b87a2baff664e6d03f031c19955d265"
+     "source_revision": "bcbb565be4d1f721b793ed73c11c1f857ac5c4ca"
     }
    },
    "shared_request": {
@@ -7127,7 +7127,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ibm-granite/granite-vision-5.0-4b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "52d243cc4b87a2baff664e6d03f031c19955d265"
+    "source_revision": "bcbb565be4d1f721b793ed73c11c1f857ac5c4ca"
    }
   },
   {
@@ -7135,7 +7135,7 @@ window.LOOM_DATA = {
    "checkpoint": "hyperclovax-seed-text-instruct-1.5b-q4_k_m",
    "name": "HyperCLOVAX-SEED-Text-Instruct-1.5B-Q4_K_M",
    "repo": "loom-fun/rippertnt-HyperCLOVAX-SEED-Text-Instruct-1.5B-loom",
-   "revision": "0012c8092db1004fefc43f986c60aedebd9396c2",
+   "revision": "97b6081a5cb88823af9b77c92fa7283e39f85c16",
    "status": null,
    "license": "mit",
    "service": {
@@ -7704,7 +7704,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/rippertnt-HyperCLOVAX-SEED-Text-Instruct-1.5B-loom:chat --output=HyperCLOVAX-SEED-Text-Instruct-1.5B",
      "serve": "loom-serve --model=HyperCLOVAX-SEED-Text-Instruct-1.5B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "0012c8092db1004fefc43f986c60aedebd9396c2"
+     "source_revision": "97b6081a5cb88823af9b77c92fa7283e39f85c16"
     },
     "radeon-r9700": {
      "blocks": [
@@ -7724,7 +7724,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/rippertnt-HyperCLOVAX-SEED-Text-Instruct-1.5B-loom:chat-r9700 --output=HyperCLOVAX-SEED-Text-Instruct-1.5B",
      "serve": "loom-serve --model=HyperCLOVAX-SEED-Text-Instruct-1.5B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "0012c8092db1004fefc43f986c60aedebd9396c2"
+     "source_revision": "97b6081a5cb88823af9b77c92fa7283e39f85c16"
     }
    },
    "shared_request": {
@@ -7739,518 +7739,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-1.5B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "0012c8092db1004fefc43f986c60aedebd9396c2"
-   }
-  },
-  {
-   "schema": "loom-summary/1",
-   "checkpoint": "Inkling-2-Mini-UD-Q4_K_XL.gguf_file",
-   "name": "Inkling-2-Mini",
-   "repo": "local/unsloth-Inkling-2-Mini-loom",
-   "revision": "661b934ab4b065350837a91e47db2a2591d83e3b",
-   "status": null,
-   "license": "mit",
-   "service": {
-    "kind": "chat",
-    "endpoint": "/v1/chat/completions"
-   },
-   "weights": {
-    "checkpoint": {
-     "repo": "unsloth/Inkling-2-Mini-GGUF",
-     "file": "Mainline_Support/Inkling-2-Mini-UD-Q4_K_XL.gguf_file",
-     "quant": "UD-Q4_K_XL",
-     "revision": "ea0c79b2ecd73669e774c8519b79bfabfddbc027",
-     "sha256": "e64276656f072e9b2197a61723667cbdb71da66a716ffd966e572c21088f3cd3",
-     "size": 17629760736
-    },
-    "drafter": null,
-    "projector": null
-   },
-   "serve": {
-    "device": "amdgpu",
-    "memory_bytes": 24925405184,
-    "context_tokens": 131072,
-    "rows": 4,
-    "max_tokens": 4096,
-    "presets": [
-     "chat",
-     "chat-r9700",
-     "chat-q8",
-     "chat-q8-r9700"
-    ]
-   },
-   "features": {
-    "api": "yes",
-    "audio": "n/a",
-    "concurrency": "yes",
-    "context": "yes",
-    "image_input": "no",
-    "max_output_tokens": "yes",
-    "reasoning_effort": "yes",
-    "sampling": "no",
-    "speculative_decoding": "n/a",
-    "thinking": "yes",
-    "tool_calling": "yes"
-   },
-   "performance": {
-    "date": null,
-    "llamacpp_build": null,
-    "drafting": {
-     "loom": null,
-     "llamacpp": null
-    },
-    "source": null,
-    "metrics": {
-     "decode": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     },
-     "decode_2k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     },
-     "decode_32k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     },
-     "prefill_1k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     },
-     "prefill_2k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     },
-     "prefill_8k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     },
-     "prefill_16k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     },
-     "prefill_32k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     },
-     "streams4": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     },
-     "spec_acceptance": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
-     }
-    },
-    "not_applicable": [
-     "spec_acceptance"
-    ],
-    "devlab": {
-     "date": null,
-     "source": null,
-     "metrics": {
-      "decode": {
-       "loom": null,
-       "llamacpp": null,
-       "speedup": null
-      },
-      "decode_2k": {
-       "loom": null,
-       "llamacpp": null,
-       "speedup": null
-      },
-      "decode_32k": {
-       "loom": null,
-       "llamacpp": null,
-       "speedup": null
-      },
-      "prefill_1k": {
-       "loom": null,
-       "llamacpp": null,
-       "speedup": null
-      },
-      "prefill_2k": {
-       "loom": null,
-       "llamacpp": null,
-       "speedup": null
-      },
-      "prefill_8k": {
-       "loom": null,
-       "llamacpp": null,
-       "speedup": null
-      },
-      "prefill_16k": {
-       "loom": null,
-       "llamacpp": null,
-       "speedup": null
-      },
-      "prefill_32k": {
-       "loom": null,
-       "llamacpp": null,
-       "speedup": null
-      },
-      "streams4": {
-       "loom": null,
-       "llamacpp": null,
-       "speedup": null
-      }
-     }
-    },
-    "programs_sha256": "9e49826ff686d4fe50d732fb6b8699db4a35bf109569b5110c7b682f85a5ea78",
-    "historical_programs": [
-     {
-      "date": "2026-11-25",
-      "source": {
-       "kind": "machine",
-       "run": null,
-       "url": null,
-       "device": {
-        "cpu": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S",
-        "gpu": "AMD Radeon 8060S Graphics + AMD Radeon AI PRO R9700",
-        "os": "Ubuntu 24.04"
-       },
-       "hrx_loom": {
-        "artifact_id": null,
-        "branch": null,
-        "hrx_loom": "0.3.0",
-        "hrx_system_sha": null,
-        "source": "pypi",
-        "wheel_sha256": "6252bb0df262351175bdb2c4aaca22ffa63d80d791659aa4d2fa5c92a0af426f"
-       }
-      },
-      "programs_sha256": "540ca170082badc9f8f257c47ed1bf71b8f19562948f9bb59355971d59bbf63e",
-      "program_identity": "recorded",
-      "metrics": {
-       "decode": {
-        "loom": 45.0,
-        "baseline": 14.9
-       },
-       "decode_2k": {
-        "loom": 42.1,
-        "baseline": 11.3
-       },
-       "decode_32k": {
-        "loom": 35.4
-       },
-       "prefill_16k": {
-        "loom": 1259.0,
-        "baseline": 44.6
-       },
-       "prefill_1k": {
-        "loom": 1117.6,
-        "baseline": 57.6
-       },
-       "prefill_2k": {
-        "loom": 1284.9,
-        "baseline": 53.6
-       },
-       "prefill_32k": {
-        "loom": 1110.2
-       },
-       "prefill_8k": {
-        "loom": 1329.3,
-        "baseline": 48.7
-       },
-       "streams4": {
-        "loom": 96.8
-       }
-      }
-     }
-    ]
-   },
-   "gates": {
-    "summary": {
-     "pass": 0,
-     "fail": 0,
-     "unknown": 6,
-     "n/a": 5
-    },
-    "status": {
-     "kernel_tests": "unknown",
-     "golden": "unknown",
-     "compare": "unknown",
-     "vision": "n/a",
-     "consistency": "unknown",
-     "spec": "n/a",
-     "agent": "unknown",
-     "agent_think_off": "n/a",
-     "sampling": "unknown",
-     "decision": "n/a",
-     "logits": "n/a"
-    }
-   },
-   "primary_device": "strix-halo",
-   "remeasure": null,
-   "devices": {
-    "radeon-r9700": {
-     "state": null,
-     "remeasure": null,
-     "memory_bytes": null,
-     "context_tokens": 131072,
-     "performance": {
-      "date": null,
-      "llamacpp_build": null,
-      "drafting": {
-       "loom": null,
-       "llamacpp": null
-      },
-      "source": null,
-      "metrics": {
-       "decode": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       },
-       "decode_2k": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       },
-       "decode_32k": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       },
-       "prefill_1k": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       },
-       "prefill_2k": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       },
-       "prefill_8k": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       },
-       "prefill_16k": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       },
-       "prefill_32k": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       },
-       "streams4": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       },
-       "spec_acceptance": {
-        "loom": null,
-        "llamacpp": null,
-        "speedup": null
-       }
-      },
-      "not_applicable": [
-       "spec_acceptance"
-      ],
-      "devlab": {
-       "date": null,
-       "source": null,
-       "metrics": {
-        "decode": {
-         "loom": null,
-         "llamacpp": null,
-         "speedup": null
-        },
-        "decode_2k": {
-         "loom": null,
-         "llamacpp": null,
-         "speedup": null
-        },
-        "decode_32k": {
-         "loom": null,
-         "llamacpp": null,
-         "speedup": null
-        },
-        "prefill_1k": {
-         "loom": null,
-         "llamacpp": null,
-         "speedup": null
-        },
-        "prefill_2k": {
-         "loom": null,
-         "llamacpp": null,
-         "speedup": null
-        },
-        "prefill_8k": {
-         "loom": null,
-         "llamacpp": null,
-         "speedup": null
-        },
-        "prefill_16k": {
-         "loom": null,
-         "llamacpp": null,
-         "speedup": null
-        },
-        "prefill_32k": {
-         "loom": null,
-         "llamacpp": null,
-         "speedup": null
-        },
-        "streams4": {
-         "loom": null,
-         "llamacpp": null,
-         "speedup": null
-        }
-       }
-      },
-      "programs_sha256": "9e49826ff686d4fe50d732fb6b8699db4a35bf109569b5110c7b682f85a5ea78",
-      "historical_programs": [
-       {
-        "date": "2026-11-25",
-        "source": {
-         "kind": "machine",
-         "run": null,
-         "url": null,
-         "device": {
-          "cpu": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S",
-          "gpu": "AMD Radeon 8060S Graphics + AMD Radeon AI PRO R9700",
-          "os": "Ubuntu 24.04"
-         },
-         "hrx_loom": {
-          "artifact_id": null,
-          "branch": null,
-          "hrx_loom": "0.3.0",
-          "hrx_system_sha": null,
-          "source": "pypi",
-          "wheel_sha256": "6252bb0df262351175bdb2c4aaca22ffa63d80d791659aa4d2fa5c92a0af426f"
-         }
-        },
-        "programs_sha256": "540ca170082badc9f8f257c47ed1bf71b8f19562948f9bb59355971d59bbf63e",
-        "program_identity": "recorded",
-        "metrics": {
-         "decode": {
-          "loom": 106.4,
-          "baseline": 14.9
-         },
-         "decode_2k": {
-          "loom": 97.6,
-          "baseline": 11.3
-         },
-         "decode_32k": {
-          "loom": 83.1
-         },
-         "prefill_16k": {
-          "loom": 3632.3,
-          "baseline": 44.6
-         },
-         "prefill_1k": {
-          "loom": 3061.0,
-          "baseline": 57.6
-         },
-         "prefill_2k": {
-          "loom": 3633.6,
-          "baseline": 53.6
-         },
-         "prefill_32k": {
-          "loom": 3205.0
-         },
-         "prefill_8k": {
-          "loom": 3812.1,
-          "baseline": 48.7
-         },
-         "streams4": {
-          "loom": 235.1
-         }
-        }
-       }
-      ]
-     },
-     "gates": {
-      "summary": {
-       "pass": 0,
-       "fail": 0,
-       "unknown": 6,
-       "n/a": 5
-      },
-      "status": {
-       "kernel_tests": "unknown",
-       "golden": "unknown",
-       "compare": "unknown",
-       "vision": "n/a",
-       "consistency": "unknown",
-       "spec": "n/a",
-       "agent": "unknown",
-       "agent_think_off": "n/a",
-       "sampling": "unknown",
-       "decision": "n/a",
-       "logits": "n/a"
-      }
-     }
-    }
-   },
-   "quickstart": {
-    "strix-halo": {
-     "blocks": [
-      {
-       "kind": "text",
-       "text": "Open your GPU and copy its commands."
-      },
-      {
-       "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:local/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=unsloth-Inkling-2-Mini-loom\nloom-serve --model=unsloth-Inkling-2-Mini-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
-      },
-      {
-       "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n\nOn a stock host (8 MiB memlock) start loom-serve as `systemd-run --user --pty --same-dir -p SystemCallFilter=~io_uring_setup -p SystemCallErrorNumber=ENOSYS loom-serve ...` (no root; IREE falls back to its POSIX proactor), or raise `ulimit -l`."
-      }
-     ],
-     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
-     "fetch": "loom-fetch huggingface:local/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=unsloth-Inkling-2-Mini-loom",
-     "serve": "loom-serve --model=unsloth-Inkling-2-Mini-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "661b934ab4b065350837a91e47db2a2591d83e3b"
-    },
-    "radeon-r9700": {
-     "blocks": [
-      {
-       "kind": "text",
-       "text": "Open your GPU and copy its commands."
-      },
-      {
-       "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:local/unsloth-Inkling-2-Mini-loom:chat-r9700 --materialize=copy --output=unsloth-Inkling-2-Mini-loom\nloom-serve --model=unsloth-Inkling-2-Mini-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
-      },
-      {
-       "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
-      }
-     ],
-     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
-     "fetch": "loom-fetch huggingface:local/unsloth-Inkling-2-Mini-loom:chat-r9700 --materialize=copy --output=unsloth-Inkling-2-Mini-loom",
-     "serve": "loom-serve --model=unsloth-Inkling-2-Mini-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "661b934ab4b065350837a91e47db2a2591d83e3b"
-    }
-   },
-   "shared_request": {
-    "heading": "Send a request",
-    "blocks": [
-     {
-      "kind": "text",
-      "text": "In another terminal (`reasoning_effort` is set to `none`):"
-     },
-     {
-      "kind": "code",
-      "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"thinkingmachines/Inkling-2-Mini\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"none\"}'"
-     }
-    ],
-    "source_revision": "661b934ab4b065350837a91e47db2a2591d83e3b"
+    "source_revision": "97b6081a5cb88823af9b77c92fa7283e39f85c16"
    }
   },
   {
@@ -8258,7 +7747,7 @@ window.LOOM_DATA = {
    "checkpoint": "Inkling-2-Mini-UD-Q4_K_XL",
    "name": "Inkling-2-Mini",
    "repo": "loom-fun/unsloth-Inkling-2-Mini-loom",
-   "revision": "6ec81997edb40e72c0487fb45c9cc84df10dca03",
+   "revision": "52a3057a0f2afa4ee4e5ece9f4644a7ce7c7e670",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -8540,7 +8029,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=Inkling-2-Mini",
      "serve": "loom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "6ec81997edb40e72c0487fb45c9cc84df10dca03"
+     "source_revision": "52a3057a0f2afa4ee4e5ece9f4644a7ce7c7e670"
     }
    },
    "shared_request": {
@@ -8555,7 +8044,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Inkling-2-Mini\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "6ec81997edb40e72c0487fb45c9cc84df10dca03"
+    "source_revision": "52a3057a0f2afa4ee4e5ece9f4644a7ce7c7e670"
    }
   },
   {
@@ -8563,7 +8052,7 @@ window.LOOM_DATA = {
    "checkpoint": "JoyAI-LLM-Flash-IQ4_XS",
    "name": "JoyAI-LLM-Flash",
    "repo": "loom-fun/jdopensource-JoyAI-LLM-Flash-loom",
-   "revision": "b4787e7927e3863b612b50c13c69207efaa7806e",
+   "revision": "560cb4ae38392cff5e0f6ed557a3f13f77d84c71",
    "status": null,
    "license": "mit",
    "service": {
@@ -8764,7 +8253,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/jdopensource-JoyAI-LLM-Flash-loom:chat --materialize=copy --output=JoyAI-LLM-Flash-loom",
      "serve": "loom-serve --model=JoyAI-LLM-Flash-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "b4787e7927e3863b612b50c13c69207efaa7806e"
+     "source_revision": "560cb4ae38392cff5e0f6ed557a3f13f77d84c71"
     }
    },
    "shared_request": {
@@ -8779,7 +8268,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"jdopensource/JoyAI-LLM-Flash\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "b4787e7927e3863b612b50c13c69207efaa7806e"
+    "source_revision": "560cb4ae38392cff5e0f6ed557a3f13f77d84c71"
    }
   },
   {
@@ -8787,7 +8276,7 @@ window.LOOM_DATA = {
    "checkpoint": "Laguna-XS-2.1-Q4_K_M",
    "name": "Laguna-XS-2.1",
    "repo": "loom-fun/ggml-org-Laguna-XS-2.1-loom",
-   "revision": "640cfee4a72a1336888459ba83948d5d74ab9f44",
+   "revision": "623b6add6b8e15f8f0205fbee892496e628f3151",
    "status": null,
    "license": "mit",
    "service": {
@@ -9179,7 +8668,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat --materialize=copy --output=Laguna-XS-2.1",
      "serve": "loom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "640cfee4a72a1336888459ba83948d5d74ab9f44"
+     "source_revision": "623b6add6b8e15f8f0205fbee892496e628f3151"
     },
     "radeon-r9700": {
      "blocks": [
@@ -9199,7 +8688,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat-r9700 --materialize=copy --output=Laguna-XS-2.1",
      "serve": "loom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "640cfee4a72a1336888459ba83948d5d74ab9f44"
+     "source_revision": "623b6add6b8e15f8f0205fbee892496e628f3151"
     }
    },
    "shared_request": {
@@ -9214,7 +8703,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"poolside/Laguna-XS-2.1\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "640cfee4a72a1336888459ba83948d5d74ab9f44"
+    "source_revision": "623b6add6b8e15f8f0205fbee892496e628f3151"
    }
   },
   {
@@ -9222,7 +8711,7 @@ window.LOOM_DATA = {
    "checkpoint": "LFM2.5-24B-A2B-Q4_K_M",
    "name": "LFM2.5-24B-A2B",
    "repo": "loom-fun/ggml-org-LFM2.5-24B-A2B-loom",
-   "revision": "3b49cd0dae777287b865fea27e82f2dae3577567",
+   "revision": "2c7ea601f523c21e78ccf87d0ec9db7c3e475fce",
    "status": null,
    "license": "mit",
    "service": {
@@ -9812,7 +9301,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-LFM2.5-24B-A2B-loom:chat --output=LFM2.5-24B-A2B",
      "serve": "loom-serve --model=LFM2.5-24B-A2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "3b49cd0dae777287b865fea27e82f2dae3577567"
+     "source_revision": "2c7ea601f523c21e78ccf87d0ec9db7c3e475fce"
     },
     "radeon-r9700": {
      "blocks": [
@@ -9832,7 +9321,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-LFM2.5-24B-A2B-loom:chat --output=LFM2.5-24B-A2B",
      "serve": "loom-serve --model=LFM2.5-24B-A2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "3b49cd0dae777287b865fea27e82f2dae3577567"
+     "source_revision": "2c7ea601f523c21e78ccf87d0ec9db7c3e475fce"
     }
    },
    "shared_request": {
@@ -9847,7 +9336,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"LiquidAI/LFM2.5-24B-A2B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "3b49cd0dae777287b865fea27e82f2dae3577567"
+    "source_revision": "2c7ea601f523c21e78ccf87d0ec9db7c3e475fce"
    }
   },
   {
@@ -9855,7 +9344,7 @@ window.LOOM_DATA = {
    "checkpoint": "LFM3-1.7B-Q4_K_M",
    "name": "LFM3-1.7B",
    "repo": "loom-fun/bartowski-LFM3-1.7B-loom",
-   "revision": "d12e51c1b4b5c383d27dd8c70e34368a35544ab2",
+   "revision": "26fd2184e9d620a2411e155efbf7c666f019d629",
    "status": null,
    "license": "mit",
    "service": {
@@ -10314,7 +9803,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-LFM3-1.7B-loom:chat --output=LFM3-1.7B",
      "serve": "loom-serve --model=LFM3-1.7B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "d12e51c1b4b5c383d27dd8c70e34368a35544ab2"
+     "source_revision": "26fd2184e9d620a2411e155efbf7c666f019d629"
     },
     "radeon-r9700": {
      "blocks": [
@@ -10334,7 +9823,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-LFM3-1.7B-loom:chat-r9700 --output=LFM3-1.7B",
      "serve": "loom-serve --model=LFM3-1.7B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "d12e51c1b4b5c383d27dd8c70e34368a35544ab2"
+     "source_revision": "26fd2184e9d620a2411e155efbf7c666f019d629"
     }
    },
    "shared_request": {
@@ -10349,7 +9838,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"LiquidAI/LFM3-1.7B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "d12e51c1b4b5c383d27dd8c70e34368a35544ab2"
+    "source_revision": "26fd2184e9d620a2411e155efbf7c666f019d629"
    }
   },
   {
@@ -10357,7 +9846,7 @@ window.LOOM_DATA = {
    "checkpoint": "LFM3-Omni-2B-Q4_K_M",
    "name": "LFM3-Omni-2B",
    "repo": "loom-fun/ggml-org-LFM3-Omni-2B-loom",
-   "revision": "255cbc6848c7409a7e4ffa61da30504cf81ccbdf",
+   "revision": "d041689ca40a1a4dc3b7a3e1abc412fab063d0e4",
    "status": null,
    "license": "mit",
    "service": {
@@ -10895,7 +10384,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-LFM3-Omni-2B-loom:chat --output=LFM3-Omni-2B",
      "serve": "loom-serve --model=LFM3-Omni-2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "255cbc6848c7409a7e4ffa61da30504cf81ccbdf"
+     "source_revision": "d041689ca40a1a4dc3b7a3e1abc412fab063d0e4"
     },
     "radeon-r9700": {
      "blocks": [
@@ -10915,7 +10404,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-LFM3-Omni-2B-loom:chat-r9700 --output=LFM3-Omni-2B",
      "serve": "loom-serve --model=LFM3-Omni-2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "255cbc6848c7409a7e4ffa61da30504cf81ccbdf"
+     "source_revision": "d041689ca40a1a4dc3b7a3e1abc412fab063d0e4"
     }
    },
    "shared_request": {
@@ -10930,7 +10419,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"LiquidAI/LFM3-Omni-2B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "255cbc6848c7409a7e4ffa61da30504cf81ccbdf"
+    "source_revision": "d041689ca40a1a4dc3b7a3e1abc412fab063d0e4"
    }
   },
   {
@@ -10938,7 +10427,7 @@ window.LOOM_DATA = {
    "checkpoint": "Llama-3.2-3B-Instruct-Q4_K_M",
    "name": "Llama-3.2-3B-Instruct",
    "repo": "loom-fun/unsloth-Llama-3.2-3B-Instruct-loom",
-   "revision": "059df5d329b4e2327ac16e2d2982e4d27eabac28",
+   "revision": "5bbe7a8d3ade0e4f198a38bd9993e18f0de522cb",
    "status": null,
    "license": "mit",
    "service": {
@@ -11514,7 +11003,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Llama-3.2-3B-Instruct-loom:chat --output=Llama-3.2-3B-Instruct",
      "serve": "loom-serve --model=Llama-3.2-3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "059df5d329b4e2327ac16e2d2982e4d27eabac28"
+     "source_revision": "5bbe7a8d3ade0e4f198a38bd9993e18f0de522cb"
     },
     "radeon-r9700": {
      "blocks": [
@@ -11534,7 +11023,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Llama-3.2-3B-Instruct-loom:chat --output=Llama-3.2-3B-Instruct",
      "serve": "loom-serve --model=Llama-3.2-3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "059df5d329b4e2327ac16e2d2982e4d27eabac28"
+     "source_revision": "5bbe7a8d3ade0e4f198a38bd9993e18f0de522cb"
     }
    },
    "shared_request": {
@@ -11549,7 +11038,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-llama/Llama-3.2-3B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "059df5d329b4e2327ac16e2d2982e4d27eabac28"
+    "source_revision": "5bbe7a8d3ade0e4f198a38bd9993e18f0de522cb"
    }
   },
   {
@@ -11557,7 +11046,7 @@ window.LOOM_DATA = {
    "checkpoint": "Mellum2.1-12B-A2.5B-Thinking-Q4_K_M",
    "name": "Mellum2.1-12B-A2.5B-Thinking",
    "repo": "loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom",
-   "revision": "539a50f4899237d7b252608d1a09e63123d12d7f",
+   "revision": "8910b9032013ef65b51f5d8102f7a3c11e13d8f0",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -12175,7 +11664,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom:chat --output=Mellum2.1-12B-A2.5B-Thinking",
      "serve": "loom-serve --model=Mellum2.1-12B-A2.5B-Thinking '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "539a50f4899237d7b252608d1a09e63123d12d7f"
+     "source_revision": "8910b9032013ef65b51f5d8102f7a3c11e13d8f0"
     },
     "radeon-r9700": {
      "blocks": [
@@ -12195,7 +11684,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom:chat --output=Mellum2.1-12B-A2.5B-Thinking",
      "serve": "loom-serve --model=Mellum2.1-12B-A2.5B-Thinking '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "539a50f4899237d7b252608d1a09e63123d12d7f"
+     "source_revision": "8910b9032013ef65b51f5d8102f7a3c11e13d8f0"
     }
    },
    "shared_request": {
@@ -12210,7 +11699,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"JetBrains/Mellum2.1-12B-A2.5B-Thinking\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "539a50f4899237d7b252608d1a09e63123d12d7f"
+    "source_revision": "8910b9032013ef65b51f5d8102f7a3c11e13d8f0"
    }
   },
   {
@@ -12218,7 +11707,7 @@ window.LOOM_DATA = {
    "checkpoint": "MiniCPM-V-4.7-35B-A3B-Q4_K_M",
    "name": "MiniCPM-V-4.7-35B-A3B",
    "repo": "loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom",
-   "revision": "66d3aa06929fdf4d0774043280dafc8c62a4e51d",
+   "revision": "5e76eaae322800a91297a8f76da89b70f1d49e1c",
    "status": null,
    "license": "mit",
    "service": {
@@ -12670,7 +12159,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat --output=MiniCPM-V-4.7-35B-A3B",
      "serve": "loom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "66d3aa06929fdf4d0774043280dafc8c62a4e51d"
+     "source_revision": "5e76eaae322800a91297a8f76da89b70f1d49e1c"
     },
     "radeon-r9700": {
      "blocks": [
@@ -12690,7 +12179,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat-r9700 --output=MiniCPM-V-4.7-35B-A3B",
      "serve": "loom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "66d3aa06929fdf4d0774043280dafc8c62a4e51d"
+     "source_revision": "5e76eaae322800a91297a8f76da89b70f1d49e1c"
     }
    },
    "shared_request": {
@@ -12705,7 +12194,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"openbmb/MiniCPM-V-4.7-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "66d3aa06929fdf4d0774043280dafc8c62a4e51d"
+    "source_revision": "5e76eaae322800a91297a8f76da89b70f1d49e1c"
    }
   },
   {
@@ -12713,7 +12202,7 @@ window.LOOM_DATA = {
    "checkpoint": "model.safetensors",
    "name": "Qwen3.8-27B-Quark-AWQ-MXFP4",
    "repo": "loom-fun/amd-Qwen3.8-27B-Quark-AWQ-MXFP4-loom",
-   "revision": "a999be30c6539c77a030e961748416892b06ac73",
+   "revision": "e88ea8002766e08bdd6d6fa8c91a515fe706f926",
    "status": null,
    "license": "mit",
    "service": {
@@ -13187,7 +12676,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/amd-Qwen3.8-27B-Quark-AWQ-MXFP4-loom:chat-r9700 --materialize=copy --output=qwen3.8-27b-mxfp4",
      "serve": "loom-serve --model=qwen3.8-27b-mxfp4 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "a999be30c6539c77a030e961748416892b06ac73"
+     "source_revision": "e88ea8002766e08bdd6d6fa8c91a515fe706f926"
     }
    },
    "shared_request": {
@@ -13202,7 +12691,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"qwen3.8-27b-mxfp4\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "a999be30c6539c77a030e961748416892b06ac73"
+    "source_revision": "e88ea8002766e08bdd6d6fa8c91a515fe706f926"
    }
   },
   {
@@ -13210,7 +12699,7 @@ window.LOOM_DATA = {
    "checkpoint": "Muse-Glimmer-30B-Q4_K_M",
    "name": "Muse-Glimmer-30B",
    "repo": "loom-fun/ggml-org-Muse-Glimmer-30B-loom",
-   "revision": "c6343f276ce4180f50f941a810bf5e30a9f8e1f5",
+   "revision": "f5b01be7f4efc3cf7364a068029befaab818174d",
    "status": null,
    "license": "mit",
    "service": {
@@ -13860,7 +13349,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Muse-Glimmer-30B-loom:chat --output=final",
      "serve": "loom-serve --model=final '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "c6343f276ce4180f50f941a810bf5e30a9f8e1f5"
+     "source_revision": "f5b01be7f4efc3cf7364a068029befaab818174d"
     },
     "radeon-r9700": {
      "blocks": [
@@ -13880,7 +13369,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Muse-Glimmer-30B-loom:chat-r9700 --output=final",
      "serve": "loom-serve --model=final '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "c6343f276ce4180f50f941a810bf5e30a9f8e1f5"
+     "source_revision": "f5b01be7f4efc3cf7364a068029befaab818174d"
     }
    },
    "shared_request": {
@@ -13895,7 +13384,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "c6343f276ce4180f50f941a810bf5e30a9f8e1f5"
+    "source_revision": "f5b01be7f4efc3cf7364a068029befaab818174d"
    }
   },
   {
@@ -13903,7 +13392,7 @@ window.LOOM_DATA = {
    "checkpoint": "Nanbeige_Nanbeige4.3-33B-Q4_K_M",
    "name": "Nanbeige_Nanbeige4.3-33B",
    "repo": "loom-fun/bartowski-Nanbeige4.3-33B-loom",
-   "revision": "986bbecf9e91e0ef31de490ac1c0b28a4c46d493",
+   "revision": "59b3215caad0c225f7d34d56aa7ed1d0daf86fae",
    "status": null,
    "license": "mit",
    "service": {
@@ -14508,7 +13997,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Nanbeige4.3-33B-loom:chat --output=Nanbeige4.3-33B",
      "serve": "loom-serve --model=Nanbeige4.3-33B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "986bbecf9e91e0ef31de490ac1c0b28a4c46d493"
+     "source_revision": "59b3215caad0c225f7d34d56aa7ed1d0daf86fae"
     },
     "radeon-r9700": {
      "blocks": [
@@ -14528,7 +14017,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Nanbeige4.3-33B-loom:chat-r9700 --output=Nanbeige4.3-33B",
      "serve": "loom-serve --model=Nanbeige4.3-33B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "986bbecf9e91e0ef31de490ac1c0b28a4c46d493"
+     "source_revision": "59b3215caad0c225f7d34d56aa7ed1d0daf86fae"
     }
    },
    "shared_request": {
@@ -14543,7 +14032,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Nanbeige/Nanbeige4.3-33B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "986bbecf9e91e0ef31de490ac1c0b28a4c46d493"
+    "source_revision": "59b3215caad0c225f7d34d56aa7ed1d0daf86fae"
    }
   },
   {
@@ -14551,7 +14040,7 @@ window.LOOM_DATA = {
    "checkpoint": "Nemotron-3.5-Bolt-E4B-Q4_K_M",
    "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
    "repo": "loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom",
-   "revision": "cf9059843cc2f5f5f0759c18e28015e90a678a76",
+   "revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa",
    "status": null,
    "license": "mit",
    "service": {
@@ -15223,7 +14712,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom:chat --output=nemotron-3.5-bolt-e4b",
      "serve": "loom-serve --model=nemotron-3.5-bolt-e4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "cf9059843cc2f5f5f0759c18e28015e90a678a76"
+     "source_revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa"
     },
     "radeon-r9700": {
      "blocks": [
@@ -15243,7 +14732,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom:chat --output=nemotron-3.5-bolt-e4b",
      "serve": "loom-serve --model=nemotron-3.5-bolt-e4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "cf9059843cc2f5f5f0759c18e28015e90a678a76"
+     "source_revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa"
     }
    },
    "shared_request": {
@@ -15258,7 +14747,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"nemotron-3.5-bolt-e4b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "cf9059843cc2f5f5f0759c18e28015e90a678a76"
+    "source_revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa"
    }
   },
   {
@@ -15266,7 +14755,7 @@ window.LOOM_DATA = {
    "checkpoint": "Ornith-1.0-35B-Q4_K_M",
    "name": "Ornith-1.0-35B",
    "repo": "loom-fun/lmstudio-community-Ornith-1.0-35B-loom",
-   "revision": "4d53e87747a10d7ef6c7adc0858e6d30e54989b8",
+   "revision": "843cfea61f71f253dc17a60457dd73810d08863e",
    "status": null,
    "license": "mit",
    "service": {
@@ -15724,7 +15213,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat --output=Ornith-1.0-35B",
      "serve": "loom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "4d53e87747a10d7ef6c7adc0858e6d30e54989b8"
+     "source_revision": "843cfea61f71f253dc17a60457dd73810d08863e"
     },
     "radeon-r9700": {
      "blocks": [
@@ -15744,7 +15233,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/lmstudio-community-Ornith-1.0-35B-loom:chat-r9700 --output=Ornith-1.0-35B",
      "serve": "loom-serve --model=Ornith-1.0-35B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "4d53e87747a10d7ef6c7adc0858e6d30e54989b8"
+     "source_revision": "843cfea61f71f253dc17a60457dd73810d08863e"
     }
    },
    "shared_request": {
@@ -15759,7 +15248,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ornith-ai/Ornith-1.0-35B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "4d53e87747a10d7ef6c7adc0858e6d30e54989b8"
+    "source_revision": "843cfea61f71f253dc17a60457dd73810d08863e"
    }
   },
   {
@@ -15767,7 +15256,7 @@ window.LOOM_DATA = {
    "checkpoint": "Ornith-1.0-9B-Q4_K_M",
    "name": "Ornith-1.0-9B",
    "repo": "loom-fun/unsloth-Ornith-1.0-9B-loom",
-   "revision": "dff6b66ed20512c86ec2f847bfe78fc6b5589149",
+   "revision": "7a0bd41ac074a046dbaed0c3eaed7269af1f2a3d",
    "status": null,
    "license": "mit",
    "service": {
@@ -16443,7 +15932,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Ornith-1.0-9B-loom:chat --materialize=copy --output=Ornith-1.0-9B",
      "serve": "loom-serve --model=Ornith-1.0-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "dff6b66ed20512c86ec2f847bfe78fc6b5589149"
+     "source_revision": "7a0bd41ac074a046dbaed0c3eaed7269af1f2a3d"
     },
     "radeon-r9700": {
      "blocks": [
@@ -16463,7 +15952,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Ornith-1.0-9B-loom:chat --materialize=copy --output=Ornith-1.0-9B",
      "serve": "loom-serve --model=Ornith-1.0-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "dff6b66ed20512c86ec2f847bfe78fc6b5589149"
+     "source_revision": "7a0bd41ac074a046dbaed0c3eaed7269af1f2a3d"
     },
     "gfx1201-16gb": {
      "blocks": [
@@ -16483,7 +15972,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Ornith-1.0-9B-loom:chat-16gb --materialize=copy --output=Ornith-1.0-9B",
      "serve": "loom-serve --model=Ornith-1.0-9B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=15000000000 --state_slab_bytes=4mib --weight_slab_bytes=64mib --parameter_mode=preload",
-     "source_revision": "dff6b66ed20512c86ec2f847bfe78fc6b5589149"
+     "source_revision": "7a0bd41ac074a046dbaed0c3eaed7269af1f2a3d"
     }
    },
    "shared_request": {
@@ -16498,7 +15987,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"deepreinforce-ai/Ornith-1.0-9B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "dff6b66ed20512c86ec2f847bfe78fc6b5589149"
+    "source_revision": "7a0bd41ac074a046dbaed0c3eaed7269af1f2a3d"
    }
   },
   {
@@ -16506,7 +15995,7 @@ window.LOOM_DATA = {
    "checkpoint": "Ornith-1.5-122B-Q4_K_M",
    "name": "Ornith-1.5-122B",
    "repo": "loom-fun/bartowski-Ornith-1.5-122B-loom",
-   "revision": "549484e582abe6c5014b27d76a82fc5f63c7c45f",
+   "revision": "bab1687aca75ebed8d71eb76bfcf5574b18ecd9a",
    "status": null,
    "license": "mit",
    "service": {
@@ -16761,7 +16250,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-122B-loom:chat --materialize=copy --output=Ornith-1.5-122B",
      "serve": "loom-serve --model=Ornith-1.5-122B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "549484e582abe6c5014b27d76a82fc5f63c7c45f"
+     "source_revision": "bab1687aca75ebed8d71eb76bfcf5574b18ecd9a"
     }
    },
    "shared_request": {
@@ -16776,7 +16265,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ornith-ai/Ornith-1.5-122B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "549484e582abe6c5014b27d76a82fc5f63c7c45f"
+    "source_revision": "bab1687aca75ebed8d71eb76bfcf5574b18ecd9a"
    }
   },
   {
@@ -16784,7 +16273,7 @@ window.LOOM_DATA = {
    "checkpoint": "Ornith-1.5-35B-A3B-Q4_K_M",
    "name": "Ornith-1.5-35B-A3B",
    "repo": "loom-fun/bartowski-Ornith-1.5-35B-A3B-loom",
-   "revision": "a04f7adb325c45a30c8c9a5196bc4bac3e98fb9e",
+   "revision": "9b31751f5ff66c5c7ebf7d7ae5b7b41b7207767a",
    "status": null,
    "license": "mit",
    "service": {
@@ -17228,7 +16717,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-35B-A3B-loom:chat --materialize=copy --output=Ornith-1.5-35B-A3B",
      "serve": "loom-serve --model=Ornith-1.5-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "a04f7adb325c45a30c8c9a5196bc4bac3e98fb9e"
+     "source_revision": "9b31751f5ff66c5c7ebf7d7ae5b7b41b7207767a"
     },
     "radeon-r9700": {
      "blocks": [
@@ -17248,7 +16737,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-35B-A3B-loom:chat-r9700 --materialize=copy --output=Ornith-1.5-35B-A3B",
      "serve": "loom-serve --model=Ornith-1.5-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "a04f7adb325c45a30c8c9a5196bc4bac3e98fb9e"
+     "source_revision": "9b31751f5ff66c5c7ebf7d7ae5b7b41b7207767a"
     }
    },
    "shared_request": {
@@ -17263,7 +16752,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ornith-ai/Ornith-1.5-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "a04f7adb325c45a30c8c9a5196bc4bac3e98fb9e"
+    "source_revision": "9b31751f5ff66c5c7ebf7d7ae5b7b41b7207767a"
    }
   },
   {
@@ -17271,7 +16760,7 @@ window.LOOM_DATA = {
    "checkpoint": "Ornith-1.5-9B-Q4_K_M",
    "name": "Ornith-1.5-9B",
    "repo": "loom-fun/bartowski-Ornith-1.5-9B-loom",
-   "revision": "674dc0aa7acff8ead58d2a570c79457987c3b808",
+   "revision": "c03783b5f2414f803fede878b70ee796bd52bfd0",
    "status": null,
    "license": "mit",
    "service": {
@@ -17937,7 +17426,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-9B-loom:chat --output=Ornith-1.5-9B",
      "serve": "loom-serve --model=Ornith-1.5-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "674dc0aa7acff8ead58d2a570c79457987c3b808"
+     "source_revision": "c03783b5f2414f803fede878b70ee796bd52bfd0"
     },
     "radeon-r9700": {
      "blocks": [
@@ -17957,7 +17446,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-9B-loom:chat --output=Ornith-1.5-9B",
      "serve": "loom-serve --model=Ornith-1.5-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "674dc0aa7acff8ead58d2a570c79457987c3b808"
+     "source_revision": "c03783b5f2414f803fede878b70ee796bd52bfd0"
     }
    },
    "shared_request": {
@@ -17972,7 +17461,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ornith-ai/Ornith-1.5-9B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "674dc0aa7acff8ead58d2a570c79457987c3b808"
+    "source_revision": "c03783b5f2414f803fede878b70ee796bd52bfd0"
    }
   },
   {
@@ -17980,7 +17469,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen2.5-0.5B-Instruct-Q4_K_M",
    "name": "Qwen2.5-0.5B-Instruct",
    "repo": "loom-fun/bartowski-Qwen2.5-0.5B-Instruct-loom",
-   "revision": "b8847464d74844af21beec5605d39fc9bbb399bf",
+   "revision": "975ba27471d51428d7a0bb6cb859a143463f7c08",
    "status": null,
    "license": "mit",
    "service": {
@@ -18569,7 +18058,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-0.5B-Instruct-loom:chat --output=Qwen2.5-0.5B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-0.5B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "b8847464d74844af21beec5605d39fc9bbb399bf"
+     "source_revision": "975ba27471d51428d7a0bb6cb859a143463f7c08"
     },
     "radeon-r9700": {
      "blocks": [
@@ -18589,7 +18078,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-0.5B-Instruct-loom:chat-r9700 --output=Qwen2.5-0.5B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-0.5B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "b8847464d74844af21beec5605d39fc9bbb399bf"
+     "source_revision": "975ba27471d51428d7a0bb6cb859a143463f7c08"
     }
    },
    "shared_request": {
@@ -18604,7 +18093,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen2.5-0.5B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "b8847464d74844af21beec5605d39fc9bbb399bf"
+    "source_revision": "975ba27471d51428d7a0bb6cb859a143463f7c08"
    }
   },
   {
@@ -18612,7 +18101,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen2.5-1.5B-Instruct-Q4_K_M",
    "name": "Qwen2.5-1.5B-Instruct",
    "repo": "loom-fun/bartowski-Qwen2.5-1.5B-Instruct-loom",
-   "revision": "a8d93a29029f6f659f82ad010686ea9d2e7f55f6",
+   "revision": "b0af45147007aaa30487857a3277e10bdd00ca33",
    "status": null,
    "license": "mit",
    "service": {
@@ -19203,7 +18692,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-1.5B-Instruct-loom:chat --output=Qwen2.5-1.5B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-1.5B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "a8d93a29029f6f659f82ad010686ea9d2e7f55f6"
+     "source_revision": "b0af45147007aaa30487857a3277e10bdd00ca33"
     },
     "radeon-r9700": {
      "blocks": [
@@ -19223,7 +18712,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-1.5B-Instruct-loom:chat-r9700 --output=Qwen2.5-1.5B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-1.5B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "a8d93a29029f6f659f82ad010686ea9d2e7f55f6"
+     "source_revision": "b0af45147007aaa30487857a3277e10bdd00ca33"
     }
    },
    "shared_request": {
@@ -19238,7 +18727,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen2.5-1.5B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "a8d93a29029f6f659f82ad010686ea9d2e7f55f6"
+    "source_revision": "b0af45147007aaa30487857a3277e10bdd00ca33"
    }
   },
   {
@@ -19246,7 +18735,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen2.5-32B-Instruct-Q4_K_M",
    "name": "Qwen2.5-32B-Instruct",
    "repo": "loom-fun/bartowski-Qwen2.5-32B-Instruct-loom",
-   "revision": "0a1b947e8df5866de1386cab1bbf0493d2625af3",
+   "revision": "ae18b98311dfcc9936ce2037bd1b0a82f36575a7",
    "status": null,
    "license": "mit",
    "service": {
@@ -19829,7 +19318,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-32B-Instruct-loom:chat --output=Qwen2.5-32B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-32B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "0a1b947e8df5866de1386cab1bbf0493d2625af3"
+     "source_revision": "ae18b98311dfcc9936ce2037bd1b0a82f36575a7"
     },
     "radeon-r9700": {
      "blocks": [
@@ -19849,7 +19338,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-32B-Instruct-loom:chat-r9700 --output=Qwen2.5-32B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-32B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "0a1b947e8df5866de1386cab1bbf0493d2625af3"
+     "source_revision": "ae18b98311dfcc9936ce2037bd1b0a82f36575a7"
     }
    },
    "shared_request": {
@@ -19864,7 +19353,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen2.5-32B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "0a1b947e8df5866de1386cab1bbf0493d2625af3"
+    "source_revision": "ae18b98311dfcc9936ce2037bd1b0a82f36575a7"
    }
   },
   {
@@ -19872,7 +19361,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen2.5-7B-Instruct-Q4_K_M",
    "name": "Qwen2.5-7B-Instruct",
    "repo": "loom-fun/bartowski-Qwen2.5-7B-Instruct-loom",
-   "revision": "ad39d2f7ba665540e3e981f951907b935e577e01",
+   "revision": "9983f81830f9de40712fd74dad40a32bbdd60980",
    "status": null,
    "license": "mit",
    "service": {
@@ -20462,7 +19951,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-7B-Instruct-loom:chat --output=Qwen2.5-7B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-7B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "ad39d2f7ba665540e3e981f951907b935e577e01"
+     "source_revision": "9983f81830f9de40712fd74dad40a32bbdd60980"
     },
     "radeon-r9700": {
      "blocks": [
@@ -20482,7 +19971,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-7B-Instruct-loom:chat --output=Qwen2.5-7B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-7B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "ad39d2f7ba665540e3e981f951907b935e577e01"
+     "source_revision": "9983f81830f9de40712fd74dad40a32bbdd60980"
     }
    },
    "shared_request": {
@@ -20497,7 +19986,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen2.5-7B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "ad39d2f7ba665540e3e981f951907b935e577e01"
+    "source_revision": "9983f81830f9de40712fd74dad40a32bbdd60980"
    }
   },
   {
@@ -20505,7 +19994,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen2.5-VL-7B-Instruct-Q4_K_M",
    "name": "Qwen2.5-VL-7B-Instruct",
    "repo": "loom-fun/ggml-org-Qwen2.5-VL-7B-Instruct-loom",
-   "revision": "202754cfcd4db740e1368608425afbc7c832af6c",
+   "revision": "ef0a1fea6f75ceb236e41f53deb993cc9c77c5e5",
    "status": null,
    "license": "mit",
    "service": {
@@ -21099,7 +20588,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen2.5-VL-7B-Instruct-loom:chat --output=Qwen2.5-VL-7B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-VL-7B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "202754cfcd4db740e1368608425afbc7c832af6c"
+     "source_revision": "ef0a1fea6f75ceb236e41f53deb993cc9c77c5e5"
     },
     "radeon-r9700": {
      "blocks": [
@@ -21119,7 +20608,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen2.5-VL-7B-Instruct-loom:chat --output=Qwen2.5-VL-7B-Instruct",
      "serve": "loom-serve --model=Qwen2.5-VL-7B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "202754cfcd4db740e1368608425afbc7c832af6c"
+     "source_revision": "ef0a1fea6f75ceb236e41f53deb993cc9c77c5e5"
     }
    },
    "shared_request": {
@@ -21134,7 +20623,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen2.5-VL-7B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "202754cfcd4db740e1368608425afbc7c832af6c"
+    "source_revision": "ef0a1fea6f75ceb236e41f53deb993cc9c77c5e5"
    }
   },
   {
@@ -21142,7 +20631,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-0.6B-Q4_K_M",
    "name": "Qwen3-0.6B",
    "repo": "loom-fun/unsloth-Qwen3-0.6B-loom",
-   "revision": "539591c342d2d84d1d0056790ad4b5e77bada9f4",
+   "revision": "53d5b1cfe6bb253458221384f83d6b2419a11e56",
    "status": null,
    "license": "mit",
    "service": {
@@ -21668,7 +21157,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-0.6B-loom:chat --materialize=copy --output=Qwen3-0.6B",
      "serve": "loom-serve --model=Qwen3-0.6B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "539591c342d2d84d1d0056790ad4b5e77bada9f4"
+     "source_revision": "53d5b1cfe6bb253458221384f83d6b2419a11e56"
     },
     "radeon-r9700": {
      "blocks": [
@@ -21688,7 +21177,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-0.6B-loom:chat-r9700 --materialize=copy --output=Qwen3-0.6B",
      "serve": "loom-serve --model=Qwen3-0.6B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "539591c342d2d84d1d0056790ad4b5e77bada9f4"
+     "source_revision": "53d5b1cfe6bb253458221384f83d6b2419a11e56"
     }
    },
    "shared_request": {
@@ -21703,7 +21192,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-0.6B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "539591c342d2d84d1d0056790ad4b5e77bada9f4"
+    "source_revision": "53d5b1cfe6bb253458221384f83d6b2419a11e56"
    }
   },
   {
@@ -21711,7 +21200,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-1.7B-Q4_K_M",
    "name": "Qwen3-1.7B",
    "repo": "loom-fun/ggml-org-Qwen3-1.7B-loom",
-   "revision": "b264f08528ff21e61fcb5bfb81d660e4fcb5f203",
+   "revision": "b7b3ec8e8ffb3796ce0f347560a660d0beab04f6",
    "status": null,
    "license": "mit",
    "service": {
@@ -22296,7 +21785,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-1.7B-loom:chat --output=Qwen3-1.7B",
      "serve": "loom-serve --model=Qwen3-1.7B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "b264f08528ff21e61fcb5bfb81d660e4fcb5f203"
+     "source_revision": "b7b3ec8e8ffb3796ce0f347560a660d0beab04f6"
     },
     "radeon-r9700": {
      "blocks": [
@@ -22316,7 +21805,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-1.7B-loom:chat-r9700 --output=Qwen3-1.7B",
      "serve": "loom-serve --model=Qwen3-1.7B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "b264f08528ff21e61fcb5bfb81d660e4fcb5f203"
+     "source_revision": "b7b3ec8e8ffb3796ce0f347560a660d0beab04f6"
     }
    },
    "shared_request": {
@@ -22331,7 +21820,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-1.7B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "b264f08528ff21e61fcb5bfb81d660e4fcb5f203"
+    "source_revision": "b7b3ec8e8ffb3796ce0f347560a660d0beab04f6"
    }
   },
   {
@@ -22339,7 +21828,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-14B-Q4_K_M",
    "name": "Qwen3-14B",
    "repo": "loom-fun/ggml-org-Qwen3-14B-loom",
-   "revision": "b3c6179631a4783df3de7186ccd473c625fa4971",
+   "revision": "b85d098f0512078cef389cdb07f8e35c598bed24",
    "status": null,
    "license": "mit",
    "service": {
@@ -22929,7 +22418,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-14B-loom:chat --output=Qwen3-14B",
      "serve": "loom-serve --model=Qwen3-14B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "b3c6179631a4783df3de7186ccd473c625fa4971"
+     "source_revision": "b85d098f0512078cef389cdb07f8e35c598bed24"
     },
     "radeon-r9700": {
      "blocks": [
@@ -22949,7 +22438,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-14B-loom:chat --output=Qwen3-14B",
      "serve": "loom-serve --model=Qwen3-14B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "b3c6179631a4783df3de7186ccd473c625fa4971"
+     "source_revision": "b85d098f0512078cef389cdb07f8e35c598bed24"
     }
    },
    "shared_request": {
@@ -22964,7 +22453,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-14B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "b3c6179631a4783df3de7186ccd473c625fa4971"
+    "source_revision": "b85d098f0512078cef389cdb07f8e35c598bed24"
    }
   },
   {
@@ -22972,7 +22461,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-30B-A3B-Instruct-2507-Q4_K_M",
    "name": "Qwen3-30B-A3B-Instruct-2507",
    "repo": "loom-fun/unsloth-Qwen3-30B-A3B-Instruct-2507-loom",
-   "revision": "140a4ebc783dd6b1f50ca01153442856fb28a4b1",
+   "revision": "9c7bcd6b16397fd949e15f2f76a3a6dd89f9d153",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -23552,7 +23041,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-30B-A3B-Instruct-2507-loom:chat --output=Qwen3-30B-A3B-Instruct-2507",
      "serve": "loom-serve --model=Qwen3-30B-A3B-Instruct-2507 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "140a4ebc783dd6b1f50ca01153442856fb28a4b1"
+     "source_revision": "9c7bcd6b16397fd949e15f2f76a3a6dd89f9d153"
     },
     "radeon-r9700": {
      "blocks": [
@@ -23572,7 +23061,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-30B-A3B-Instruct-2507-loom:chat-r9700 --output=Qwen3-30B-A3B-Instruct-2507",
      "serve": "loom-serve --model=Qwen3-30B-A3B-Instruct-2507 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "140a4ebc783dd6b1f50ca01153442856fb28a4b1"
+     "source_revision": "9c7bcd6b16397fd949e15f2f76a3a6dd89f9d153"
     }
    },
    "shared_request": {
@@ -23587,7 +23076,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-30B-A3B-Instruct-2507\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "140a4ebc783dd6b1f50ca01153442856fb28a4b1"
+    "source_revision": "9c7bcd6b16397fd949e15f2f76a3a6dd89f9d153"
    }
   },
   {
@@ -23595,7 +23084,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-4B-Instruct-2507-Q4_K_M",
    "name": "Qwen3-4B-Instruct-2507",
    "repo": "loom-fun/unsloth-Qwen3-4B-Instruct-2507-loom",
-   "revision": "bb671a20e3566f41485e57a38269bc50a87b16f9",
+   "revision": "19dd039f65f609085f99237fdfa599f84ea0ae4d",
    "status": null,
    "license": "mit",
    "service": {
@@ -24194,7 +23683,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-4B-Instruct-2507-loom:chat --output=Qwen3-4B-Instruct-2507",
      "serve": "loom-serve --model=Qwen3-4B-Instruct-2507 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "bb671a20e3566f41485e57a38269bc50a87b16f9"
+     "source_revision": "19dd039f65f609085f99237fdfa599f84ea0ae4d"
     },
     "radeon-r9700": {
      "blocks": [
@@ -24214,7 +23703,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-4B-Instruct-2507-loom:chat-r9700 --output=Qwen3-4B-Instruct-2507",
      "serve": "loom-serve --model=Qwen3-4B-Instruct-2507 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "bb671a20e3566f41485e57a38269bc50a87b16f9"
+     "source_revision": "19dd039f65f609085f99237fdfa599f84ea0ae4d"
     }
    },
    "shared_request": {
@@ -24229,7 +23718,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-4B-Instruct-2507\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "bb671a20e3566f41485e57a38269bc50a87b16f9"
+    "source_revision": "19dd039f65f609085f99237fdfa599f84ea0ae4d"
    }
   },
   {
@@ -24237,7 +23726,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-4B-Q4_K_M",
    "name": "Qwen3-4B",
    "repo": "loom-fun/ggml-org-Qwen3-4B-loom",
-   "revision": "6ecc5c06a97f72019a5f1ee2544ac33151e58949",
+   "revision": "906e02d2b3e46d90dd4cf42b0178998d1d7c275c",
    "status": null,
    "license": "mit",
    "service": {
@@ -24889,7 +24378,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-4B-loom:chat --output=Qwen3-4B",
      "serve": "loom-serve --model=Qwen3-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "6ecc5c06a97f72019a5f1ee2544ac33151e58949"
+     "source_revision": "906e02d2b3e46d90dd4cf42b0178998d1d7c275c"
     },
     "radeon-r9700": {
      "blocks": [
@@ -24909,7 +24398,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-4B-loom:chat --output=Qwen3-4B",
      "serve": "loom-serve --model=Qwen3-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "6ecc5c06a97f72019a5f1ee2544ac33151e58949"
+     "source_revision": "906e02d2b3e46d90dd4cf42b0178998d1d7c275c"
     }
    },
    "shared_request": {
@@ -24924,7 +24413,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-4B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "6ecc5c06a97f72019a5f1ee2544ac33151e58949"
+    "source_revision": "906e02d2b3e46d90dd4cf42b0178998d1d7c275c"
    }
   },
   {
@@ -24932,7 +24421,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-8B-Q4_K_M",
    "name": "Qwen3-8B",
    "repo": "loom-fun/unsloth-Qwen3-8B-loom",
-   "revision": "e4e96d7bbba9942f6faf2baf037cfed2c497700f",
+   "revision": "95bdbab6fbb38e826649d882ae4a9e2e81058b80",
    "status": null,
    "license": "mit",
    "service": {
@@ -25572,7 +25061,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-8B-loom:chat --output=Qwen3-8B",
      "serve": "loom-serve --model=Qwen3-8B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "e4e96d7bbba9942f6faf2baf037cfed2c497700f"
+     "source_revision": "95bdbab6fbb38e826649d882ae4a9e2e81058b80"
     },
     "radeon-r9700": {
      "blocks": [
@@ -25592,7 +25081,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-8B-loom:chat --output=Qwen3-8B",
      "serve": "loom-serve --model=Qwen3-8B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "e4e96d7bbba9942f6faf2baf037cfed2c497700f"
+     "source_revision": "95bdbab6fbb38e826649d882ae4a9e2e81058b80"
     }
    },
    "shared_request": {
@@ -25607,7 +25096,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-8B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "e4e96d7bbba9942f6faf2baf037cfed2c497700f"
+    "source_revision": "95bdbab6fbb38e826649d882ae4a9e2e81058b80"
    }
   },
   {
@@ -25615,7 +25104,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M",
    "name": "Qwen3-Coder-30B-A3B-Instruct",
    "repo": "loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom",
-   "revision": "56ac4bd1fa944b6fd467ccf46128f79949cdbd15",
+   "revision": "407c4a9ccfccced7e586ad4f61f959ec97450e3e",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -26253,7 +25742,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat --output=Qwen3-Coder-30B-A3B-Instruct",
      "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "56ac4bd1fa944b6fd467ccf46128f79949cdbd15"
+     "source_revision": "407c4a9ccfccced7e586ad4f61f959ec97450e3e"
     },
     "radeon-r9700": {
      "blocks": [
@@ -26273,7 +25762,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat-r9700 --output=Qwen3-Coder-30B-A3B-Instruct",
      "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "56ac4bd1fa944b6fd467ccf46128f79949cdbd15"
+     "source_revision": "407c4a9ccfccced7e586ad4f61f959ec97450e3e"
     }
    },
    "shared_request": {
@@ -26288,7 +25777,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-Coder-30B-A3B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "56ac4bd1fa944b6fd467ccf46128f79949cdbd15"
+    "source_revision": "407c4a9ccfccced7e586ad4f61f959ec97450e3e"
    }
   },
   {
@@ -26296,7 +25785,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-VL-4B-Instruct-Q4_K_M",
    "name": "Qwen3-VL-4B-Instruct",
    "repo": "loom-fun/unsloth-Qwen3-VL-4B-Instruct-loom",
-   "revision": "e217af419bde100c6920b312e89d0b7057b8f131",
+   "revision": "8d8000208706562114359dd0332bc6967d541e27",
    "status": null,
    "license": "mit",
    "service": {
@@ -26903,7 +26392,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-VL-4B-Instruct-loom:chat --output=Qwen3-VL-4B-Instruct",
      "serve": "loom-serve --model=Qwen3-VL-4B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "e217af419bde100c6920b312e89d0b7057b8f131"
+     "source_revision": "8d8000208706562114359dd0332bc6967d541e27"
     },
     "radeon-r9700": {
      "blocks": [
@@ -26923,7 +26412,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-VL-4B-Instruct-loom:chat-r9700 --output=Qwen3-VL-4B-Instruct",
      "serve": "loom-serve --model=Qwen3-VL-4B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "e217af419bde100c6920b312e89d0b7057b8f131"
+     "source_revision": "8d8000208706562114359dd0332bc6967d541e27"
     }
    },
    "shared_request": {
@@ -26938,7 +26427,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-VL-4B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "e217af419bde100c6920b312e89d0b7057b8f131"
+    "source_revision": "8d8000208706562114359dd0332bc6967d541e27"
    }
   },
   {
@@ -26946,7 +26435,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3-VL-8B-Instruct-Q4_K_M",
    "name": "Qwen3-VL-8B-Instruct",
    "repo": "loom-fun/unsloth-Qwen3-VL-8B-Instruct-loom",
-   "revision": "a4f20fb03540538c5571276cb87d858cc5cd980e",
+   "revision": "71a2e1b273a0aadf29b0b7e0ec4dfbdcd8a04f67",
    "status": null,
    "license": "mit",
    "service": {
@@ -27545,7 +27034,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-VL-8B-Instruct-loom:chat --output=Qwen3-VL-8B-Instruct",
      "serve": "loom-serve --model=Qwen3-VL-8B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "a4f20fb03540538c5571276cb87d858cc5cd980e"
+     "source_revision": "71a2e1b273a0aadf29b0b7e0ec4dfbdcd8a04f67"
     },
     "radeon-r9700": {
      "blocks": [
@@ -27565,7 +27054,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-VL-8B-Instruct-loom:chat-r9700 --output=Qwen3-VL-8B-Instruct",
      "serve": "loom-serve --model=Qwen3-VL-8B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "a4f20fb03540538c5571276cb87d858cc5cd980e"
+     "source_revision": "71a2e1b273a0aadf29b0b7e0ec4dfbdcd8a04f67"
     }
    },
    "shared_request": {
@@ -27580,7 +27069,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-VL-8B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
      }
     ],
-    "source_revision": "a4f20fb03540538c5571276cb87d858cc5cd980e"
+    "source_revision": "71a2e1b273a0aadf29b0b7e0ec4dfbdcd8a04f67"
    }
   },
   {
@@ -27588,7 +27077,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.5-0.8B-Q4_K_M",
    "name": "Qwen3.5-0.8B",
    "repo": "loom-fun/unsloth-Qwen3.5-0.8B-loom",
-   "revision": "70b49f33597fa52562084cb4927331c97274b414",
+   "revision": "c694be5fc77a37e17d92f9433369d51a9a4c898e",
    "status": null,
    "license": "mit",
    "service": {
@@ -28058,7 +27547,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-0.8B-loom:chat --output=Qwen3.5-0.8B",
      "serve": "loom-serve --model=Qwen3.5-0.8B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "70b49f33597fa52562084cb4927331c97274b414"
+     "source_revision": "c694be5fc77a37e17d92f9433369d51a9a4c898e"
     },
     "radeon-r9700": {
      "blocks": [
@@ -28078,7 +27567,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-0.8B-loom:chat --output=Qwen3.5-0.8B",
      "serve": "loom-serve --model=Qwen3.5-0.8B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "70b49f33597fa52562084cb4927331c97274b414"
+     "source_revision": "c694be5fc77a37e17d92f9433369d51a9a4c898e"
     }
    },
    "shared_request": {
@@ -28093,7 +27582,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3.5-0.8B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "70b49f33597fa52562084cb4927331c97274b414"
+    "source_revision": "c694be5fc77a37e17d92f9433369d51a9a4c898e"
    }
   },
   {
@@ -28101,7 +27590,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.5-2B-Q4_K_M",
    "name": "Qwen3.5-2B",
    "repo": "loom-fun/unsloth-Qwen3.5-2B-loom",
-   "revision": "33db3e8e93bb07da8502641b7755acc3196dd1e7",
+   "revision": "0cda97057e7ddadb7e472c665a9b6de5c828b411",
    "status": null,
    "license": "mit",
    "service": {
@@ -28576,7 +28065,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-2B-loom:chat --output=Qwen3.5-2B",
      "serve": "loom-serve --model=Qwen3.5-2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "33db3e8e93bb07da8502641b7755acc3196dd1e7"
+     "source_revision": "0cda97057e7ddadb7e472c665a9b6de5c828b411"
     },
     "radeon-r9700": {
      "blocks": [
@@ -28596,7 +28085,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-2B-loom:chat --output=Qwen3.5-2B",
      "serve": "loom-serve --model=Qwen3.5-2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "33db3e8e93bb07da8502641b7755acc3196dd1e7"
+     "source_revision": "0cda97057e7ddadb7e472c665a9b6de5c828b411"
     }
    },
    "shared_request": {
@@ -28611,7 +28100,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3.5-2B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "33db3e8e93bb07da8502641b7755acc3196dd1e7"
+    "source_revision": "0cda97057e7ddadb7e472c665a9b6de5c828b411"
    }
   },
   {
@@ -28619,7 +28108,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.5-35B-A3B-Q4_K_M",
    "name": "Qwen3.5-35B-A3B",
    "repo": "loom-fun/unsloth-Qwen3.5-35B-A3B-loom",
-   "revision": "e1211ff9f4e2f19603ef13ddeda7b14941db9a8f",
+   "revision": "d1f494e68e4326195cecde338a03cb30f621618b",
    "status": null,
    "license": null,
    "service": {
@@ -29477,7 +28966,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-35B-A3B-loom:chat --materialize=copy --output=Qwen3.5-35B-A3B",
      "serve": "loom-serve --model=Qwen3.5-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "e1211ff9f4e2f19603ef13ddeda7b14941db9a8f"
+     "source_revision": "d1f494e68e4326195cecde338a03cb30f621618b"
     },
     "radeon-r9700": {
      "blocks": [
@@ -29497,7 +28986,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-35B-A3B-loom:chat-r9700 --materialize=copy --output=Qwen3.5-35B-A3B",
      "serve": "loom-serve --model=Qwen3.5-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "e1211ff9f4e2f19603ef13ddeda7b14941db9a8f"
+     "source_revision": "d1f494e68e4326195cecde338a03cb30f621618b"
     }
    },
    "shared_request": {
@@ -29512,7 +29001,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3.5-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "e1211ff9f4e2f19603ef13ddeda7b14941db9a8f"
+    "source_revision": "d1f494e68e4326195cecde338a03cb30f621618b"
    }
   },
   {
@@ -29520,7 +29009,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.5-4B-Q4_K_M",
    "name": "Qwen3.5-4B",
    "repo": "loom-fun/unsloth-Qwen3.5-4B-loom",
-   "revision": "2ead9060abc6459cac2adf34348484622eadcfa5",
+   "revision": "a7262c05792a326477b226487235a35d238635be",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -30214,7 +29703,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-4B-loom:chat --output=Qwen3.5-4B",
      "serve": "loom-serve --model=Qwen3.5-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "2ead9060abc6459cac2adf34348484622eadcfa5"
+     "source_revision": "a7262c05792a326477b226487235a35d238635be"
     },
     "radeon-r9700": {
      "blocks": [
@@ -30234,7 +29723,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-4B-loom:chat --output=Qwen3.5-4B",
      "serve": "loom-serve --model=Qwen3.5-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "2ead9060abc6459cac2adf34348484622eadcfa5"
+     "source_revision": "a7262c05792a326477b226487235a35d238635be"
     }
    },
    "shared_request": {
@@ -30249,7 +29738,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3.5-4B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "2ead9060abc6459cac2adf34348484622eadcfa5"
+    "source_revision": "a7262c05792a326477b226487235a35d238635be"
    }
   },
   {
@@ -30257,7 +29746,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.5-9B-Q4_K_M",
    "name": "Qwen3.5-9B",
    "repo": "loom-fun/unsloth-Qwen3.5-9B-loom",
-   "revision": "e77e84ebe46921c5f49cd301ec099e5dea7e2e97",
+   "revision": "43b00cbe4899fb431a853dd1b6373198ee9aa8ed",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -30930,7 +30419,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-9B-loom:chat --output=Qwen3.5-9B",
      "serve": "loom-serve --model=Qwen3.5-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "e77e84ebe46921c5f49cd301ec099e5dea7e2e97"
+     "source_revision": "43b00cbe4899fb431a853dd1b6373198ee9aa8ed"
     },
     "radeon-r9700": {
      "blocks": [
@@ -30950,7 +30439,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.5-9B-loom:chat --output=Qwen3.5-9B",
      "serve": "loom-serve --model=Qwen3.5-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "e77e84ebe46921c5f49cd301ec099e5dea7e2e97"
+     "source_revision": "43b00cbe4899fb431a853dd1b6373198ee9aa8ed"
     }
    },
    "shared_request": {
@@ -30965,7 +30454,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3.5-9B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "e77e84ebe46921c5f49cd301ec099e5dea7e2e97"
+    "source_revision": "43b00cbe4899fb431a853dd1b6373198ee9aa8ed"
    }
   },
   {
@@ -30973,7 +30462,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.6-27B-Q4_K_M",
    "name": "Qwen3.6-27B",
    "repo": "loom-fun/ggml-org-Qwen3.6-27B-loom",
-   "revision": "f86d908dd9e7caaf8312c4f753a600c3dfdc6ad8",
+   "revision": "66ed6efd7fd98f3d834a74c1fbb8f554a297b1c9",
    "status": null,
    "license": "mit",
    "service": {
@@ -31417,7 +30906,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3.6-27B-loom:chat --materialize=copy --output=Qwen3.6-27B",
      "serve": "loom-serve --model=Qwen3.6-27B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "f86d908dd9e7caaf8312c4f753a600c3dfdc6ad8"
+     "source_revision": "66ed6efd7fd98f3d834a74c1fbb8f554a297b1c9"
     },
     "radeon-r9700": {
      "blocks": [
@@ -31437,7 +30926,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3.6-27B-loom:chat-r9700 --materialize=copy --output=Qwen3.6-27B",
      "serve": "loom-serve --model=Qwen3.6-27B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "f86d908dd9e7caaf8312c4f753a600c3dfdc6ad8"
+     "source_revision": "66ed6efd7fd98f3d834a74c1fbb8f554a297b1c9"
     }
    },
    "shared_request": {
@@ -31452,7 +30941,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3.6-27B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "f86d908dd9e7caaf8312c4f753a600c3dfdc6ad8"
+    "source_revision": "66ed6efd7fd98f3d834a74c1fbb8f554a297b1c9"
    }
   },
   {
@@ -31460,7 +30949,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.6-35B-A3B-Q4_K_M",
    "name": "Qwen3.6-35B-A3B",
    "repo": "loom-fun/ggml-org-Qwen3.6-35B-A3B-loom",
-   "revision": "9a06cc9ba5ca93e2de3a5fa40b2ad4e415d191fe",
+   "revision": "478a3a860b555ffa39619e9b1821387f68e2ab21",
    "status": null,
    "license": "mit",
    "service": {
@@ -31907,7 +31396,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3.6-35B-A3B-loom:chat --materialize=copy --output=Qwen3.6-35B-A3B",
      "serve": "loom-serve --model=Qwen3.6-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "9a06cc9ba5ca93e2de3a5fa40b2ad4e415d191fe"
+     "source_revision": "478a3a860b555ffa39619e9b1821387f68e2ab21"
     },
     "radeon-r9700": {
      "blocks": [
@@ -31927,7 +31416,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3.6-35B-A3B-loom:chat-r9700 --materialize=copy --output=Qwen3.6-35B-A3B",
      "serve": "loom-serve --model=Qwen3.6-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "9a06cc9ba5ca93e2de3a5fa40b2ad4e415d191fe"
+     "source_revision": "478a3a860b555ffa39619e9b1821387f68e2ab21"
     }
    },
    "shared_request": {
@@ -31942,7 +31431,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3.6-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "9a06cc9ba5ca93e2de3a5fa40b2ad4e415d191fe"
+    "source_revision": "478a3a860b555ffa39619e9b1821387f68e2ab21"
    }
   },
   {
@@ -31950,7 +31439,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.8-27B-Q4_K_M",
    "name": "Qwen3.8-27B",
    "repo": "loom-fun/bartowski-Qwen3.8-27B-loom",
-   "revision": "72c7b31df8591df17a647d3ea341b78461297d47",
+   "revision": "aaba7408ad083370ec9140b55dede535bc319a23",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -32791,7 +32280,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen3.8-27B-loom:chat --output=qwen3.8-27b",
      "serve": "loom-serve --model=qwen3.8-27b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "72c7b31df8591df17a647d3ea341b78461297d47"
+     "source_revision": "aaba7408ad083370ec9140b55dede535bc319a23"
     },
     "radeon-r9700": {
      "blocks": [
@@ -32811,7 +32300,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen3.8-27B-loom:chat-r9700 --output=qwen3.8-27b",
      "serve": "loom-serve --model=qwen3.8-27b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "72c7b31df8591df17a647d3ea341b78461297d47"
+     "source_revision": "aaba7408ad083370ec9140b55dede535bc319a23"
     }
    },
    "shared_request": {
@@ -32826,7 +32315,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"qwen3.8-27b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "72c7b31df8591df17a647d3ea341b78461297d47"
+    "source_revision": "aaba7408ad083370ec9140b55dede535bc319a23"
    }
   },
   {
@@ -32834,7 +32323,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.8-27B-UD-Q4_K_XL",
    "name": "Qwen3.8-27B",
    "repo": "loom-fun/unsloth-Qwen3.8-27B-UD-Q4_K_XL",
-   "revision": "2d57b15ac28abad4ba6775e8c1d03d2a2115a967",
+   "revision": "d8f0cc14af75d3327e5caca7acbf7b0955598320",
    "status": null,
    "license": "mit",
    "service": {
@@ -33760,7 +33249,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.8-27B-UD-Q4_K_XL:chat --output=qwen3.8-27b-ud-q4_k_xl",
      "serve": "loom-serve --model=qwen3.8-27b-ud-q4_k_xl '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "2d57b15ac28abad4ba6775e8c1d03d2a2115a967"
+     "source_revision": "d8f0cc14af75d3327e5caca7acbf7b0955598320"
     },
     "radeon-r9700": {
      "blocks": [
@@ -33780,7 +33269,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.8-27B-UD-Q4_K_XL:chat-r9700 --output=qwen3.8-27b-ud-q4_k_xl",
      "serve": "loom-serve --model=qwen3.8-27b-ud-q4_k_xl '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "2d57b15ac28abad4ba6775e8c1d03d2a2115a967"
+     "source_revision": "d8f0cc14af75d3327e5caca7acbf7b0955598320"
     }
    },
    "shared_request": {
@@ -33795,7 +33284,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"qwen3.8-27b-ud-q4_k_xl\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "2d57b15ac28abad4ba6775e8c1d03d2a2115a967"
+    "source_revision": "d8f0cc14af75d3327e5caca7acbf7b0955598320"
    }
   },
   {
@@ -33803,7 +33292,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.8-Flash-Next-UD-Q4_K_XL",
    "name": "Qwen3.8-Flash-Next",
    "repo": "loom-fun/unsloth-Qwen3.8-Flash-Next-loom",
-   "revision": "d847c21bc93c0c6bc45752a9edaf91d80ac74490",
+   "revision": "070416f3546a39c7a15c548a7b3da6c45d17b0da",
    "status": null,
    "license": "mit",
    "service": {
@@ -34058,7 +33547,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.8-Flash-Next-loom:vision-mtp --materialize=copy --output=Qwen3.8-Flash-Next-loom",
      "serve": "loom-serve --model=Qwen3.8-Flash-Next-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "d847c21bc93c0c6bc45752a9edaf91d80ac74490"
+     "source_revision": "070416f3546a39c7a15c548a7b3da6c45d17b0da"
     }
    },
    "shared_request": {
@@ -34073,7 +33562,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"unsloth-Qwen3.8-Flash-Next-loom\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "d847c21bc93c0c6bc45752a9edaf91d80ac74490"
+    "source_revision": "070416f3546a39c7a15c548a7b3da6c45d17b0da"
    }
   },
   {
@@ -34081,7 +33570,7 @@ window.LOOM_DATA = {
    "checkpoint": "Sage-A1.5-Q4_K_M",
    "name": "Sage-A1.5-Q4_K_M",
    "repo": "loom-fun/InternScience-Sage-A1.5-loom",
-   "revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258",
+   "revision": "723c1b88e7088c4c5508a1f11fa1ee607fe10138",
    "status": null,
    "license": "mit",
    "service": {
@@ -34535,7 +34024,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat --output=Sage-A1.5",
      "serve": "loom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258"
+     "source_revision": "723c1b88e7088c4c5508a1f11fa1ee607fe10138"
     },
     "radeon-r9700": {
      "blocks": [
@@ -34555,7 +34044,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/InternScience-Sage-A1.5-loom:chat-r9700 --output=Sage-A1.5",
      "serve": "loom-serve --model=Sage-A1.5 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258"
+     "source_revision": "723c1b88e7088c4c5508a1f11fa1ee607fe10138"
     }
    },
    "shared_request": {
@@ -34570,7 +34059,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"InternScience/Sage-A1.5\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "9d13d0ef848022d8ab9fe2feea54f819f6fa3258"
+    "source_revision": "723c1b88e7088c4c5508a1f11fa1ee607fe10138"
    }
   },
   {
@@ -34578,7 +34067,7 @@ window.LOOM_DATA = {
    "checkpoint": "Spark-X2.5-4B-Q4_K_M",
    "name": "Spark-X2.5-4B",
    "repo": "loom-fun/XHToken-Spark-X2.5-4B-loom",
-   "revision": "c3a3f9bd1907f5afcecc285a65b05e33871556d6",
+   "revision": "4083b68773b471fda19964fb4ce0f8918f0050f6",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -35189,7 +34678,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/XHToken-Spark-X2.5-4B-loom:chat --output=Spark-X2.5-4B",
      "serve": "loom-serve --model=Spark-X2.5-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "c3a3f9bd1907f5afcecc285a65b05e33871556d6"
+     "source_revision": "4083b68773b471fda19964fb4ce0f8918f0050f6"
     },
     "radeon-r9700": {
      "blocks": [
@@ -35209,7 +34698,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/XHToken-Spark-X2.5-4B-loom:chat-r9700 --output=Spark-X2.5-4B",
      "serve": "loom-serve --model=Spark-X2.5-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "c3a3f9bd1907f5afcecc285a65b05e33871556d6"
+     "source_revision": "4083b68773b471fda19964fb4ce0f8918f0050f6"
     }
    },
    "shared_request": {
@@ -35224,7 +34713,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"XHToken/Spark-X2.5-4B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "c3a3f9bd1907f5afcecc285a65b05e33871556d6"
+    "source_revision": "4083b68773b471fda19964fb4ce0f8918f0050f6"
    }
   },
   {
@@ -35232,7 +34721,7 @@ window.LOOM_DATA = {
    "checkpoint": "Spark-X2.6-4B-Q4_K_M",
    "name": "Spark-X2.6-4B",
    "repo": "loom-fun/bartowski-Spark-X2.6-4B-loom",
-   "revision": "2000b4fa5c92b4b7f36a1f567cafd2829c5780c0",
+   "revision": "75e1cb4e9ae9a4999f54d20b41c244b71a4de601",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -35877,7 +35366,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Spark-X2.6-4B-loom:chat --output=Spark-X2.6-4B",
      "serve": "loom-serve --model=Spark-X2.6-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "2000b4fa5c92b4b7f36a1f567cafd2829c5780c0"
+     "source_revision": "75e1cb4e9ae9a4999f54d20b41c244b71a4de601"
     },
     "radeon-r9700": {
      "blocks": [
@@ -35897,7 +35386,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/bartowski-Spark-X2.6-4B-loom:chat-r9700 --output=Spark-X2.6-4B",
      "serve": "loom-serve --model=Spark-X2.6-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "2000b4fa5c92b4b7f36a1f567cafd2829c5780c0"
+     "source_revision": "75e1cb4e9ae9a4999f54d20b41c244b71a4de601"
     }
    },
    "shared_request": {
@@ -35912,7 +35401,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"XHToken/Spark-X2.6-4B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "2000b4fa5c92b4b7f36a1f567cafd2829c5780c0"
+    "source_revision": "75e1cb4e9ae9a4999f54d20b41c244b71a4de601"
    }
   }
  ]

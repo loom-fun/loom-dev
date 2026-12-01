@@ -3,7 +3,7 @@
   "checkpoint": "Qwen3-0.6B-Q4_K_M",
   "name": "Qwen3-0.6B",
   "repo": "loom-fun/unsloth-Qwen3-0.6B-loom",
-  "revision": "539591c342d2d84d1d0056790ad4b5e77bada9f4",
+  "revision": "53d5b1cfe6bb253458221384f83d6b2419a11e56",
   "status": null,
   "license": "mit",
   "service": {
@@ -529,7 +529,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-0.6B-loom:chat --materialize=copy --output=Qwen3-0.6B",
       "serve": "loom-serve --model=Qwen3-0.6B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "539591c342d2d84d1d0056790ad4b5e77bada9f4"
+      "source_revision": "53d5b1cfe6bb253458221384f83d6b2419a11e56"
     },
     "radeon-r9700": {
       "blocks": [
@@ -549,7 +549,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-0.6B-loom:chat-r9700 --materialize=copy --output=Qwen3-0.6B",
       "serve": "loom-serve --model=Qwen3-0.6B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "539591c342d2d84d1d0056790ad4b5e77bada9f4"
+      "source_revision": "53d5b1cfe6bb253458221384f83d6b2419a11e56"
     }
   },
   "shared_request": {
@@ -564,6 +564,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-0.6B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "539591c342d2d84d1d0056790ad4b5e77bada9f4"
+    "source_revision": "53d5b1cfe6bb253458221384f83d6b2419a11e56"
   }
 }
