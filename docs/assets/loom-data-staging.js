@@ -18,7 +18,7 @@ window.LOOM_DATA = {
    "short": "Strix Halo",
    "spec": "gfx1151, 128 GB unified memory",
    "preset_suffix": "",
-   "models": 24
+   "models": 25
   },
   {
    "id": "radeon-r9700",
@@ -26,7 +26,7 @@ window.LOOM_DATA = {
    "short": "Radeon R9700",
    "spec": "gfx1201, 32 GB",
    "preset_suffix": "-r9700",
-   "models": 18
+   "models": 19
   }
  ],
  "models": [
@@ -9257,6 +9257,594 @@ window.LOOM_DATA = {
      }
     ],
     "source_revision": "9e3c79dd4863a6db141c85d4f68213641964d5fb"
+   }
+  },
+  {
+   "schema": "loom-summary/1",
+   "checkpoint": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M",
+   "name": "Qwen3-Coder-30B-A3B-Instruct",
+   "repo": "loom-fun-staging/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom",
+   "revision": "4f9d06a856dc417edae215178a41467eb61a8d65",
+   "status": null,
+   "license": "apache-2.0",
+   "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+   },
+   "weights": {
+    "checkpoint": {
+     "repo": "ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+     "file": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+     "quant": "Q4_K_M",
+     "revision": "0ca51122012fe4a20dc82988ee58780b008ce4e3",
+     "sha256": "f6050b4da22869aa3fb9d94bb3314e9fc5a027d4741c1f97761c387d6b2b2335",
+     "size": 17988419552
+    },
+    "drafter": {
+     "repo": "Anbeeld/Qwen3-Coder-30B-A3B-DFlash-GGUF",
+     "file": "Qwen3-Coder-30B-A3B-DFlash-Q4_K_M.gguf",
+     "quant": "Q4_K_M"
+    },
+    "projector": null
+   },
+   "serve": {
+    "device": "amdgpu",
+    "memory_bytes": 55000000000,
+    "context_tokens": 262144,
+    "rows": 4,
+    "max_tokens": 4096,
+    "presets": [
+     "chat",
+     "chat-r9700"
+    ]
+   },
+   "features": {
+    "api": "yes",
+    "audio": "unknown",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "unknown",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "n/a",
+    "sampling": "yes",
+    "speculative_decoding": "yes",
+    "thinking": "n/a",
+    "tool_calling": "yes"
+   },
+   "performance": {
+    "baselines": {
+     "vulkan": {
+      "args": "1-stream rows: -ngl 99 -cram 0 --spec-type draft-dflash --spec-draft-model hf:Anbeeld/Qwen3-Coder-30B-A3B-DFlash-GGUF/Qwen3-Coder-30B-A3B-DFlash-Q4_K_M.gguf --spec-draft-n-max 15 -ngld 99 -c 36864 -np 1; 4 streams: -ngl 99 -cram 0 -c 147456 -np 4",
+      "name": "llama.cpp",
+      "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
+      "version": "llamacpp-vulkan/b12211",
+      "date": "2026-11-13",
+      "source": {
+       "kind": "devlab",
+       "run": "43390795404",
+       "url": "https://github.com/loom-fun/loom-skills/actions/runs/43390795404/job/131769975653"
+      },
+      "metrics": {
+       "decode": {
+        "llamacpp": 17.7
+       },
+       "decode_2k": {
+        "llamacpp": 22.8
+       },
+       "decode_32k": {
+        "llamacpp": 9.8
+       },
+       "prefill_16k": {
+        "llamacpp": 705.0
+       },
+       "prefill_1k": {
+        "llamacpp": 1100.4
+       },
+       "prefill_2k": {
+        "llamacpp": 1133.6
+       },
+       "prefill_32k": {
+        "llamacpp": 478.7
+       },
+       "prefill_8k": {
+        "llamacpp": 933.7
+       },
+       "streams4": {
+        "llamacpp": 136.7
+       }
+      }
+     }
+    },
+    "date": null,
+    "llamacpp_build": "b1374",
+    "drafting": {
+     "loom": "DFlash, depth 1",
+     "llamacpp": "draft-dflash, n-max 15"
+    },
+    "source": null,
+    "metrics": {
+     "decode": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "decode_2k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "decode_32k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_1k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_2k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_8k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_16k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_32k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "streams4": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "spec_acceptance": {
+      "loom": 0.76,
+      "llamacpp": null,
+      "speedup": null
+     }
+    },
+    "not_applicable": [],
+    "devlab": {
+     "date": "2026-12-01",
+     "source": {
+      "kind": "devlab",
+      "run": "46580008808",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46580008808"
+     },
+     "metrics": {
+      "decode": {
+       "loom": 67.65,
+       "llamacpp": 28.9,
+       "speedup": 2.34
+      },
+      "decode_2k": {
+       "loom": 59.07,
+       "llamacpp": 33.5,
+       "speedup": 1.76
+      },
+      "decode_32k": {
+       "loom": 34.61,
+       "llamacpp": 18.9,
+       "speedup": 1.83
+      },
+      "prefill_1k": {
+       "loom": 2280.5,
+       "llamacpp": 1498.6,
+       "speedup": 1.52
+      },
+      "prefill_2k": {
+       "loom": 2320.2,
+       "llamacpp": 1517.0,
+       "speedup": 1.53
+      },
+      "prefill_8k": {
+       "loom": 2052.6,
+       "llamacpp": 1256.0,
+       "speedup": 1.63
+      },
+      "prefill_16k": {
+       "loom": 1522.0,
+       "llamacpp": 963.3,
+       "speedup": 1.58
+      },
+      "prefill_32k": {
+       "loom": 958.7,
+       "llamacpp": 648.4,
+       "speedup": 1.48
+      },
+      "streams4": {
+       "loom": 186.75,
+       "llamacpp": 131.7,
+       "speedup": 1.42
+      }
+     }
+    },
+    "programs_sha256": "c87a2347cbcee5c2547a5cec3d0131133a7ec3e5e92ca3d49f0ea5bbfaaf88c7"
+   },
+   "gates": {
+    "summary": {
+     "pass": 12,
+     "fail": 2,
+     "unknown": 0,
+     "n/a": 3
+    },
+    "status": {
+     "kernel_tests": "fail",
+     "golden": "pass",
+     "compare": "pass",
+     "vision": "n/a",
+     "consistency": "pass",
+     "spec": "pass",
+     "agent": "pass",
+     "agent_think_off": "n/a",
+     "sampling": "pass",
+     "decision": "n/a",
+     "logits": "pass",
+     "build": "pass",
+     "compile": "pass",
+     "context_admit": "pass",
+     "functional:chat": "pass",
+     "functional:tool_calling": "pass",
+     "kernel:compile": "fail"
+    }
+   },
+   "primary_device": "strix-halo",
+   "remeasure": null,
+   "devices": {
+    "radeon-r9700": {
+     "state": null,
+     "remeasure": null,
+     "memory_bytes": 34000000000,
+     "context_tokens": 262144,
+     "performance": {
+      "baselines": {
+       "vulkan": {
+        "args": "-ngl 99 -cram 0 --spec-type draft-dflash --spec-draft-model hf:Anbeeld/Qwen3-Coder-30B-A3B-DFlash-GGUF/Qwen3-Coder-30B-A3B-DFlash-Q4_K_M.gguf --spec-draft-n-max 15 -ngld 99 -c 36864 -np 1",
+        "name": "llama.cpp",
+        "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
+        "version": "llamacpp-vulkan/b12211",
+        "date": "2026-11-14",
+        "source": {
+         "kind": "devlab",
+         "run": "43633426669",
+         "url": "https://github.com/loom-fun/loom-skills/actions/runs/43633426669/job/132564945408"
+        },
+        "metrics": {
+         "decode": {
+          "llamacpp": 44.9
+         },
+         "decode_2k": {
+          "llamacpp": 56.0
+         },
+         "decode_32k": {
+          "llamacpp": 31.5
+         },
+         "prefill_16k": {
+          "llamacpp": 2295.8
+         },
+         "prefill_1k": {
+          "llamacpp": 3282.1
+         },
+         "prefill_2k": {
+          "llamacpp": 3399.1
+         },
+         "prefill_32k": {
+          "llamacpp": 1599.7
+         },
+         "prefill_8k": {
+          "llamacpp": 2925.0
+         },
+         "streams4": {
+          "llamacpp": 297.4
+         }
+        }
+       }
+      },
+      "date": null,
+      "llamacpp_build": "b1375",
+      "drafting": {
+       "loom": "DFlash, depth 1",
+       "llamacpp": "draft-dflash, n-max 15"
+      },
+      "source": null,
+      "metrics": {
+       "decode": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "decode_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "decode_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_1k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_8k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_16k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "streams4": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "spec_acceptance": {
+        "loom": 0.75,
+        "llamacpp": null,
+        "speedup": null
+       }
+      },
+      "not_applicable": [],
+      "devlab": {
+       "date": "2026-12-01",
+       "source": {
+        "kind": "devlab",
+        "run": "46580008808",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46580008808"
+       },
+       "metrics": {
+        "decode": {
+         "loom": 158.135,
+         "llamacpp": 54.8,
+         "speedup": 2.89
+        },
+        "decode_2k": {
+         "loom": 131.26999999999998,
+         "llamacpp": 64.1,
+         "speedup": 2.05
+        },
+        "decode_32k": {
+         "loom": 67.37,
+         "llamacpp": 42.7,
+         "speedup": 1.58
+        },
+        "prefill_1k": {
+         "loom": 6787.9,
+         "llamacpp": 4423.0,
+         "speedup": 1.53
+        },
+        "prefill_2k": {
+         "loom": 6759.1,
+         "llamacpp": 4506.0,
+         "speedup": 1.5
+        },
+        "prefill_8k": {
+         "loom": 6221.65,
+         "llamacpp": 3819.8,
+         "speedup": 1.63
+        },
+        "prefill_16k": {
+         "loom": 4834.25,
+         "llamacpp": 3005.8,
+         "speedup": 1.61
+        },
+        "prefill_32k": {
+         "loom": 3083.3999999999996,
+         "llamacpp": 2106.8,
+         "speedup": 1.46
+        },
+        "streams4": {
+         "loom": 469.8,
+         "llamacpp": 277.6,
+         "speedup": 1.69
+        }
+       }
+      },
+      "programs_sha256": "c87a2347cbcee5c2547a5cec3d0131133a7ec3e5e92ca3d49f0ea5bbfaaf88c7"
+     },
+     "gates": {
+      "summary": {
+       "pass": 106,
+       "fail": 1,
+       "unknown": 0,
+       "n/a": 3
+      },
+      "status": {
+       "kernel_tests": "pass",
+       "golden": "pass",
+       "compare": "pass",
+       "vision": "n/a",
+       "consistency": "pass",
+       "spec": "pass",
+       "agent": "pass",
+       "agent_think_off": "n/a",
+       "sampling": "pass",
+       "decision": "n/a",
+       "logits": "fail",
+       "build": "pass",
+       "compile": "pass",
+       "context_admit": "pass",
+       "functional:chat": "pass",
+       "functional:tool_calling": "pass",
+       "kernel:attention_bigpool": "pass",
+       "kernel:attention_chain": "pass",
+       "kernel:attention_chain_listed": "pass",
+       "kernel:attention_chain_lv": "pass",
+       "kernel:attention_gqa": "pass",
+       "kernel:cov_g_mv_q4_k_k10240_q8_r2": "pass",
+       "kernel:cov_g_mv_q4_k_k10240_t16_q8_r32": "pass",
+       "kernel:cov_g_mv_q4_k_k10240_t4_q8_r2": "pass",
+       "kernel:cov_g_mv_q4_k_k10240_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_swiglu_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_swiglu_t16_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_swiglu_t4_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_swiglu_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_t16_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_t4_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k2048_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k4096_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k4096_t16_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k4096_t4_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k4096_t8_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k6144_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k6144_t16_q8": "pass",
+       "kernel:cov_g_mv_q4_k_k6144_t4_q8_r1": "pass",
+       "kernel:cov_g_mv_q4_k_k6144_t8_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k2048_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k2048_t16_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k2048_t4_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k2048_t8_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k6144_q8_r1": "pass",
+       "kernel:cov_g_mv_q6_k_k6144_t16_q8": "pass",
+       "kernel:cov_g_mv_q6_k_k6144_t4_q8_r1": "pass",
+       "kernel:cov_g_mv_q6_k_k6144_t8_q8": "pass",
+       "kernel:dfl_attention": "pass",
+       "kernel:embed": "pass",
+       "kernel:flash_batch_invariant_order": "pass",
+       "kernel:flash_batch_invariant_s0": "pass",
+       "kernel:flash_batch_invariant_s5": "pass",
+       "kernel:flash_batch_invariant_szero": "pass",
+       "kernel:flash_cut_invariant_c48": "pass",
+       "kernel:flash_cut_invariant_c53": "pass",
+       "kernel:flash_cut_invariant_c75": "pass",
+       "kernel:flash_masked_keys_p0": "pass",
+       "kernel:flash_masked_keys_p301": "pass",
+       "kernel:flash_masked_keys_p40": "pass",
+       "kernel:flash_masked_keys_whole": "pass",
+       "kernel:flash_prefill": "pass",
+       "kernel:flash_prefill_deep_both": "pass",
+       "kernel:flash_prefill_deep_deep": "pass",
+       "kernel:flash_prefill_deep_one": "pass",
+       "kernel:flash_prefill_rows": "pass",
+       "kernel:flash_prefill_runs": "pass",
+       "kernel:flash_prefill_stale": "pass",
+       "kernel:gm_q8_0_st_128": "pass",
+       "kernel:gm_q8_0_st_256": "pass",
+       "kernel:gm_q8_0_st_512": "pass",
+       "kernel:head_argmax": "pass",
+       "kernel:head_spans12": "pass",
+       "kernel:head_spans16": "pass",
+       "kernel:logits_export": "pass",
+       "kernel:moe_chain_0": "pass",
+       "kernel:moe_combine": "pass",
+       "kernel:moe_combine_sorted": "pass",
+       "kernel:moe_gemm_0": "pass",
+       "kernel:moe_prefill_0": "pass",
+       "kernel:moe_prefill_0_lv": "pass",
+       "kernel:moe_route": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t1": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t16": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t4": "pass",
+       "kernel:mv_blk_0_attn_output_weight_q8_t8": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t1": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t16": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t4": "pass",
+       "kernel:mv_blk_0_attn_q_weight_q8_t8": "pass",
+       "kernel:pan_plain": "pass",
+       "kernel:pan_plain_lv": "pass",
+       "kernel:pc_gqa": "pass",
+       "kernel:post_add_norm_rs": "pass",
+       "kernel:post_add_norm_rs_live": "pass",
+       "kernel:post_add_norm_rs_live_lv": "pass",
+       "kernel:propose_head_q4": "pass",
+       "kernel:qk_rope": "pass",
+       "kernel:row_scale_f16": "pass",
+       "kernel:row_scale_f16_live": "pass",
+       "kernel:row_scale_f16_live_all": "pass",
+       "kernel:row_scale_f16_live_all_lv": "pass",
+       "kernel:row_scale_f16_tiles": "pass",
+       "kernel:seg_batch_0": "pass",
+       "kernel:spec_accept": "pass",
+       "kernel:spec_accept_mixed": "pass",
+       "kernel:spec_rmsnorm": "pass",
+       "kernel:spec_rows": "pass",
+       "kernel:spec_token_info": "pass"
+      }
+     }
+    }
+   },
+   "quickstart": {
+    "strix-halo": {
+     "blocks": [
+      {
+       "kind": "text",
+       "text": "Open your GPU and copy its commands."
+      },
+      {
+       "kind": "code",
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat --output=Qwen3-Coder-30B-A3B-Instruct\nloom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+      },
+      {
+       "kind": "text",
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+      }
+     ],
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun-staging/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat --output=Qwen3-Coder-30B-A3B-Instruct",
+     "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "4f9d06a856dc417edae215178a41467eb61a8d65"
+    },
+    "radeon-r9700": {
+     "blocks": [
+      {
+       "kind": "text",
+       "text": "Open your GPU and copy its commands."
+      },
+      {
+       "kind": "code",
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat-r9700 --output=Qwen3-Coder-30B-A3B-Instruct\nloom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+      },
+      {
+       "kind": "text",
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+      }
+     ],
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun-staging/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat-r9700 --output=Qwen3-Coder-30B-A3B-Instruct",
+     "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "4f9d06a856dc417edae215178a41467eb61a8d65"
+    }
+   },
+   "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "In another terminal:"
+     },
+     {
+      "kind": "code",
+      "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-Coder-30B-A3B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+     }
+    ],
+    "source_revision": "4f9d06a856dc417edae215178a41467eb61a8d65"
    }
   },
   {
