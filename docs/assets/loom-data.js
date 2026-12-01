@@ -8366,7 +8366,7 @@ window.LOOM_DATA = {
    "checkpoint": "Laguna-XS-2.1-Q4_K_M",
    "name": "Laguna-XS-2.1",
    "repo": "loom-fun/ggml-org-Laguna-XS-2.1-loom",
-   "revision": "623b6add6b8e15f8f0205fbee892496e628f3151",
+   "revision": "4c1d65245fe6f3e2c8e0e1fc9dd71a06665fa1fa",
    "status": null,
    "license": "mit",
    "service": {
@@ -8391,7 +8391,7 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 81000000000,
+    "memory_bytes": 77000000000,
     "context_tokens": 262144,
     "rows": 4,
     "max_tokens": 4096,
@@ -8402,10 +8402,10 @@ window.LOOM_DATA = {
    },
    "features": {
     "api": "yes",
-    "audio": "n/a",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
-    "image_input": "n/a",
+    "image_input": "unknown",
     "max_output_tokens": "yes",
     "reasoning_effort": "n/a",
     "sampling": "yes",
@@ -8487,78 +8487,78 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "spec_acceptance": {
-      "loom": 0.09,
+      "loom": 0.06,
       "llamacpp": null,
       "speedup": null
      }
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-11-17",
+     "date": "2026-12-01",
      "source": {
       "kind": "devlab",
-      "run": "44088677167",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/44088677167/job/134057871341"
+      "run": "46729632964",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46729632964"
      },
      "metrics": {
       "decode": {
-       "loom": 42.6,
+       "loom": 42.58,
        "llamacpp": null,
        "speedup": null
       },
       "decode_2k": {
-       "loom": 33.0,
+       "loom": 33.16,
        "llamacpp": null,
        "speedup": null
       },
       "decode_32k": {
-       "loom": 15.7,
+       "loom": 16.39,
        "llamacpp": null,
        "speedup": null
       },
       "prefill_1k": {
-       "loom": 1966.4,
+       "loom": 1931.1,
        "llamacpp": null,
        "speedup": null
       },
       "prefill_2k": {
-       "loom": 2113.6,
+       "loom": 2083.8,
        "llamacpp": null,
        "speedup": null
       },
       "prefill_8k": {
-       "loom": 2190.3,
+       "loom": 2198.7,
        "llamacpp": null,
        "speedup": null
       },
       "prefill_16k": {
-       "loom": 1780.8,
+       "loom": 1784.7,
        "llamacpp": null,
        "speedup": null
       },
       "prefill_32k": {
-       "loom": 1474.8,
+       "loom": 1481.7,
        "llamacpp": null,
        "speedup": null
       },
       "streams4": {
-       "loom": 171.5,
+       "loom": 168.4,
        "llamacpp": 148.4,
-       "speedup": 1.16
+       "speedup": 1.13
       }
      }
     },
-    "programs_sha256": "3681776dd4e74b9c66eceefd60bff790d03aa1f0f4a08e0084cb1132a5356e85"
+    "programs_sha256": "85fa9f73e219bc6597b8e5fff22605f93b7f476225a48aa7fb6bc18f35c93b60"
    },
    "gates": {
     "summary": {
-     "pass": 8,
-     "fail": 0,
-     "unknown": 1,
+     "pass": 12,
+     "fail": 3,
+     "unknown": 0,
      "n/a": 2
     },
     "status": {
-     "kernel_tests": "pass",
+     "kernel_tests": "fail",
      "golden": "pass",
      "compare": "pass",
      "vision": "n/a",
@@ -8568,7 +8568,13 @@ window.LOOM_DATA = {
      "agent_think_off": "pass",
      "sampling": "pass",
      "decision": "n/a",
-     "logits": "unknown"
+     "logits": "fail",
+     "build": "pass",
+     "compile": "pass",
+     "context_admit": "pass",
+     "functional:chat": "pass",
+     "functional:tool_calling": "pass",
+     "kernel:compile": "fail"
     }
    },
    "primary_device": "strix-halo",
@@ -8653,27 +8659,27 @@ window.LOOM_DATA = {
         "speedup": null
        },
        "spec_acceptance": {
-        "loom": 0.09,
+        "loom": 0.06,
         "llamacpp": null,
         "speedup": null
        }
       },
       "not_applicable": [],
       "devlab": {
-       "date": "2026-11-17",
+       "date": "2026-12-01",
        "source": {
         "kind": "devlab",
-        "run": "43993232852",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/43993232852/job/133738871343"
+        "run": "46729632964",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46729632964"
        },
        "metrics": {
         "decode": {
-         "loom": 101.0,
+         "loom": 100.66,
          "llamacpp": null,
          "speedup": null
         },
         "decode_2k": {
-         "loom": 70.2,
+         "loom": 69.66,
          "llamacpp": null,
          "speedup": null
         },
@@ -8683,22 +8689,22 @@ window.LOOM_DATA = {
          "speedup": null
         },
         "prefill_1k": {
-         "loom": 6296.1,
+         "loom": 5961.75,
          "llamacpp": null,
          "speedup": null
         },
         "prefill_2k": {
-         "loom": 7113.1,
+         "loom": 6816.05,
          "llamacpp": null,
          "speedup": null
         },
         "prefill_8k": {
-         "loom": 7771.2,
+         "loom": 7605.85,
          "llamacpp": null,
          "speedup": null
         },
         "prefill_16k": {
-         "loom": 7021.2,
+         "loom": 6889.45,
          "llamacpp": null,
          "speedup": null
         },
@@ -8708,23 +8714,23 @@ window.LOOM_DATA = {
          "speedup": null
         },
         "streams4": {
-         "loom": 394.9,
+         "loom": 395.95000000000005,
          "llamacpp": 255.6,
-         "speedup": 1.54
+         "speedup": 1.55
         }
        }
       },
-      "programs_sha256": "3681776dd4e74b9c66eceefd60bff790d03aa1f0f4a08e0084cb1132a5356e85"
+      "programs_sha256": "85fa9f73e219bc6597b8e5fff22605f93b7f476225a48aa7fb6bc18f35c93b60"
      },
      "gates": {
       "summary": {
-       "pass": 8,
-       "fail": 0,
-       "unknown": 1,
+       "pass": 12,
+       "fail": 3,
+       "unknown": 0,
        "n/a": 2
       },
       "status": {
-       "kernel_tests": "pass",
+       "kernel_tests": "fail",
        "golden": "pass",
        "compare": "pass",
        "vision": "n/a",
@@ -8734,7 +8740,13 @@ window.LOOM_DATA = {
        "agent_think_off": "pass",
        "sampling": "pass",
        "decision": "n/a",
-       "logits": "unknown"
+       "logits": "fail",
+       "build": "pass",
+       "compile": "pass",
+       "context_admit": "pass",
+       "functional:chat": "pass",
+       "functional:tool_calling": "pass",
+       "kernel:compile": "fail"
       }
      }
     }
@@ -8748,17 +8760,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat --materialize=copy --output=Laguna-XS-2.1\nloom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat --output=Laguna-XS-2.1\nloom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat --materialize=copy --output=Laguna-XS-2.1",
-     "serve": "loom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "623b6add6b8e15f8f0205fbee892496e628f3151"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat --output=Laguna-XS-2.1",
+     "serve": "loom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "4c1d65245fe6f3e2c8e0e1fc9dd71a06665fa1fa"
     },
     "radeon-r9700": {
      "blocks": [
@@ -8768,17 +8780,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat-r9700 --materialize=copy --output=Laguna-XS-2.1\nloom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat-r9700 --output=Laguna-XS-2.1\nloom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it.\n\nOn this GPU, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 24,576 tokens per request (its native context is 262,144)."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n\nOn this GPU, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 24,576 tokens per request (its native context is 262,144)."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat-r9700 --materialize=copy --output=Laguna-XS-2.1",
-     "serve": "loom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "623b6add6b8e15f8f0205fbee892496e628f3151"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Laguna-XS-2.1-loom:chat-r9700 --output=Laguna-XS-2.1",
+     "serve": "loom-serve --model=Laguna-XS-2.1 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "4c1d65245fe6f3e2c8e0e1fc9dd71a06665fa1fa"
     }
    },
    "shared_request": {
@@ -8793,7 +8805,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"poolside/Laguna-XS-2.1\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "623b6add6b8e15f8f0205fbee892496e628f3151"
+    "source_revision": "4c1d65245fe6f3e2c8e0e1fc9dd71a06665fa1fa"
    }
   },
   {
