@@ -12000,7 +12000,7 @@ window.LOOM_DATA = {
    "checkpoint": "MiniCPM-V-4.7-35B-A3B-Q4_K_M",
    "name": "MiniCPM-V-4.7-35B-A3B",
    "repo": "loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom",
-   "revision": "bb64688865697edb8b1f1329dc9bf1c32d520e71",
+   "revision": "66d3aa06929fdf4d0774043280dafc8c62a4e51d",
    "status": null,
    "license": "mit",
    "service": {
@@ -12021,7 +12021,7 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 36000000000,
+    "memory_bytes": 35000000000,
     "context_tokens": 262144,
     "rows": 4,
     "max_tokens": 4096,
@@ -12032,10 +12032,10 @@ window.LOOM_DATA = {
    },
    "features": {
     "api": "yes",
-    "audio": "n/a",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
-    "image_input": "no",
+    "image_input": "unknown",
     "max_output_tokens": "yes",
     "reasoning_effort": "n/a",
     "sampling": "yes",
@@ -12150,71 +12150,71 @@ window.LOOM_DATA = {
      "spec_acceptance"
     ],
     "devlab": {
-     "date": "2026-11-17",
+     "date": "2026-12-01",
      "source": {
       "kind": "devlab",
-      "run": "44088653570",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/44088653570/job/134057765681"
+      "run": "46580273399",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46580273399"
      },
      "metrics": {
       "decode": {
-       "loom": 62.1,
+       "loom": 61.36,
        "llamacpp": 52.6,
-       "speedup": 1.18
+       "speedup": 1.17
       },
       "decode_2k": {
-       "loom": 59.8,
+       "loom": 59.36,
        "llamacpp": 51.8,
        "speedup": 1.15
       },
       "decode_32k": {
-       "loom": 49.0,
+       "loom": 47.68,
        "llamacpp": 44.9,
-       "speedup": 1.09
+       "speedup": 1.06
       },
       "prefill_1k": {
-       "loom": 2479.2,
+       "loom": 2400.8,
        "llamacpp": 1271.6,
-       "speedup": 1.95
+       "speedup": 1.89
       },
       "prefill_2k": {
-       "loom": 2618.4,
+       "loom": 2588.9,
        "llamacpp": 1373.1,
-       "speedup": 1.91
+       "speedup": 1.89
       },
       "prefill_8k": {
-       "loom": 2884.0,
+       "loom": 2801.1,
        "llamacpp": 1376.1,
-       "speedup": 2.1
+       "speedup": 2.04
       },
       "prefill_16k": {
-       "loom": 2506.1,
+       "loom": 2468.2,
        "llamacpp": 1260.9,
-       "speedup": 1.99
+       "speedup": 1.96
       },
       "prefill_32k": {
-       "loom": 2158.7,
+       "loom": 2129.4,
        "llamacpp": 1068.8,
-       "speedup": 2.02
+       "speedup": 1.99
       },
       "streams4": {
-       "loom": 159.8,
+       "loom": 156.39999999999998,
        "llamacpp": 126.1,
-       "speedup": 1.27
+       "speedup": 1.24
       }
      }
     },
-    "programs_sha256": "18f65fe58e6d90e360ded0251ab21a5bc432dbb9eab9102874182fa4d9ba6e87"
+    "programs_sha256": "efdc82e91d74b3f533717b3e4f64d92ce3a10d9681630ebb81b8b2ed44c3b031"
    },
    "gates": {
     "summary": {
-     "pass": 7,
-     "fail": 0,
-     "unknown": 1,
+     "pass": 12,
+     "fail": 2,
+     "unknown": 0,
      "n/a": 3
     },
     "status": {
-     "kernel_tests": "pass",
+     "kernel_tests": "fail",
      "golden": "pass",
      "compare": "pass",
      "vision": "n/a",
@@ -12224,7 +12224,13 @@ window.LOOM_DATA = {
      "agent_think_off": "pass",
      "sampling": "pass",
      "decision": "n/a",
-     "logits": "unknown"
+     "logits": "pass",
+     "build": "pass",
+     "compile": "pass",
+     "context_admit": "pass",
+     "functional:chat": "pass",
+     "functional:tool_calling": "pass",
+     "kernel:compile": "fail"
     }
    },
    "primary_device": "strix-halo",
@@ -12342,71 +12348,71 @@ window.LOOM_DATA = {
        "spec_acceptance"
       ],
       "devlab": {
-       "date": "2026-11-17",
+       "date": "2026-12-01",
        "source": {
         "kind": "devlab",
-        "run": "43993211976",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/43993211976/job/133738799787"
+        "run": "46580273399",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46580273399"
        },
        "metrics": {
         "decode": {
-         "loom": 134.3,
+         "loom": 133.735,
          "llamacpp": 90.5,
          "speedup": 1.48
         },
         "decode_2k": {
-         "loom": 127.9,
+         "loom": 128.575,
          "llamacpp": 88.6,
-         "speedup": 1.44
+         "speedup": 1.45
         },
         "decode_32k": {
-         "loom": 112.5,
+         "loom": 112.56,
          "llamacpp": 78.8,
          "speedup": 1.43
         },
         "prefill_1k": {
-         "loom": 6768.8,
+         "loom": 6744.4,
          "llamacpp": 3617.9,
-         "speedup": 1.87
+         "speedup": 1.86
         },
         "prefill_2k": {
-         "loom": 6934.7,
+         "loom": 6898.4,
          "llamacpp": 4052.2,
-         "speedup": 1.71
-        },
-        "prefill_8k": {
-         "loom": 7457.1,
-         "llamacpp": 4265.7,
-         "speedup": 1.75
-        },
-        "prefill_16k": {
-         "loom": 6782.0,
-         "llamacpp": 3997.3,
          "speedup": 1.7
         },
+        "prefill_8k": {
+         "loom": 7433.0,
+         "llamacpp": 4265.7,
+         "speedup": 1.74
+        },
+        "prefill_16k": {
+         "loom": 6760.85,
+         "llamacpp": 3997.3,
+         "speedup": 1.69
+        },
         "prefill_32k": {
-         "loom": 5868.4,
+         "loom": 5856.65,
          "llamacpp": 3540.5,
-         "speedup": 1.66
+         "speedup": 1.65
         },
         "streams4": {
-         "loom": 366.4,
+         "loom": 364.6,
          "llamacpp": 240.6,
          "speedup": 1.52
         }
        }
       },
-      "programs_sha256": "18f65fe58e6d90e360ded0251ab21a5bc432dbb9eab9102874182fa4d9ba6e87"
+      "programs_sha256": "efdc82e91d74b3f533717b3e4f64d92ce3a10d9681630ebb81b8b2ed44c3b031"
      },
      "gates": {
       "summary": {
-       "pass": 7,
-       "fail": 0,
-       "unknown": 1,
+       "pass": 12,
+       "fail": 2,
+       "unknown": 0,
        "n/a": 3
       },
       "status": {
-       "kernel_tests": "pass",
+       "kernel_tests": "fail",
        "golden": "pass",
        "compare": "pass",
        "vision": "n/a",
@@ -12416,7 +12422,13 @@ window.LOOM_DATA = {
        "agent_think_off": "pass",
        "sampling": "pass",
        "decision": "n/a",
-       "logits": "unknown"
+       "logits": "pass",
+       "build": "pass",
+       "compile": "pass",
+       "context_admit": "pass",
+       "functional:chat": "pass",
+       "functional:tool_calling": "pass",
+       "kernel:compile": "fail"
       }
      }
     }
@@ -12430,17 +12442,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat --materialize=copy --output=MiniCPM-V-4.7-35B-A3B\nloom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat --output=MiniCPM-V-4.7-35B-A3B\nloom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat --materialize=copy --output=MiniCPM-V-4.7-35B-A3B",
-     "serve": "loom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "bb64688865697edb8b1f1329dc9bf1c32d520e71"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat --output=MiniCPM-V-4.7-35B-A3B",
+     "serve": "loom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "66d3aa06929fdf4d0774043280dafc8c62a4e51d"
     },
     "radeon-r9700": {
      "blocks": [
@@ -12450,17 +12462,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat-r9700 --materialize=copy --output=MiniCPM-V-4.7-35B-A3B\nloom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat-r9700 --output=MiniCPM-V-4.7-35B-A3B\nloom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat-r9700 --materialize=copy --output=MiniCPM-V-4.7-35B-A3B",
-     "serve": "loom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-     "source_revision": "bb64688865697edb8b1f1329dc9bf1c32d520e71"
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/bartowski-MiniCPM-V-4.7-35B-A3B-loom:chat-r9700 --output=MiniCPM-V-4.7-35B-A3B",
+     "serve": "loom-serve --model=MiniCPM-V-4.7-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "66d3aa06929fdf4d0774043280dafc8c62a4e51d"
     }
    },
    "shared_request": {
@@ -12475,7 +12487,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"openbmb/MiniCPM-V-4.7-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "bb64688865697edb8b1f1329dc9bf1c32d520e71"
+    "source_revision": "66d3aa06929fdf4d0774043280dafc8c62a4e51d"
    }
   },
   {
