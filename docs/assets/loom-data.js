@@ -33958,7 +33958,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.8-Flash-Next-UD-Q4_K_XL",
    "name": "Qwen3.8-Flash-Next",
    "repo": "loom-fun/unsloth-Qwen3.8-Flash-Next-loom",
-   "revision": "4b3acddadc0f8611cb5e291bf6e8b54d4dae9000",
+   "revision": "93d2bc98bcb2d770c241d26bbed4f7a355b8af38",
    "status": null,
    "license": "mit",
    "service": {
@@ -33970,13 +33970,13 @@ window.LOOM_DATA = {
      "repo": "unsloth/Qwen3.8-Flash-Next-GGUF",
      "file": "UD-Q4_K_XL/Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf",
      "quant": "UD-Q4_K_XL",
-     "revision": "766911a6b7369840a91dbcd95f9f997acaab6cd6",
-     "sha256": "4448186216b3af4cc558bbce2c3213f01608f8f8b2e5267a9767971dd3ec8082",
-     "size": 111334654784
+     "revision": "d96201194f103c906994f283f504209dc8d2a10c",
+     "sha256": "acc44040f74d0e55fb89c3967056cce5dbda1bcc52e909c3ba6fc72b5e9c0858",
+     "size": 111334654778
     },
     "drafter": {
      "repo": "unsloth/Qwen3.8-Flash-Next-GGUF",
-     "file": "mtp-Qwen3.8-Flash-Next-Q8_0.gguf",
+     "file": "MTP/mtp-Qwen3.8-Flash-Next-shared-Q8_0.gguf",
      "quant": "Q8_0"
     },
     "projector": {
@@ -33987,7 +33987,7 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 4399000000000,
+    "memory_bytes": 100000000000,
     "context_tokens": 262144,
     "rows": 4,
     "max_tokens": 4096,
@@ -33997,7 +33997,7 @@ window.LOOM_DATA = {
    },
    "features": {
     "api": "yes",
-    "audio": "unknown",
+    "audio": "n/a",
     "concurrency": "yes",
     "context": "yes",
     "image_input": "yes",
@@ -34010,100 +34010,155 @@ window.LOOM_DATA = {
    },
    "performance": {
     "baselines": {
+     "gufo": {
+      "args": "1-stream rows: --model Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf --served-model-name gufo-card --context 65536 --mmproj mmproj-BF16.gguf --speculative mtp --mtp-model mtp-Qwen3.8-Flash-Next-shared-Q8_0.gguf --sessions 1; 4 streams: --model Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf --served-model-name gufo-card --context 65536 --mmproj mmproj-BF16.gguf --speculative off --sessions 4",
+      "differs": [
+       "model: the same GGUF files as Loom and llama.cpp (unsloth revision d96201, the upload gufo 0.35.0 pins; shard 1 sha256 acc44040)",
+       "drafting: the same shared Q8_0 MTP head the card ships (MTP/mtp-Qwen3.8-Flash-Next-shared-Q8_0.gguf)",
+       "memory: 20 GiB min MemAvailable, 10 MB/s NVMe reads (container; anon RSS not sampled)",
+       "engine: gufo release container 0.35.0, image sha256 99e9b547; 4 streams undrafted with --sessions 4"
+      ],
+      "model": {
+       "file": "unsloth/Qwen3.8-Flash-Next-GGUF/UD-Q4_K_XL/Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf",
+       "label": "Gufo 0.35.0",
+       "sha256": "acc44040f74d0e55fb89c3967056cce5dbda1bcc52e909c3ba6fc72b5e9c0858"
+      },
+      "name": "Gufo",
+      "version": "0.35.0 (0260e11)",
+      "date": "2026-12-02",
+      "source": {
+       "kind": "local",
+       "run": "local-qfn-123w-20261202",
+       "url": null
+      },
+      "metrics": {
+       "decode": {
+        "llamacpp": 45.6
+       },
+       "decode_2k": {
+        "llamacpp": 34.3
+       },
+       "decode_32k": {
+        "llamacpp": 41.5
+       },
+       "prefill_16k": {
+        "llamacpp": 1688.9
+       },
+       "prefill_1k": {
+        "llamacpp": 1437.9
+       },
+       "prefill_2k": {
+        "llamacpp": 1507.8
+       },
+       "prefill_32k": {
+        "llamacpp": 1681.6
+       },
+       "prefill_8k": {
+        "llamacpp": 1593.1
+       },
+       "streams4": {
+        "llamacpp": 65.9
+       }
+      }
+     },
      "vulkan": {
       "args": "1-stream rows: -ngl 99 -cram 0 --spec-type draft-mtp --spec-draft-model hf:unsloth/Qwen3.8-Flash-Next-GGUF/mtp-Qwen3.8-Flash-Next-Q8_0.gguf -ngl 99 -c 36864 -np 1; 4 streams: -ngl 99 -cram 0 -c 147456 -np 4",
       "name": "llama.cpp",
       "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
       "version": "llamacpp-vulkan/b12211",
-      "date": "2026-11-13",
+      "date": "2026-12-02",
       "source": {
-       "kind": "devlab",
-       "run": "43376548212",
-       "url": "https://github.com/loom-fun/loom-skills/actions/runs/43376548212/job/131724300576"
+       "kind": "local",
+       "run": "local-qfn-123w-20261202",
+       "url": null
       },
       "metrics": {
        "decode": {
-        "llamacpp": 34.2
+        "llamacpp": 35.8
        },
        "decode_2k": {
-        "llamacpp": 29.3
+        "llamacpp": 32.6
        },
        "decode_32k": {
-        "llamacpp": 24.0
+        "llamacpp": 26.9
        },
        "prefill_16k": {
-        "llamacpp": 340.2
+        "llamacpp": 409.1
        },
        "prefill_1k": {
-        "llamacpp": 327.4
+        "llamacpp": 406.6
        },
        "prefill_2k": {
-        "llamacpp": 352.4
+        "llamacpp": 434.2
        },
        "prefill_32k": {
-        "llamacpp": 309.5
+        "llamacpp": 357.8
        },
        "prefill_8k": {
-        "llamacpp": 359.0
+        "llamacpp": 435.1
        },
        "streams4": {
-        "llamacpp": 55.5
+        "llamacpp": 57.8
        }
       }
      }
     },
-    "date": null,
+    "date": "2026-12-02",
     "llamacpp_build": "b1371",
     "drafting": {
      "loom": "MTP, depth 3",
      "llamacpp": "draft-mtp"
     },
-    "source": null,
+    "source": {
+     "kind": "local",
+     "run": "local-qfn-123w-20261202",
+     "url": null
+    },
     "metrics": {
      "decode": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 44.1,
+      "llamacpp": 34.1,
+      "speedup": 1.29
      },
      "decode_2k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 39.6,
+      "llamacpp": 32.1,
+      "speedup": 1.23
      },
      "decode_32k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 37.8,
+      "llamacpp": 23.9,
+      "speedup": 1.58
      },
      "prefill_1k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 1379.2,
+      "llamacpp": 464.1,
+      "speedup": 2.97
      },
      "prefill_2k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 1621.6,
+      "llamacpp": 488.1,
+      "speedup": 3.32
      },
      "prefill_8k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 1422.6,
+      "llamacpp": 484.3,
+      "speedup": 2.94
      },
      "prefill_16k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 1547.9,
+      "llamacpp": 460.9,
+      "speedup": 3.36
      },
      "prefill_32k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 1545.6,
+      "llamacpp": 412.0,
+      "speedup": 3.75
      },
      "streams4": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 71.6,
+      "llamacpp": 58.3,
+      "speedup": 1.23
      },
      "spec_acceptance": {
       "loom": 0.83,
@@ -34113,67 +34168,63 @@ window.LOOM_DATA = {
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-12-02",
-     "source": {
-      "kind": "devlab",
-      "run": "46809991309",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46809991309"
-     },
+     "date": null,
+     "source": null,
      "metrics": {
       "decode": {
-       "loom": 41.3,
-       "llamacpp": 34.4,
-       "speedup": 1.2
+       "loom": null,
+       "llamacpp": null,
+       "speedup": null
       },
       "decode_2k": {
-       "loom": 36.61,
-       "llamacpp": 30.8,
-       "speedup": 1.19
+       "loom": null,
+       "llamacpp": null,
+       "speedup": null
       },
       "decode_32k": {
-       "loom": 35.4,
-       "llamacpp": 24.2,
-       "speedup": 1.46
+       "loom": null,
+       "llamacpp": null,
+       "speedup": null
       },
       "prefill_1k": {
-       "loom": 1224.3,
-       "llamacpp": 417.9,
-       "speedup": 2.93
+       "loom": null,
+       "llamacpp": null,
+       "speedup": null
       },
       "prefill_2k": {
-       "loom": 1371.3,
-       "llamacpp": 442.3,
-       "speedup": 3.1
+       "loom": null,
+       "llamacpp": null,
+       "speedup": null
       },
       "prefill_8k": {
-       "loom": 1386.6,
-       "llamacpp": 451.8,
-       "speedup": 3.07
+       "loom": null,
+       "llamacpp": null,
+       "speedup": null
       },
       "prefill_16k": {
-       "loom": 1367.5,
-       "llamacpp": 425.5,
-       "speedup": 3.21
+       "loom": null,
+       "llamacpp": null,
+       "speedup": null
       },
       "prefill_32k": {
-       "loom": 1368.6,
-       "llamacpp": 378.7,
-       "speedup": 3.61
+       "loom": null,
+       "llamacpp": null,
+       "speedup": null
       },
       "streams4": {
-       "loom": 67.25,
-       "llamacpp": 57.2,
-       "speedup": 1.18
+       "loom": null,
+       "llamacpp": null,
+       "speedup": null
       }
      }
     },
-    "programs_sha256": "c0cf0958949af15430bb8791eb167e8108a5a374f3f5aa3828eb55f0d88ac920"
+    "programs_sha256": "ea90a2f7ae4b861871ee24c7f7339129e5a046e959120e2aa8dc6ac380995408"
    },
    "gates": {
     "summary": {
-     "pass": 15,
+     "pass": 9,
      "fail": 0,
-     "unknown": 0,
+     "unknown": 6,
      "n/a": 2
     },
     "status": {
@@ -34188,12 +34239,12 @@ window.LOOM_DATA = {
      "sampling": "pass",
      "decision": "n/a",
      "logits": "n/a",
-     "build": "pass",
-     "compile": "pass",
-     "context_admit": "pass",
-     "functional:chat": "pass",
-     "functional:image_input": "pass",
-     "functional:tool_calling": "pass"
+     "build": "unknown",
+     "compile": "unknown",
+     "context_admit": "unknown",
+     "functional:chat": "unknown",
+     "functional:image_input": "unknown",
+     "functional:tool_calling": "unknown"
     }
    },
    "primary_device": "strix-halo",
@@ -34219,7 +34270,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.8-Flash-Next-loom:vision-mtp --output=Qwen3.8-Flash-Next-loom",
      "serve": "loom-serve --model=Qwen3.8-Flash-Next-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "4b3acddadc0f8611cb5e291bf6e8b54d4dae9000"
+     "source_revision": "93d2bc98bcb2d770c241d26bbed4f7a355b8af38"
     }
    },
    "shared_request": {
@@ -34238,7 +34289,7 @@ window.LOOM_DATA = {
       "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 (owner, Dec 1 2026): the vision-mtp package needs about 118 GB and cannot fit the 32 GB card."
      }
     ],
-    "source_revision": "4b3acddadc0f8611cb5e291bf6e8b54d4dae9000"
+    "source_revision": "93d2bc98bcb2d770c241d26bbed4f7a355b8af38"
    }
   },
   {
