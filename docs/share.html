@@ -27,8 +27,12 @@
       color: var(--txt); display: flex; flex-direction: column; gap: 36px; overflow: hidden;
     }
 
-    .c-head h1 { margin: 0; font: 700 62px/1.05 var(--sans); letter-spacing: -0.03em; }
+    .card-main { flex: 1; min-height: 0; }
+    .card-content { display: flex; flex-direction: column; gap: 36px; }
+    .c-head h1 { margin: 0; font: 700 62px/1.05 var(--sans); letter-spacing: -0.03em; overflow-wrap: anywhere; }
     .c-head h1 .m { color: var(--purple); }
+    .c-head h1 .gpu-name { white-space: nowrap; }
+    .c-head h1 .brand { color: #b576c9; }
 
 
     .legend { display: flex; gap: 30px; font: 600 26px var(--mono); margin-top: 14px; padding-left: 92px; }
@@ -53,12 +57,14 @@
     .lists ul.feats { display: grid; justify-content: start; }
     .lists li { font: 500 24px/1.25 var(--sans); display: flex; gap: 8px; white-space: nowrap; }
     .lists ul.gates { display: grid; justify-content: start; align-items: baseline; column-gap: 22px; }
-    .gt { font: 500 22px var(--mono); color: var(--mute); }
+    .gates .gate-continuation { grid-column: 2 / span 2; }
+    .gates .gate-continuation + .gate-continuation { grid-column: 4 / -1; }
+    .gt { font: 500 22px var(--mono); color: var(--mute); white-space: nowrap; }
     .lists li::before { content: '✓'; color: var(--green); font-weight: 700; }
     .lists li.fail::before { content: '✗'; color: var(--pink); }
 
     .card { position: relative; }
-    .card > .wm { margin-top: auto; align-self: flex-end; display: flex; align-items: center; gap: 12px; font: 700 28px var(--mono); color: var(--txt); }
+    .card > .wm { flex: none; align-self: flex-end; display: flex; align-items: center; gap: 12px; font: 700 28px var(--mono); color: var(--txt); }
     .card > .wm img { width: 34px; height: 34px; }
   </style>
 </head>
@@ -78,14 +84,28 @@
         tool_calling: 'Tool calling', image_input: 'Vision', thinking: 'Thinking', reasoning_effort: 'Reasoning effort',
         audio: 'Audio', speculative_decoding: 'Speculative decoding', sampling: 'Sampling', api: 'OpenAI API',
       };
-      // Gates in two lines: the ones checked against llama.cpp on the same GGUF, then the ones checked against a
+      // Gates are grouped by checks against llama.cpp on the same GGUF, then checks against a
       // reference implementation, the engine itself or the spec (see LOOM.GATES). Key order is display order.
       const GATE_LINES = [
-        ['Match llama.cpp', { compare: 'Tokens', golden: 'Log-probs', vision: 'Images', agent: 'Tool calls',
-          agent_think_off: 'Tool calls, no thinking', decision: 'Decisions' }],
+        ['Match llama.cpp', { compare: 'Tokens', golden: 'Log-probs', vision: 'Images', tool_calls: 'Tool calls',
+          decision: 'Decisions' }],
         ['Pass', { kernel_tests: 'Kernel tests', consistency: 'Batch consistency', sampling: 'Sampling',
           spec: 'Speculative decoding', logits: 'Logits readback', over_capacity: 'Context limit' }],
       ];
+
+      function fitContent() {
+        const main = document.querySelector('.card-main');
+        if (!main) return;
+        const content = main.firstElementChild;
+        content.style.zoom = '';
+        // Keep the original list grids. Shrink only lists that run past the card's inner width.
+        for (const list of content.querySelectorAll('.lists ul')) {
+          list.style.zoom = '';
+          if (list.scrollWidth > list.clientWidth) list.style.zoom = list.clientWidth / list.scrollWidth;
+        }
+        // The footer is outside the fitted area, so its bottom padding stays fixed.
+        if (content.scrollHeight > main.clientHeight) content.style.zoom = main.clientHeight / content.scrollHeight;
+      }
 
       function render() {
         const id = decodeURIComponent(location.hash.slice(1));
@@ -110,15 +130,23 @@
           ...(feats.includes('concurrency') ? [`${m.serve.rows} parallel requests`] : []),
           ...feats.filter(k => FEATURE_LABELS[k]).map(k => FEATURE_LABELS[k]),
         ];
+        const toolCallChecks = [m.gates.status.agent, m.gates.status.agent_think_off];
+        const gateStatus = { ...m.gates.status,
+          tool_calls: toolCallChecks.includes('fail') ? 'fail' : toolCallChecks.find(s => s === 'pass'),
+        };
         const gateLines = GATE_LINES.map(([title, labels]) => [title, Object.entries(labels)
-          .map(([k, label]) => ({ label, s: m.gates.status[k] })).filter(g => g.s === 'pass' || g.s === 'fail')]).filter(([, gs]) => gs.length);
-        const gateCols = Math.max(...gateLines.map(([, gs]) => gs.length));   // one grid, so the two lines' columns align
+          .map(([k, label]) => ({ label, s: gateStatus[k] })).filter(g => g.s === 'pass' || g.s === 'fail')]).filter(([, gs]) => gs.length);
+        const passChecks = gateLines.find(([title]) => title === 'Pass')?.[1] || [];
+        const continuation = passChecks.length > 4 ? passChecks.slice(-2) : [];
+        const gateRows = gateLines.map(([title, checks]) => [title, checks === passChecks && continuation.length ? checks.slice(0, -2) : checks]);
+        const gateCols = Math.max(0, ...gateRows.map(([, gs]) => gs.length));
         const featCols = featList.length > 3 ? Math.ceil(featList.length / 2) : featList.length;   // two even rows, no orphan
         const ref = LOOM.baselineName;
 
         card.innerHTML = `
+          <div class="card-main"><div class="card-content">
           <header class="c-head">
-            <h1>Run <span class="m">${esc(m.name)}</span> on your ${esc(LOOM.GPU.short)} with Loom!</h1>
+            <h1>Run <span class="m">${esc(m.name)}</span> on your <span class="gpu-name">${esc(LOOM.GPU.short)}</span> with <span class="brand">Loom</span>!</h1>
           </header>
           <div class="chart">
             ${groups}
@@ -126,11 +154,14 @@
           </div>
           <div class="lists">
             <section><h3>Features</h3><ul class="feats" style="grid-template-columns:repeat(${featCols}, auto)">${featList.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>
-            <section><h3>Gates</h3><ul class="gates" style="grid-template-columns:repeat(${gateCols + 1}, auto)">${gateLines.map(([title, gs]) =>
-              `<span class="gt">${esc(title)}</span>${gs.map(g => `<li class="${g.s}">${esc(g.label)}</li>`).join('')}${'<span></span>'.repeat(gateCols - gs.length)}`).join('')}</ul></section>
+            <section><h3>Correctness</h3><ul class="gates" style="grid-template-columns:repeat(${gateCols + 1}, auto)">${gateRows.map(([title, gs]) =>
+              `<span class="gt">${esc(title)}</span>${gs.map(g => `<li class="${g.s}">${esc(g.label)}</li>`).join('')}${'<span></span>'.repeat(gateCols - gs.length)}`).join('')}
+              ${continuation.map(g => `<li class="${g.s} gate-continuation">${esc(g.label)}</li>`).join('')}</ul></section>
           </div>
+          </div></div>
           <span class="wm"><img src="assets/logo.svg" alt="">loom-fun.dev</span>`;
         document.title = `Loom: ${m.name}`;
+        fitContent();
       }
 
       // Scale the fixed 1080×1080 card down to fit smaller windows; never up, so a full-size window screenshots 1:1.
@@ -140,6 +171,7 @@
       document.addEventListener('loom:baseline', render);
       fitStage();
       render();
+      document.fonts.ready.then(fitContent);
     })();
   </script>
 </body>
