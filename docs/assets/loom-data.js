@@ -34150,7 +34150,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen3.8-Flash-Next-UD-Q4_K_XL",
    "name": "Qwen3.8-Flash-Next",
    "repo": "loom-fun/unsloth-Qwen3.8-Flash-Next-loom",
-   "revision": "070416f3546a39c7a15c548a7b3da6c45d17b0da",
+   "revision": "bcd22d0a4195f942765ae6c87c09a4563c572599",
    "status": null,
    "license": "mit",
    "service": {
@@ -34179,7 +34179,7 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 100000000000,
+    "memory_bytes": 4399000000000,
     "context_tokens": 262144,
     "rows": 4,
     "max_tokens": 4096,
@@ -34189,7 +34189,7 @@ window.LOOM_DATA = {
    },
    "features": {
     "api": "yes",
-    "audio": "n/a",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
     "image_input": "yes",
@@ -34298,78 +34298,78 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "spec_acceptance": {
-      "loom": 0.82,
+      "loom": 0.83,
       "llamacpp": null,
       "speedup": null
      }
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-11-17",
+     "date": "2026-12-02",
      "source": {
       "kind": "devlab",
-      "run": "44088715568",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/44088715568/job/134058002069"
+      "run": "46809991309",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46809991309"
      },
      "metrics": {
       "decode": {
-       "loom": 21.0,
+       "loom": 41.3,
        "llamacpp": 34.4,
-       "speedup": 0.61
+       "speedup": 1.2
       },
       "decode_2k": {
-       "loom": 34.8,
+       "loom": 36.61,
        "llamacpp": 30.8,
-       "speedup": 1.13
+       "speedup": 1.19
       },
       "decode_32k": {
-       "loom": 31.7,
+       "loom": 35.4,
        "llamacpp": 24.2,
-       "speedup": 1.31
+       "speedup": 1.46
       },
       "prefill_1k": {
-       "loom": 1179.1,
+       "loom": 1224.3,
        "llamacpp": 417.9,
-       "speedup": 2.82
+       "speedup": 2.93
       },
       "prefill_2k": {
-       "loom": 1316.4,
+       "loom": 1371.3,
        "llamacpp": 442.3,
-       "speedup": 2.98
+       "speedup": 3.1
       },
       "prefill_8k": {
-       "loom": 617.5,
+       "loom": 1386.6,
        "llamacpp": 451.8,
-       "speedup": 1.37
+       "speedup": 3.07
       },
       "prefill_16k": {
-       "loom": 935.1,
+       "loom": 1367.5,
        "llamacpp": 425.5,
-       "speedup": 2.2
+       "speedup": 3.21
       },
       "prefill_32k": {
-       "loom": 1218.3,
+       "loom": 1368.6,
        "llamacpp": 378.7,
-       "speedup": 3.22
+       "speedup": 3.61
       },
       "streams4": {
-       "loom": 66.6,
+       "loom": 67.25,
        "llamacpp": 57.2,
-       "speedup": 1.16
+       "speedup": 1.18
       }
      }
     },
-    "programs_sha256": "ae75cfd5e65d886ad793b14c8c6f47d436f8667b622b434581b08e2154705f56"
+    "programs_sha256": "c0cf0958949af15430bb8791eb167e8108a5a374f3f5aa3828eb55f0d88ac920"
    },
    "gates": {
     "summary": {
-     "pass": 8,
+     "pass": 15,
      "fail": 0,
-     "unknown": 1,
+     "unknown": 0,
      "n/a": 2
     },
     "status": {
-     "kernel_tests": "unknown",
+     "kernel_tests": "pass",
      "golden": "pass",
      "compare": "pass",
      "vision": "pass",
@@ -34379,15 +34379,21 @@ window.LOOM_DATA = {
      "agent_think_off": "pass",
      "sampling": "pass",
      "decision": "n/a",
-     "logits": "n/a"
+     "logits": "n/a",
+     "build": "pass",
+     "compile": "pass",
+     "context_admit": "pass",
+     "functional:chat": "pass",
+     "functional:image_input": "pass",
+     "functional:tool_calling": "pass"
     }
    },
    "primary_device": "strix-halo",
    "remeasure": null,
    "devices": {
     "radeon-r9700": {
-     "state": "unsupported",
-     "required_bytes": 118400000000
+     "state": "not_a_target",
+     "required_bytes": null
     }
    },
    "quickstart": {
@@ -34395,17 +34401,17 @@ window.LOOM_DATA = {
      "blocks": [
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/unsloth-Qwen3.8-Flash-Next-loom:vision-mtp --materialize=copy --output=Qwen3.8-Flash-Next-loom\nloom-serve --model=Qwen3.8-Flash-Next-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/unsloth-Qwen3.8-Flash-Next-loom:vision-mtp --output=Qwen3.8-Flash-Next-loom\nloom-serve --model=Qwen3.8-Flash-Next-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
-       "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n\nOn a stock host (8 MiB memlock) start loom-serve as `systemd-run --user --pty --same-dir -p SystemCallFilter=~io_uring_setup -p SystemCallErrorNumber=ENOSYS loom-serve ...` (no root; IREE falls back to its POSIX proactor), or raise `ulimit -l`.\n\nAMD Radeon AI PRO R9700 (gfx1201, 32 GB): this package does not fit its 32 GB (it needs about 118 GB)."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
       }
      ],
-     "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.8-Flash-Next-loom:vision-mtp --materialize=copy --output=Qwen3.8-Flash-Next-loom",
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.8-Flash-Next-loom:vision-mtp --output=Qwen3.8-Flash-Next-loom",
      "serve": "loom-serve --model=Qwen3.8-Flash-Next-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "070416f3546a39c7a15c548a7b3da6c45d17b0da"
+     "source_revision": "bcd22d0a4195f942765ae6c87c09a4563c572599"
     }
    },
    "shared_request": {
@@ -34418,9 +34424,13 @@ window.LOOM_DATA = {
      {
       "kind": "code",
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"unsloth-Qwen3.8-Flash-Next-loom\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
+     },
+     {
+      "kind": "text",
+      "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 (owner, Dec 1 2026): the vision-mtp package needs about 118 GB and cannot fit the 32 GB card."
      }
     ],
-    "source_revision": "070416f3546a39c7a15c548a7b3da6c45d17b0da"
+    "source_revision": "bcd22d0a4195f942765ae6c87c09a4563c572599"
    }
   },
   {
