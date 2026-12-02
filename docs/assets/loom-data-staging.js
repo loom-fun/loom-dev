@@ -19,7 +19,7 @@ window.LOOM_DATA = {
    "short": "Strix Halo",
    "spec": "gfx1151, 128 GB unified memory",
    "preset_suffix": "",
-   "models": 30
+   "models": 31
   },
   {
    "id": "radeon-r9700",
@@ -27,7 +27,7 @@ window.LOOM_DATA = {
    "short": "Radeon R9700",
    "spec": "gfx1201, 32 GB",
    "preset_suffix": "-r9700",
-   "models": 22
+   "models": 23
   }
  ],
  "models": [
@@ -3492,6 +3492,522 @@ window.LOOM_DATA = {
      }
     ],
     "source_revision": "b59f16d009b489ba4b9194b67e660a8e6a78edd3"
+   }
+  },
+  {
+   "schema": "loom-summary/1",
+   "checkpoint": "gemma-4-E2B-it-Q4_K_M",
+   "name": "gemma-4-E2B-it",
+   "repo": "loom-fun-staging/unsloth-gemma-4-E2B-it-loom",
+   "revision": "79f73a25880f477f98afac719a1764a343768ec1",
+   "status": null,
+   "license": "mit",
+   "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+   },
+   "weights": {
+    "checkpoint": {
+     "repo": "unsloth/gemma-4-E2B-it-GGUF",
+     "file": "gemma-4-E2B-it-Q4_K_M.gguf",
+     "quant": "Q4_K_M",
+     "revision": "0314792d7f1f7e229411f620751375812bb9faf2",
+     "sha256": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8",
+     "size": 3106738272
+    },
+    "drafter": {
+     "repo": "AtomicChat/gemma-4-E2B-it-assistant-GGUF",
+     "file": "gemma-4-E2B-it-assistant.Q8_0.gguf",
+     "quant": "Q8_0"
+    },
+    "projector": {
+     "repo": "unsloth/gemma-4-E2B-it-GGUF",
+     "file": "mmproj-F16.gguf",
+     "quant": "F16"
+    }
+   },
+   "serve": {
+    "device": "amdgpu",
+    "memory_bytes": 14000000000,
+    "context_tokens": 131072,
+    "rows": 4,
+    "max_tokens": 4096,
+    "presets": [
+     "chat",
+     "chat-16gb",
+     "chat-r9700"
+    ]
+   },
+   "features": {
+    "api": "yes",
+    "audio": "no",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "yes",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "n/a",
+    "sampling": "yes",
+    "speculative_decoding": "yes",
+    "thinking": "yes",
+    "tool_calling": "yes"
+   },
+   "performance": {
+    "baselines": {
+     "vulkan": {
+      "args": "1-stream rows: -ngl 99 -cram 0 --spec-type draft-mtp --spec-draft-model card:parameter/gemma-4-E2B-it-assistant.Q8_0.gguf -ngld 99 -c 36864 -np 1; 4 streams: -ngl 99 -cram 0 -c 147456 -np 4",
+      "name": "llama.cpp",
+      "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
+      "version": "llamacpp-vulkan/b12211",
+      "date": "2026-11-13",
+      "source": {
+       "kind": "devlab",
+       "run": "43376548212",
+       "url": "https://github.com/loom-fun/loom-skills/actions/runs/43376548212/job/131724300494"
+      },
+      "metrics": {
+       "decode": {
+        "llamacpp": 122.0
+       },
+       "decode_2k": {
+        "llamacpp": 125.9
+       },
+       "decode_32k": {
+        "llamacpp": 74.6
+       },
+       "prefill_16k": {
+        "llamacpp": 5557.2
+       },
+       "prefill_1k": {
+        "llamacpp": 6416.9
+       },
+       "prefill_2k": {
+        "llamacpp": 6909.1
+       },
+       "prefill_32k": {
+        "llamacpp": 4032.9
+       },
+       "prefill_8k": {
+        "llamacpp": 6550.9
+       },
+       "streams4": {
+        "llamacpp": 270.4
+       }
+      }
+     }
+    },
+    "date": null,
+    "llamacpp_build": "b1374",
+    "drafting": {
+     "loom": "assistant drafter, depth 2",
+     "llamacpp": "draft-mtp"
+    },
+    "source": null,
+    "metrics": {
+     "decode": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "decode_2k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "decode_32k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_1k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_2k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_8k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_16k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "prefill_32k": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "streams4": {
+      "loom": null,
+      "llamacpp": null,
+      "speedup": null
+     },
+     "spec_acceptance": {
+      "loom": 0.63,
+      "llamacpp": null,
+      "speedup": null
+     }
+    },
+    "not_applicable": [],
+    "devlab": {
+     "date": "2026-12-02",
+     "source": {
+      "kind": "devlab",
+      "run": "46790685869",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46790685869/job/143152116547"
+     },
+     "metrics": {
+      "decode": {
+       "loom": 170.9,
+       "llamacpp": 108.6,
+       "speedup": 1.57
+      },
+      "decode_2k": {
+       "loom": 171.7,
+       "llamacpp": 113.5,
+       "speedup": 1.51
+      },
+      "decode_32k": {
+       "loom": 132.7,
+       "llamacpp": 72.8,
+       "speedup": 1.82
+      },
+      "prefill_1k": {
+       "loom": 13228.8,
+       "llamacpp": 7033.7,
+       "speedup": 1.88
+      },
+      "prefill_2k": {
+       "loom": 13793.6,
+       "llamacpp": 7319.3,
+       "speedup": 1.88
+      },
+      "prefill_8k": {
+       "loom": 13684.0,
+       "llamacpp": 6920.8,
+       "speedup": 1.98
+      },
+      "prefill_16k": {
+       "loom": 11245.9,
+       "llamacpp": 5931.3,
+       "speedup": 1.9
+      },
+      "prefill_32k": {
+       "loom": 8525.8,
+       "llamacpp": 4432.1,
+       "speedup": 1.92
+      },
+      "streams4": {
+       "loom": 416.9,
+       "llamacpp": 247.9,
+       "speedup": 1.68
+      }
+     }
+    },
+    "programs_sha256": "6f55fc9c97338696bef102dea17f28d276d917e881592514c10397077ae600d1"
+   },
+   "gates": {
+    "summary": {
+     "pass": 10,
+     "fail": 0,
+     "unknown": 0,
+     "n/a": 1
+    },
+    "status": {
+     "kernel_tests": "pass",
+     "golden": "pass",
+     "compare": "pass",
+     "vision": "pass",
+     "consistency": "pass",
+     "spec": "pass",
+     "agent": "pass",
+     "agent_think_off": "pass",
+     "sampling": "pass",
+     "decision": "n/a",
+     "logits": "pass"
+    }
+   },
+   "primary_device": "strix-halo",
+   "remeasure": null,
+   "devices": {
+    "radeon-r9700": {
+     "state": null,
+     "remeasure": null,
+     "memory_bytes": null,
+     "context_tokens": 131072,
+     "performance": {
+      "baselines": {
+       "vulkan": {
+        "args": "-ngl 99 -cram 0 --spec-type draft-mtp --spec-draft-model card:parameter/gemma-4-E2B-it-assistant.Q8_0.gguf -ngld 99 -c 36864 -np 1",
+        "name": "llama.cpp",
+        "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
+        "version": "llamacpp-vulkan/b12211",
+        "date": "2026-11-14",
+        "source": {
+         "kind": "devlab",
+         "run": "43633487644",
+         "url": "https://github.com/loom-fun/loom-skills/actions/runs/43633487644/job/132565146973"
+        },
+        "metrics": {
+         "decode": {
+          "llamacpp": 234.1
+         },
+         "decode_2k": {
+          "llamacpp": 236.5
+         },
+         "decode_32k": {
+          "llamacpp": 187.9
+         },
+         "prefill_16k": {
+          "llamacpp": 18187.8
+         },
+         "prefill_1k": {
+          "llamacpp": 14352.8
+         },
+         "prefill_2k": {
+          "llamacpp": 15003.3
+         },
+         "prefill_32k": {
+          "llamacpp": 14519.2
+         },
+         "prefill_8k": {
+          "llamacpp": 20037.8
+         },
+         "streams4": {
+          "llamacpp": 602.7
+         }
+        }
+       }
+      },
+      "date": null,
+      "llamacpp_build": "b1375",
+      "drafting": {
+       "loom": "assistant drafter, depth 2",
+       "llamacpp": "draft-mtp"
+      },
+      "source": null,
+      "metrics": {
+       "decode": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "decode_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "decode_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_1k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_8k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_16k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "streams4": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "spec_acceptance": {
+        "loom": 0.64,
+        "llamacpp": null,
+        "speedup": null
+       }
+      },
+      "not_applicable": [],
+      "devlab": {
+       "date": "2026-12-02",
+       "source": {
+        "kind": "devlab",
+        "run": "46790685869",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46790685869/job/143152116372"
+       },
+       "metrics": {
+        "decode": {
+         "loom": 360.3,
+         "llamacpp": 138.4,
+         "speedup": 2.6
+        },
+        "decode_2k": {
+         "loom": 367.2,
+         "llamacpp": 145.9,
+         "speedup": 2.52
+        },
+        "decode_32k": {
+         "loom": 211.1,
+         "llamacpp": 121.5,
+         "speedup": 1.74
+        },
+        "prefill_1k": {
+         "loom": 38181.9,
+         "llamacpp": 16420.5,
+         "speedup": 2.33
+        },
+        "prefill_2k": {
+         "loom": 46939.2,
+         "llamacpp": 18832.8,
+         "speedup": 2.49
+        },
+        "prefill_8k": {
+         "loom": 50592.6,
+         "llamacpp": 18191.4,
+         "speedup": 2.78
+        },
+        "prefill_16k": {
+         "loom": 46561.2,
+         "llamacpp": 14677.6,
+         "speedup": 3.17
+        },
+        "prefill_32k": {
+         "loom": 37868.4,
+         "llamacpp": 10257.8,
+         "speedup": 3.69
+        },
+        "streams4": {
+         "loom": 938.5,
+         "llamacpp": 430.3,
+         "speedup": 2.18
+        }
+       }
+      },
+      "programs_sha256": "6f55fc9c97338696bef102dea17f28d276d917e881592514c10397077ae600d1"
+     },
+     "gates": {
+      "summary": {
+       "pass": 10,
+       "fail": 0,
+       "unknown": 0,
+       "n/a": 1
+      },
+      "status": {
+       "kernel_tests": "pass",
+       "golden": "pass",
+       "compare": "pass",
+       "vision": "pass",
+       "consistency": "pass",
+       "spec": "pass",
+       "agent": "pass",
+       "agent_think_off": "pass",
+       "sampling": "pass",
+       "decision": "n/a",
+       "logits": "pass"
+      }
+     }
+    },
+    "gfx1201-16gb": {
+     "state": "not_measured",
+     "required_bytes": null,
+     "fits": true,
+     "shares_section_with": null,
+     "memory_bytes": 15000000000,
+     "context_tokens": 131072
+    }
+   },
+   "quickstart": {
+    "strix-halo": {
+     "blocks": [
+      {
+       "kind": "text",
+       "text": "Open your GPU and copy its commands."
+      },
+      {
+       "kind": "code",
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/unsloth-gemma-4-E2B-it-loom:chat --output=gemma-4-E2B-it\nloom-serve --model=gemma-4-E2B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+      },
+      {
+       "kind": "text",
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+      }
+     ],
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun-staging/unsloth-gemma-4-E2B-it-loom:chat --output=gemma-4-E2B-it",
+     "serve": "loom-serve --model=gemma-4-E2B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "79f73a25880f477f98afac719a1764a343768ec1"
+    },
+    "radeon-r9700": {
+     "blocks": [
+      {
+       "kind": "text",
+       "text": "Open your GPU and copy its commands."
+      },
+      {
+       "kind": "code",
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/unsloth-gemma-4-E2B-it-loom:chat-r9700 --output=gemma-4-E2B-it\nloom-serve --model=gemma-4-E2B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+      },
+      {
+       "kind": "text",
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+      }
+     ],
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun-staging/unsloth-gemma-4-E2B-it-loom:chat-r9700 --output=gemma-4-E2B-it",
+     "serve": "loom-serve --model=gemma-4-E2B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+     "source_revision": "79f73a25880f477f98afac719a1764a343768ec1"
+    },
+    "gfx1201-16gb": {
+     "blocks": [
+      {
+       "kind": "text",
+       "text": "Open your GPU and copy its commands."
+      },
+      {
+       "kind": "code",
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/unsloth-gemma-4-E2B-it-loom:chat-16gb --output=gemma-4-E2B-it\nloom-serve --model=gemma-4-E2B-it '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=15000000000 --state_slab_bytes=4mib --weight_slab_bytes=64mib"
+      },
+      {
+       "kind": "text",
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--memory_bytes` sets the serving memory budget for this GPU.\n- `--state_slab_bytes` sets the allocation slab size for state memory.\n- `--weight_slab_bytes` sets the allocation slab size for weight memory."
+      }
+     ],
+     "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+     "fetch": "loom-fetch huggingface:loom-fun-staging/unsloth-gemma-4-E2B-it-loom:chat-16gb --output=gemma-4-E2B-it",
+     "serve": "loom-serve --model=gemma-4-E2B-it '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=15000000000 --state_slab_bytes=4mib --weight_slab_bytes=64mib",
+     "source_revision": "79f73a25880f477f98afac719a1764a343768ec1"
+    }
+   },
+   "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "In another terminal (optional thinking is turned off):"
+     },
+     {
+      "kind": "code",
+      "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-E2B-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
+     }
+    ],
+    "source_revision": "79f73a25880f477f98afac719a1764a343768ec1"
    }
   },
   {
