@@ -3,7 +3,7 @@
   "checkpoint": "Qwen3.8-Flash-Next-UD-Q4_K_XL",
   "name": "Qwen3.8-Flash-Next",
   "repo": "loom-fun/unsloth-Qwen3.8-Flash-Next-loom",
-  "revision": "bcd22d0a4195f942765ae6c87c09a4563c572599",
+  "revision": "4b3acddadc0f8611cb5e291bf6e8b54d4dae9000",
   "status": null,
   "license": "mit",
   "service": {
@@ -264,7 +264,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3.8-Flash-Next-loom:vision-mtp --output=Qwen3.8-Flash-Next-loom",
       "serve": "loom-serve --model=Qwen3.8-Flash-Next-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "bcd22d0a4195f942765ae6c87c09a4563c572599"
+      "source_revision": "4b3acddadc0f8611cb5e291bf6e8b54d4dae9000"
     }
   },
   "shared_request": {
@@ -283,6 +283,6 @@
         "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 (owner, Dec 1 2026): the vision-mtp package needs about 118 GB and cannot fit the 32 GB card."
       }
     ],
-    "source_revision": "bcd22d0a4195f942765ae6c87c09a4563c572599"
+    "source_revision": "4b3acddadc0f8611cb5e291bf6e8b54d4dae9000"
   }
 }

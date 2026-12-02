@@ -3,7 +3,7 @@
   "checkpoint": "gpt-oss-20b-Q4_K_M",
   "name": "gpt-oss-20b",
   "repo": "loom-fun/unsloth-gpt-oss-20b-loom",
-  "revision": "15aca71484647c94e5efccb6187c4a3145472449",
+  "revision": "23423ed57eb21888d530bbe4bbb6c98d7ab1f119",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -557,7 +557,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-gpt-oss-20b-loom:chat --output=gpt-oss-20b",
       "serve": "loom-serve --model=gpt-oss-20b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "15aca71484647c94e5efccb6187c4a3145472449"
+      "source_revision": "23423ed57eb21888d530bbe4bbb6c98d7ab1f119"
     },
     "radeon-r9700": {
       "blocks": [
@@ -577,7 +577,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-gpt-oss-20b-loom:chat --output=gpt-oss-20b",
       "serve": "loom-serve --model=gpt-oss-20b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "15aca71484647c94e5efccb6187c4a3145472449"
+      "source_revision": "23423ed57eb21888d530bbe4bbb6c98d7ab1f119"
     }
   },
   "shared_request": {
@@ -592,6 +592,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"openai/gpt-oss-20b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "15aca71484647c94e5efccb6187c4a3145472449"
+    "source_revision": "23423ed57eb21888d530bbe4bbb6c98d7ab1f119"
   }
 }

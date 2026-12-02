@@ -3,7 +3,7 @@
   "checkpoint": "Flint-Q4_K_M",
   "name": "Flint",
   "repo": "loom-fun/ggml-org-Flint-loom",
-  "revision": "b438b1bf7101a3c2f6b61d0488bab0a9ebe7326a",
+  "revision": "13b7e61e7984bd7c287c484a3b490ac3f6a009ad",
   "status": null,
   "license": "mit",
   "service": {
@@ -641,7 +641,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Flint-loom:chat --output=flint",
       "serve": "loom-serve --model=flint '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "b438b1bf7101a3c2f6b61d0488bab0a9ebe7326a"
+      "source_revision": "13b7e61e7984bd7c287c484a3b490ac3f6a009ad"
     },
     "radeon-r9700": {
       "blocks": [
@@ -661,7 +661,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Flint-loom:chat-r9700 --output=flint",
       "serve": "loom-serve --model=flint '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "b438b1bf7101a3c2f6b61d0488bab0a9ebe7326a"
+      "source_revision": "13b7e61e7984bd7c287c484a3b490ac3f6a009ad"
     }
   },
   "shared_request": {
@@ -676,6 +676,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"flint\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "b438b1bf7101a3c2f6b61d0488bab0a9ebe7326a"
+    "source_revision": "13b7e61e7984bd7c287c484a3b490ac3f6a009ad"
   }
 }

@@ -3,7 +3,7 @@
   "checkpoint": "Ornith-1.5-9B-Q4_K_M",
   "name": "Ornith-1.5-9B",
   "repo": "loom-fun/bartowski-Ornith-1.5-9B-loom",
-  "revision": "c03783b5f2414f803fede878b70ee796bd52bfd0",
+  "revision": "0e4658a7952c45f8664896e4ab8d197ad326adee",
   "status": null,
   "license": "mit",
   "service": {
@@ -669,7 +669,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-9B-loom:chat --output=Ornith-1.5-9B",
       "serve": "loom-serve --model=Ornith-1.5-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "c03783b5f2414f803fede878b70ee796bd52bfd0"
+      "source_revision": "0e4658a7952c45f8664896e4ab8d197ad326adee"
     },
     "radeon-r9700": {
       "blocks": [
@@ -689,7 +689,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Ornith-1.5-9B-loom:chat --output=Ornith-1.5-9B",
       "serve": "loom-serve --model=Ornith-1.5-9B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "c03783b5f2414f803fede878b70ee796bd52bfd0"
+      "source_revision": "0e4658a7952c45f8664896e4ab8d197ad326adee"
     }
   },
   "shared_request": {
@@ -704,6 +704,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ornith-ai/Ornith-1.5-9B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "c03783b5f2414f803fede878b70ee796bd52bfd0"
+    "source_revision": "0e4658a7952c45f8664896e4ab8d197ad326adee"
   }
 }

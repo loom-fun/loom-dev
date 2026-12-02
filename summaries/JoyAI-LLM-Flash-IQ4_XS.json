@@ -3,7 +3,7 @@
   "checkpoint": "JoyAI-LLM-Flash-IQ4_XS",
   "name": "JoyAI-LLM-Flash",
   "repo": "loom-fun/jdopensource-JoyAI-LLM-Flash-loom",
-  "revision": "2b2245d6e3c5d79c85698a0d16d09841d2f89e8b",
+  "revision": "ebca568043303ce1788ba9b6fcdaee164bcea247",
   "status": null,
   "license": "mit",
   "service": {
@@ -290,7 +290,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/jdopensource-JoyAI-LLM-Flash-loom:chat --output=JoyAI-LLM-Flash-loom",
       "serve": "loom-serve --model=JoyAI-LLM-Flash-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "2b2245d6e3c5d79c85698a0d16d09841d2f89e8b"
+      "source_revision": "ebca568043303ce1788ba9b6fcdaee164bcea247"
     }
   },
   "shared_request": {
@@ -309,6 +309,6 @@
         "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 (low priority): its MLA decode kernel does not compile for RDNA4 on SDK 0.3.0."
       }
     ],
-    "source_revision": "2b2245d6e3c5d79c85698a0d16d09841d2f89e8b"
+    "source_revision": "ebca568043303ce1788ba9b6fcdaee164bcea247"
   }
 }

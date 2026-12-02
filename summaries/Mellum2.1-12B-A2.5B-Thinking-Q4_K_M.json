@@ -3,7 +3,7 @@
   "checkpoint": "Mellum2.1-12B-A2.5B-Thinking-Q4_K_M",
   "name": "Mellum2.1-12B-A2.5B-Thinking",
   "repo": "loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom",
-  "revision": "8910b9032013ef65b51f5d8102f7a3c11e13d8f0",
+  "revision": "5d47090a699076b70ba044338c5ba2830c6099db",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -621,7 +621,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom:chat --output=Mellum2.1-12B-A2.5B-Thinking",
       "serve": "loom-serve --model=Mellum2.1-12B-A2.5B-Thinking '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "8910b9032013ef65b51f5d8102f7a3c11e13d8f0"
+      "source_revision": "5d47090a699076b70ba044338c5ba2830c6099db"
     },
     "radeon-r9700": {
       "blocks": [
@@ -641,7 +641,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom:chat --output=Mellum2.1-12B-A2.5B-Thinking",
       "serve": "loom-serve --model=Mellum2.1-12B-A2.5B-Thinking '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "8910b9032013ef65b51f5d8102f7a3c11e13d8f0"
+      "source_revision": "5d47090a699076b70ba044338c5ba2830c6099db"
     }
   },
   "shared_request": {
@@ -656,6 +656,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"JetBrains/Mellum2.1-12B-A2.5B-Thinking\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "8910b9032013ef65b51f5d8102f7a3c11e13d8f0"
+    "source_revision": "5d47090a699076b70ba044338c5ba2830c6099db"
   }
 }

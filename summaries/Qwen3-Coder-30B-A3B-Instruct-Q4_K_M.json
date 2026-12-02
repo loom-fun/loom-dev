@@ -3,7 +3,7 @@
   "checkpoint": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M",
   "name": "Qwen3-Coder-30B-A3B-Instruct",
   "repo": "loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom",
-  "revision": "407c4a9ccfccced7e586ad4f61f959ec97450e3e",
+  "revision": "4acba40be38a13016e8f60f8eeecfecb284462f3",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -641,7 +641,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat --output=Qwen3-Coder-30B-A3B-Instruct",
       "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "407c4a9ccfccced7e586ad4f61f959ec97450e3e"
+      "source_revision": "4acba40be38a13016e8f60f8eeecfecb284462f3"
     },
     "radeon-r9700": {
       "blocks": [
@@ -661,7 +661,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-Coder-30B-A3B-Instruct-loom:chat-r9700 --output=Qwen3-Coder-30B-A3B-Instruct",
       "serve": "loom-serve --model=Qwen3-Coder-30B-A3B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "407c4a9ccfccced7e586ad4f61f959ec97450e3e"
+      "source_revision": "4acba40be38a13016e8f60f8eeecfecb284462f3"
     }
   },
   "shared_request": {
@@ -676,6 +676,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-Coder-30B-A3B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "407c4a9ccfccced7e586ad4f61f959ec97450e3e"
+    "source_revision": "4acba40be38a13016e8f60f8eeecfecb284462f3"
   }
 }

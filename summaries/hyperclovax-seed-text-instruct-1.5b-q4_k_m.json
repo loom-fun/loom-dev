@@ -3,7 +3,7 @@
   "checkpoint": "hyperclovax-seed-text-instruct-1.5b-q4_k_m",
   "name": "HyperCLOVAX-SEED-Text-Instruct-1.5B-Q4_K_M",
   "repo": "loom-fun/rippertnt-HyperCLOVAX-SEED-Text-Instruct-1.5B-loom",
-  "revision": "97b6081a5cb88823af9b77c92fa7283e39f85c16",
+  "revision": "9400dba8917d1547c2dade8c75354bbd25c5d74d",
   "status": null,
   "license": "mit",
   "service": {
@@ -572,7 +572,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/rippertnt-HyperCLOVAX-SEED-Text-Instruct-1.5B-loom:chat --output=HyperCLOVAX-SEED-Text-Instruct-1.5B",
       "serve": "loom-serve --model=HyperCLOVAX-SEED-Text-Instruct-1.5B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "97b6081a5cb88823af9b77c92fa7283e39f85c16"
+      "source_revision": "9400dba8917d1547c2dade8c75354bbd25c5d74d"
     },
     "radeon-r9700": {
       "blocks": [
@@ -592,7 +592,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/rippertnt-HyperCLOVAX-SEED-Text-Instruct-1.5B-loom:chat-r9700 --output=HyperCLOVAX-SEED-Text-Instruct-1.5B",
       "serve": "loom-serve --model=HyperCLOVAX-SEED-Text-Instruct-1.5B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "97b6081a5cb88823af9b77c92fa7283e39f85c16"
+      "source_revision": "9400dba8917d1547c2dade8c75354bbd25c5d74d"
     }
   },
   "shared_request": {
@@ -607,6 +607,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-1.5B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "97b6081a5cb88823af9b77c92fa7283e39f85c16"
+    "source_revision": "9400dba8917d1547c2dade8c75354bbd25c5d74d"
   }
 }

@@ -3,7 +3,7 @@
   "checkpoint": "granite-vision-5.0-4b-Q4_K_M",
   "name": "granite-vision-5.0-4b",
   "repo": "loom-fun/ibm-granite-granite-vision-5.0-4b-loom",
-  "revision": "e8676edc14486b5f173056128f0182d68b62099f",
+  "revision": "83ee802d8f43ee5babdaed291d6781d9cc3babe1",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -564,7 +564,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ibm-granite-granite-vision-5.0-4b-loom:chat --output=granite-vision-5.0-4b",
       "serve": "loom-serve --model=granite-vision-5.0-4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "e8676edc14486b5f173056128f0182d68b62099f"
+      "source_revision": "83ee802d8f43ee5babdaed291d6781d9cc3babe1"
     },
     "radeon-r9700": {
       "blocks": [
@@ -584,7 +584,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ibm-granite-granite-vision-5.0-4b-loom:chat --output=granite-vision-5.0-4b",
       "serve": "loom-serve --model=granite-vision-5.0-4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "e8676edc14486b5f173056128f0182d68b62099f"
+      "source_revision": "83ee802d8f43ee5babdaed291d6781d9cc3babe1"
     }
   },
   "shared_request": {
@@ -599,6 +599,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"ibm-granite/granite-vision-5.0-4b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "e8676edc14486b5f173056128f0182d68b62099f"
+    "source_revision": "83ee802d8f43ee5babdaed291d6781d9cc3babe1"
   }
 }

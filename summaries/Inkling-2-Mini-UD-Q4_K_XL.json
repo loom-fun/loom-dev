@@ -3,7 +3,7 @@
   "checkpoint": "Inkling-2-Mini-UD-Q4_K_XL",
   "name": "Inkling-2-Mini",
   "repo": "loom-fun/unsloth-Inkling-2-Mini-loom",
-  "revision": "18d384b41225b0442ddb0fb3686a4bcaab414480",
+  "revision": "832fa8b180f6f9b550e5698f9b347d4f031554c9",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -77,7 +77,7 @@
         "metrics": {}
       }
     },
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "llamacpp_build": "b1394",
     "drafting": {
       "loom": "dspark, depth 3",
@@ -95,54 +95,54 @@
         "speedup": 1.9
       },
       "decode_2k": {
-        "loom": 61.3,
+        "loom": 61.2,
         "llamacpp": 34.1,
-        "speedup": 1.8
+        "speedup": 1.79
       },
       "decode_32k": {
-        "loom": 46.6,
+        "loom": 46.5,
         "llamacpp": 28.5,
-        "speedup": 1.64
+        "speedup": 1.63
       },
       "prefill_1k": {
-        "loom": 2276.5,
+        "loom": 2271.4,
         "llamacpp": 534.8,
-        "speedup": 4.26
+        "speedup": 4.25
       },
       "prefill_2k": {
-        "loom": 2543.9,
+        "loom": 2543.8,
         "llamacpp": 562.8,
         "speedup": 4.52
       },
       "prefill_8k": {
-        "loom": 2689.7,
+        "loom": 2687.9,
         "llamacpp": 528.8,
-        "speedup": 5.09
+        "speedup": 5.08
       },
       "prefill_16k": {
-        "loom": 2538.6,
+        "loom": 2537.5,
         "llamacpp": 436.3,
         "speedup": 5.82
       },
       "prefill_32k": {
-        "loom": 2410.5,
+        "loom": 2407.8,
         "llamacpp": 304.1,
-        "speedup": 7.93
+        "speedup": 7.92
       },
       "streams4": {
-        "loom": 112.0,
+        "loom": 111.4,
         "llamacpp": 66.3,
-        "speedup": 1.69
+        "speedup": 1.68
       },
       "spec_acceptance": {
-        "loom": 0.74,
+        "loom": 0.615,
         "llamacpp": null,
         "speedup": null
       },
       "decode_code": {
-        "loom": 83.8,
+        "loom": 83.3,
         "llamacpp": 38.2,
-        "speedup": 2.19
+        "speedup": 2.18
       }
     },
     "not_applicable": [],
@@ -197,33 +197,33 @@
         }
       }
     },
-    "programs_sha256": "cd3bb50d7127d14ed77e8b245b7787621843f79a22fa75beba8007e1592d744e"
+    "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5"
   },
   "gates": {
     "summary": {
-      "pass": 14,
+      "pass": 0,
       "fail": 0,
-      "unknown": 2,
+      "unknown": 16,
       "n/a": 1
     },
     "status": {
       "kernel_tests": "unknown",
-      "golden": "pass",
-      "compare": "pass",
-      "vision": "pass",
-      "consistency": "pass",
-      "spec": "pass",
-      "agent": "pass",
-      "agent_think_off": "pass",
-      "sampling": "pass",
+      "golden": "unknown",
+      "compare": "unknown",
+      "vision": "unknown",
+      "consistency": "unknown",
+      "spec": "unknown",
+      "agent": "unknown",
+      "agent_think_off": "unknown",
+      "sampling": "unknown",
       "decision": "n/a",
       "logits": "unknown",
-      "build": "pass",
-      "compile": "pass",
-      "context_admit": "pass",
-      "functional:chat": "pass",
-      "functional:image_input": "pass",
-      "functional:tool_calling": "pass"
+      "build": "unknown",
+      "compile": "unknown",
+      "context_admit": "unknown",
+      "functional:chat": "unknown",
+      "functional:image_input": "unknown",
+      "functional:tool_calling": "unknown"
     }
   },
   "primary_device": "strix-halo",
@@ -239,17 +239,17 @@
       "blocks": [
         {
           "kind": "code",
-          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=Inkling-2-Mini\nloom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --output=Inkling-2-Mini\nloom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
         },
         {
           "kind": "text",
-          "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
         }
       ],
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
-      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=Inkling-2-Mini",
+      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --output=Inkling-2-Mini",
       "serve": "loom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "18d384b41225b0442ddb0fb3686a4bcaab414480"
+      "source_revision": "832fa8b180f6f9b550e5698f9b347d4f031554c9"
     }
   },
   "shared_request": {
@@ -268,6 +268,6 @@
         "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 for now (owner, Dec 1 2026): its attention kernels do not compile for RDNA4 on SDK 0.3.0; set false to add the R9700 once fixed."
       }
     ],
-    "source_revision": "18d384b41225b0442ddb0fb3686a4bcaab414480"
+    "source_revision": "832fa8b180f6f9b550e5698f9b347d4f031554c9"
   }
 }
