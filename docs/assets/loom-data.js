@@ -5362,7 +5362,7 @@ window.LOOM_DATA = {
    "checkpoint": "gemma-4-E4B-it-Q4_K_M",
    "name": "gemma-4-E4B-it",
    "repo": "loom-fun/unsloth-gemma-4-E4B-it-loom",
-   "revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f",
+   "revision": "104ed6a8b40ee0fd663bf57b35c652e38e1f6df2",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -5518,65 +5518,65 @@ window.LOOM_DATA = {
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-11-30",
+     "date": "2026-12-02",
      "source": {
       "kind": "devlab",
-      "run": "46514664753",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46514664753"
+      "run": "46934830735",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46934830735"
      },
      "metrics": {
       "decode": {
-       "loom": 91.89,
+       "loom": 89.35,
        "llamacpp": 75.4,
-       "speedup": 1.22
+       "speedup": 1.19
       },
       "decode_2k": {
-       "loom": 94.07,
+       "loom": 94.36,
        "llamacpp": 79.7,
        "speedup": 1.18
       },
       "decode_32k": {
-       "loom": 58.14,
+       "loom": 56.45,
        "llamacpp": 55.6,
-       "speedup": 1.05
+       "speedup": 1.02
       },
       "prefill_1k": {
-       "loom": 2542.4,
+       "loom": 2493.9,
        "llamacpp": 2402.8,
-       "speedup": 1.06
+       "speedup": 1.04
       },
       "prefill_2k": {
-       "loom": 2756.8,
+       "loom": 2707.2,
        "llamacpp": 2547.1,
-       "speedup": 1.08
-      },
-      "prefill_8k": {
-       "loom": 2668.9,
-       "llamacpp": 2523.2,
        "speedup": 1.06
       },
+      "prefill_8k": {
+       "loom": 2660.5,
+       "llamacpp": 2523.2,
+       "speedup": 1.05
+      },
       "prefill_16k": {
-       "loom": 2420.9,
+       "loom": 2407.7,
        "llamacpp": 2302.6,
        "speedup": 1.05
       },
       "prefill_32k": {
-       "loom": 2048.2,
+       "loom": 2035.4,
        "llamacpp": 1912.0,
-       "speedup": 1.07
+       "speedup": 1.06
       },
       "streams4": {
-       "loom": 219.25,
+       "loom": 214.2,
        "llamacpp": 163.8,
-       "speedup": 1.34
+       "speedup": 1.31
       }
      }
     },
-    "programs_sha256": "34886ebb8ff281664fc44451fb48e42301d7ace3d8458c950cb34a12f937d66d"
+    "programs_sha256": "1b962ae9f33499bd8c80541f90516f957709d1224242eafe43acbebcbb201504"
    },
    "gates": {
     "summary": {
-     "pass": 133,
+     "pass": 143,
      "fail": 0,
      "unknown": 0,
      "n/a": 1
@@ -5636,6 +5636,16 @@ window.LOOM_DATA = {
      "kernel:cov_g_mv_q8_0_k5120_t16_q8": "pass",
      "kernel:cov_g_mv_q8_0_k5120_t4_q8": "pass",
      "kernel:cov_g_mv_q8_0_k5120_t8_q8": "pass",
+     "kernel:e2b_mvf32_k256_t1_a0": "pass",
+     "kernel:e2b_mvf32_k256_t1_a1": "pass",
+     "kernel:e2b_mvf32_k256_t2_a0": "pass",
+     "kernel:e2b_mvf32_k256_t2_a1": "pass",
+     "kernel:e2b_mvf32_k256_t3_a0": "pass",
+     "kernel:e2b_mvf32_k256_t3_a1": "pass",
+     "kernel:e2b_mvf32_k256_t4_a0": "pass",
+     "kernel:e2b_mvf32_k256_t4_a1": "pass",
+     "kernel:e2b_mvf32_k256_t5_a0": "pass",
+     "kernel:e2b_mvf32_k256_t5_a1": "pass",
      "kernel:embed": "pass",
      "kernel:embed_media": "pass",
      "kernel:flash_prefill_d512": "pass",
@@ -5724,7 +5734,7 @@ window.LOOM_DATA = {
     "radeon-r9700": {
      "state": null,
      "remeasure": null,
-     "memory_bytes": null,
+     "memory_bytes": 31000000000,
      "context_tokens": 131072,
      "performance": {
       "baselines": {
@@ -5831,65 +5841,65 @@ window.LOOM_DATA = {
       },
       "not_applicable": [],
       "devlab": {
-       "date": "2026-11-30",
+       "date": "2026-12-02",
        "source": {
         "kind": "devlab",
-        "run": "46514664753",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46514664753"
+        "run": "46934830735",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46934830735"
        },
        "metrics": {
         "decode": {
-         "loom": 192.25,
+         "loom": 188.065,
          "llamacpp": 121.6,
-         "speedup": 1.58
+         "speedup": 1.55
         },
         "decode_2k": {
-         "loom": 199.26,
+         "loom": 196.82999999999998,
          "llamacpp": 122.5,
-         "speedup": 1.63
+         "speedup": 1.61
         },
         "decode_32k": {
-         "loom": 141.73000000000002,
+         "loom": 133.22,
          "llamacpp": 94.7,
-         "speedup": 1.5
+         "speedup": 1.41
         },
         "prefill_1k": {
-         "loom": 7664.450000000001,
+         "loom": 7322.15,
          "llamacpp": 6828.0,
-         "speedup": 1.12
-        },
-        "prefill_2k": {
-         "loom": 8735.849999999999,
-         "llamacpp": 7904.0,
-         "speedup": 1.11
-        },
-        "prefill_8k": {
-         "loom": 8668.2,
-         "llamacpp": 8102.9,
          "speedup": 1.07
         },
+        "prefill_2k": {
+         "loom": 8384.9,
+         "llamacpp": 7904.0,
+         "speedup": 1.06
+        },
+        "prefill_8k": {
+         "loom": 8462.349999999999,
+         "llamacpp": 8102.9,
+         "speedup": 1.04
+        },
         "prefill_16k": {
-         "loom": 8166.0,
+         "loom": 7998.35,
          "llamacpp": 7065.7,
-         "speedup": 1.16
+         "speedup": 1.13
         },
         "prefill_32k": {
-         "loom": 6979.1,
+         "loom": 6853.2,
          "llamacpp": 5546.3,
-         "speedup": 1.26
+         "speedup": 1.24
         },
         "streams4": {
-         "loom": 502.15,
+         "loom": 491.45,
          "llamacpp": 314.9,
-         "speedup": 1.59
+         "speedup": 1.56
         }
        }
       },
-      "programs_sha256": "34886ebb8ff281664fc44451fb48e42301d7ace3d8458c950cb34a12f937d66d"
+      "programs_sha256": "1b962ae9f33499bd8c80541f90516f957709d1224242eafe43acbebcbb201504"
      },
      "gates": {
       "summary": {
-       "pass": 133,
+       "pass": 143,
        "fail": 0,
        "unknown": 0,
        "n/a": 1
@@ -5949,6 +5959,16 @@ window.LOOM_DATA = {
        "kernel:cov_g_mv_q8_0_k5120_t16_q8": "pass",
        "kernel:cov_g_mv_q8_0_k5120_t4_q8": "pass",
        "kernel:cov_g_mv_q8_0_k5120_t8_q8": "pass",
+       "kernel:e2b_mvf32_k256_t1_a0": "pass",
+       "kernel:e2b_mvf32_k256_t1_a1": "pass",
+       "kernel:e2b_mvf32_k256_t2_a0": "pass",
+       "kernel:e2b_mvf32_k256_t2_a1": "pass",
+       "kernel:e2b_mvf32_k256_t3_a0": "pass",
+       "kernel:e2b_mvf32_k256_t3_a1": "pass",
+       "kernel:e2b_mvf32_k256_t4_a0": "pass",
+       "kernel:e2b_mvf32_k256_t4_a1": "pass",
+       "kernel:e2b_mvf32_k256_t5_a0": "pass",
+       "kernel:e2b_mvf32_k256_t5_a1": "pass",
        "kernel:embed": "pass",
        "kernel:embed_media": "pass",
        "kernel:flash_prefill_d512": "pass",
@@ -6056,7 +6076,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-E4B-it-loom:chat --output=gemma-4-E4B-it",
      "serve": "loom-serve --model=gemma-4-E4B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f"
+     "source_revision": "104ed6a8b40ee0fd663bf57b35c652e38e1f6df2"
     },
     "radeon-r9700": {
      "blocks": [
@@ -6076,7 +6096,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-gemma-4-E4B-it-loom:chat --output=gemma-4-E4B-it",
      "serve": "loom-serve --model=gemma-4-E4B-it '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f"
+     "source_revision": "104ed6a8b40ee0fd663bf57b35c652e38e1f6df2"
     }
    },
    "shared_request": {
@@ -6091,7 +6111,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"google/gemma-4-E4B-it\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "df2747ff1ac40bf21f5f96f3a4c1534621370e9f"
+    "source_revision": "104ed6a8b40ee0fd663bf57b35c652e38e1f6df2"
    }
   },
   {
@@ -14196,7 +14216,7 @@ window.LOOM_DATA = {
    "checkpoint": "Nemotron-3.5-Bolt-E4B-Q4_K_M",
    "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
    "repo": "loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom",
-   "revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa",
+   "revision": "2e87d563ab26ec84f34a39862105653713dba357",
    "status": null,
    "license": "mit",
    "service": {
@@ -14352,61 +14372,61 @@ window.LOOM_DATA = {
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "source": {
       "kind": "devlab",
-      "run": "46561913760",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46561913760"
+      "run": "46934832169",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/46934832169"
      },
      "metrics": {
       "decode": {
-       "loom": 95.93,
+       "loom": 94.14,
        "llamacpp": 54.9,
-       "speedup": 1.75
+       "speedup": 1.71
       },
       "decode_2k": {
-       "loom": 80.83,
+       "loom": 77.79,
        "llamacpp": 51.5,
-       "speedup": 1.57
+       "speedup": 1.51
       },
       "decode_32k": {
-       "loom": 59.71,
+       "loom": 56.05,
        "llamacpp": 41.8,
-       "speedup": 1.43
+       "speedup": 1.34
       },
       "prefill_1k": {
-       "loom": 2756.8,
+       "loom": 2680.5,
        "llamacpp": 1672.1,
-       "speedup": 1.65
+       "speedup": 1.6
       },
       "prefill_2k": {
-       "loom": 3004.5,
+       "loom": 2966.3,
        "llamacpp": 1711.0,
-       "speedup": 1.76
+       "speedup": 1.73
       },
       "prefill_8k": {
-       "loom": 2963.1,
+       "loom": 2960.9,
        "llamacpp": 1641.6,
-       "speedup": 1.81
+       "speedup": 1.8
       },
       "prefill_16k": {
-       "loom": 2742.6,
+       "loom": 2731.6,
        "llamacpp": 1480.9,
-       "speedup": 1.85
+       "speedup": 1.84
       },
       "prefill_32k": {
-       "loom": 2353.8,
+       "loom": 2345.5,
        "llamacpp": 1218.7,
-       "speedup": 1.93
+       "speedup": 1.92
       },
       "streams4": {
-       "loom": 214.0,
+       "loom": 211.5,
        "llamacpp": 163.9,
-       "speedup": 1.31
+       "speedup": 1.29
       }
      }
     },
-    "programs_sha256": "2c2b5dce085b491468b76b6315cc8107dd6264063c7a68e211746e9077a2f674"
+    "programs_sha256": "572d2f9aac32d040649c832a5fca81a775ad5f4d74fcb4c6d976a4fcb36bbaa5"
    },
    "gates": {
     "summary": {
@@ -14547,7 +14567,7 @@ window.LOOM_DATA = {
     "radeon-r9700": {
      "state": null,
      "remeasure": null,
-     "memory_bytes": null,
+     "memory_bytes": 34000000000,
      "context_tokens": 131072,
      "performance": {
       "baselines": {
@@ -14654,61 +14674,61 @@ window.LOOM_DATA = {
       },
       "not_applicable": [],
       "devlab": {
-       "date": "2026-12-01",
+       "date": "2026-12-02",
        "source": {
         "kind": "devlab",
-        "run": "46561913760",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46561913760"
+        "run": "46934832169",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46934832169"
        },
        "metrics": {
         "decode": {
-         "loom": 225.2,
+         "loom": 222.62,
          "llamacpp": 102.7,
-         "speedup": 2.19
+         "speedup": 2.17
         },
         "decode_2k": {
-         "loom": 193.285,
+         "loom": 185.205,
          "llamacpp": 98.4,
-         "speedup": 1.96
+         "speedup": 1.88
         },
         "decode_32k": {
-         "loom": 153.96,
+         "loom": 141.53,
          "llamacpp": 75.8,
-         "speedup": 2.03
+         "speedup": 1.87
         },
         "prefill_1k": {
-         "loom": 8745.849999999999,
+         "loom": 8345.8,
          "llamacpp": 4789.0,
-         "speedup": 1.83
+         "speedup": 1.74
         },
         "prefill_2k": {
-         "loom": 9863.349999999999,
+         "loom": 9552.2,
          "llamacpp": 5158.2,
-         "speedup": 1.91
+         "speedup": 1.85
         },
         "prefill_8k": {
-         "loom": 9956.15,
+         "loom": 9826.150000000001,
          "llamacpp": 4907.7,
-         "speedup": 2.03
+         "speedup": 2.0
         },
         "prefill_16k": {
-         "loom": 9438.1,
+         "loom": 9335.650000000001,
          "llamacpp": 4223.5,
-         "speedup": 2.23
+         "speedup": 2.21
         },
         "prefill_32k": {
-         "loom": 8107.25,
+         "loom": 8052.8,
          "llamacpp": 3263.3,
-         "speedup": 2.48
+         "speedup": 2.47
         },
         "streams4": {
-         "loom": 506.75,
+         "loom": 497.20000000000005,
          "llamacpp": 313.0,
-         "speedup": 1.62
+         "speedup": 1.59
         }
        }
       },
-      "programs_sha256": "2c2b5dce085b491468b76b6315cc8107dd6264063c7a68e211746e9077a2f674"
+      "programs_sha256": "572d2f9aac32d040649c832a5fca81a775ad5f4d74fcb4c6d976a4fcb36bbaa5"
      },
      "gates": {
       "summary": {
@@ -14868,7 +14888,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom:chat --output=nemotron-3.5-bolt-e4b",
      "serve": "loom-serve --model=nemotron-3.5-bolt-e4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa"
+     "source_revision": "2e87d563ab26ec84f34a39862105653713dba357"
     },
     "radeon-r9700": {
      "blocks": [
@@ -14888,7 +14908,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom:chat --output=nemotron-3.5-bolt-e4b",
      "serve": "loom-serve --model=nemotron-3.5-bolt-e4b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa"
+     "source_revision": "2e87d563ab26ec84f34a39862105653713dba357"
     }
    },
    "shared_request": {
@@ -14903,7 +14923,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"nemotron-3.5-bolt-e4b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "5e8d9e276b38b3057d4bab2d6ae4a96033edd0aa"
+    "source_revision": "2e87d563ab26ec84f34a39862105653713dba357"
    }
   },
   {
