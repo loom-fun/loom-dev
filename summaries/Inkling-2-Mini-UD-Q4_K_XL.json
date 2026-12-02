@@ -3,7 +3,7 @@
   "checkpoint": "Inkling-2-Mini-UD-Q4_K_XL",
   "name": "Inkling-2-Mini",
   "repo": "loom-fun/unsloth-Inkling-2-Mini-loom",
-  "revision": "52a3057a0f2afa4ee4e5ece9f4644a7ce7c7e670",
+  "revision": "109cdbaacb96661f29c06763e89a35d01c5255e2",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -42,7 +42,7 @@
   },
   "features": {
     "api": "yes",
-    "audio": "n/a",
+    "audio": "unknown",
     "concurrency": "yes",
     "context": "yes",
     "image_input": "yes",
@@ -108,149 +108,74 @@
         "speedup": null
       },
       "spec_acceptance": {
-        "loom": null,
+        "loom": 0.64,
         "llamacpp": null,
         "speedup": null
       }
     },
     "not_applicable": [],
     "devlab": {
-      "date": null,
-      "source": null,
+      "date": "2026-12-02",
+      "source": {
+        "kind": "devlab",
+        "run": "46778362158",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46778362158"
+      },
       "metrics": {
         "decode": {
-          "loom": null,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 54.44,
+          "llamacpp": 15.7,
+          "speedup": 3.47
         },
         "decode_2k": {
-          "loom": null,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 52.69,
+          "llamacpp": 14.9,
+          "speedup": 3.54
         },
         "decode_32k": {
-          "loom": null,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 44.86,
+          "llamacpp": 10.7,
+          "speedup": 4.19
         },
         "prefill_1k": {
-          "loom": null,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 1856.5,
+          "llamacpp": 292.8,
+          "speedup": 6.34
         },
         "prefill_2k": {
-          "loom": null,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 2074.9,
+          "llamacpp": 278.6,
+          "speedup": 7.45
         },
         "prefill_8k": {
-          "loom": null,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 2168.8,
+          "llamacpp": 241.5,
+          "speedup": 8.98
         },
         "prefill_16k": {
-          "loom": null,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 2120.6,
+          "llamacpp": 203.9,
+          "speedup": 10.4
         },
         "prefill_32k": {
-          "loom": null,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 2010.3,
+          "llamacpp": 158.1,
+          "speedup": 12.72
         },
         "streams4": {
-          "loom": null,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 106.85,
+          "llamacpp": 39.4,
+          "speedup": 2.71
         }
       }
     },
-    "programs_sha256": "e6bb54d16cf45b1f61a3d2be8979977c89d09eb21812284b4cb1214bba05af76",
-    "historical_programs": [
-      {
-        "date": "2026-11-25",
-        "source": {
-          "kind": "machine",
-          "run": "halo3-t68",
-          "url": null,
-          "device": {
-            "cpu": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S",
-            "gpu": "AMD Radeon 8060S Graphics",
-            "os": "Ubuntu 24.04.4 LTS"
-          },
-          "hrx_loom": {
-            "hrx_loom": "0.2.0",
-            "hrx_system_sha": "0cd370f2baaa0cfef47cc23007f1a109906f8a52",
-            "source": "pypi",
-            "wheel_sha256": "5148f9e3a264af400ec4bae38bd7b06bf551d28cc33b7a61d67f7bcefa590438"
-          }
-        },
-        "programs_sha256": "96a4f1287bb93129e7939b5ac005c07f9b2e0c204dd646c8ca517392ede4bf53",
-        "program_identity": "recorded",
-        "metrics": {
-          "decode": {
-            "loom": 54.2,
-            "baseline": 15.7
-          },
-          "decode_2k": {
-            "loom": 52.8,
-            "baseline": 14.9
-          },
-          "decode_32k": {
-            "loom": 43.1,
-            "baseline": 10.7
-          },
-          "prefill_16k": {
-            "loom": 2297.5,
-            "baseline": 203.9
-          },
-          "prefill_1k": {
-            "loom": 1992.1,
-            "baseline": 292.8
-          },
-          "prefill_2k": {
-            "loom": 2200.3,
-            "baseline": 278.6
-          },
-          "prefill_32k": {
-            "loom": 2174.1,
-            "baseline": 158.1
-          },
-          "prefill_8k": {
-            "loom": 2363.7,
-            "baseline": 241.5
-          },
-          "streams4": {
-            "loom": 108.3,
-            "baseline": 39.4
-          },
-          "streams4_drafted": {
-            "loom": 108.4
-          }
-        }
-      },
-      {
-        "date": "2026-11-25",
-        "source": {
-          "kind": "local",
-          "run": null,
-          "url": null
-        },
-        "programs_sha256": "96a4f1287bb93129e7939b5ac005c07f9b2e0c204dd646c8ca517392ede4bf53",
-        "program_identity": "recorded",
-        "metrics": {
-          "spec_acceptance": {
-            "loom": 0.44
-          }
-        }
-      }
-    ]
+    "programs_sha256": "c9a361b2abfb9614d46e19813b97d80ef781f8a0bd220339bfee1d808414ce87"
   },
   "gates": {
     "summary": {
-      "pass": 8,
-      "fail": 0,
-      "unknown": 2,
+      "pass": 14,
+      "fail": 1,
+      "unknown": 1,
       "n/a": 1
     },
     "status": {
@@ -264,28 +189,39 @@
       "agent_think_off": "pass",
       "sampling": "pass",
       "decision": "n/a",
-      "logits": "unknown"
+      "logits": "fail",
+      "build": "pass",
+      "compile": "pass",
+      "context_admit": "pass",
+      "functional:chat": "pass",
+      "functional:image_input": "pass",
+      "functional:tool_calling": "pass"
     }
   },
   "primary_device": "strix-halo",
   "remeasure": null,
-  "devices": {},
+  "devices": {
+    "radeon-r9700": {
+      "state": "not_a_target",
+      "required_bytes": null
+    }
+  },
   "quickstart": {
     "strix-halo": {
       "blocks": [
         {
           "kind": "code",
-          "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=Inkling-2-Mini\nloom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload"
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --output=Inkling-2-Mini\nloom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
         },
         {
           "kind": "text",
-          "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n- `--parameter_mode=preload` only changes how the weights are loaded on the host, so the performance rows were measured without it unless their job served with it."
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
         }
       ],
-      "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=Inkling-2-Mini",
-      "serve": "loom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-      "source_revision": "52a3057a0f2afa4ee4e5ece9f4644a7ce7c7e670"
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --output=Inkling-2-Mini",
+      "serve": "loom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+      "source_revision": "109cdbaacb96661f29c06763e89a35d01c5255e2"
     }
   },
   "shared_request": {
@@ -298,8 +234,12 @@
       {
         "kind": "code",
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Inkling-2-Mini\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
+      },
+      {
+        "kind": "text",
+        "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 for now (owner, Dec 1 2026): its attention kernels do not compile for RDNA4 on SDK 0.3.0; set false to add the R9700 once fixed."
       }
     ],
-    "source_revision": "52a3057a0f2afa4ee4e5ece9f4644a7ce7c7e670"
+    "source_revision": "109cdbaacb96661f29c06763e89a35d01c5255e2"
   }
 }
