@@ -1,0 +1,246 @@
+{
+  "schema": "loom-summary/1",
+  "checkpoint": "Inkling-2-Mini-UD-Q4_K_XL",
+  "name": "Inkling-2-Mini",
+  "repo": "loom-fun-staging/unsloth-Inkling-2-Mini-loom",
+  "revision": "886f7fd3054372454c9a6648f892265d92db4ac4",
+  "status": null,
+  "license": "apache-2.0",
+  "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+  },
+  "weights": {
+    "checkpoint": {
+      "repo": "unsloth/Inkling-2-Mini-GGUF",
+      "file": "Inkling-2-Mini-UD-Q4_K_XL.gguf",
+      "quant": "UD-Q4_K_XL",
+      "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+      "sha256": "e64276656f072e9b2197a61723667cbdb71da66a716ffd966e572c21088f3cd3",
+      "size": 17629760736
+    },
+    "drafter": {
+      "repo": "unsloth/Inkling-2-Mini-GGUF",
+      "file": "dspark-Inkling-2-Mini-Q8_0.gguf",
+      "quant": "Q8_0"
+    },
+    "projector": {
+      "repo": "unsloth/Inkling-2-Mini-GGUF",
+      "file": "mmproj-F16.gguf",
+      "quant": "F16"
+    }
+  },
+  "serve": {
+    "device": "amdgpu",
+    "memory_bytes": 38000000000,
+    "context_tokens": 262144,
+    "rows": 4,
+    "max_tokens": 65536,
+    "presets": [
+      "chat"
+    ]
+  },
+  "features": {
+    "api": "yes",
+    "audio": "unknown",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "yes",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "yes",
+    "sampling": "yes",
+    "speculative_decoding": "yes",
+    "thinking": "yes",
+    "tool_calling": "yes"
+  },
+  "performance": {
+    "date": null,
+    "llamacpp_build": "b1383",
+    "drafting": {
+      "loom": "DFlash, depth 3",
+      "llamacpp": null
+    },
+    "source": null,
+    "metrics": {
+      "decode": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_1k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_8k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_16k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "streams4": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "spec_acceptance": {
+        "loom": 0.64,
+        "llamacpp": null,
+        "speedup": null
+      }
+    },
+    "not_applicable": [],
+    "devlab": {
+      "date": "2026-12-02",
+      "source": {
+        "kind": "devlab",
+        "run": "46778362158",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/46778362158"
+      },
+      "metrics": {
+        "decode": {
+          "loom": 54.44,
+          "llamacpp": 15.7,
+          "speedup": 3.47
+        },
+        "decode_2k": {
+          "loom": 52.69,
+          "llamacpp": 14.9,
+          "speedup": 3.54
+        },
+        "decode_32k": {
+          "loom": 44.86,
+          "llamacpp": 10.7,
+          "speedup": 4.19
+        },
+        "prefill_1k": {
+          "loom": 1856.5,
+          "llamacpp": 292.8,
+          "speedup": 6.34
+        },
+        "prefill_2k": {
+          "loom": 2074.9,
+          "llamacpp": 278.6,
+          "speedup": 7.45
+        },
+        "prefill_8k": {
+          "loom": 2168.8,
+          "llamacpp": 241.5,
+          "speedup": 8.98
+        },
+        "prefill_16k": {
+          "loom": 2120.6,
+          "llamacpp": 203.9,
+          "speedup": 10.4
+        },
+        "prefill_32k": {
+          "loom": 2010.3,
+          "llamacpp": 158.1,
+          "speedup": 12.72
+        },
+        "streams4": {
+          "loom": 106.85,
+          "llamacpp": 39.4,
+          "speedup": 2.71
+        }
+      }
+    },
+    "programs_sha256": "c9a361b2abfb9614d46e19813b97d80ef781f8a0bd220339bfee1d808414ce87"
+  },
+  "gates": {
+    "summary": {
+      "pass": 14,
+      "fail": 2,
+      "unknown": 1,
+      "n/a": 1
+    },
+    "status": {
+      "kernel_tests": "unknown",
+      "golden": "pass",
+      "compare": "pass",
+      "vision": "pass",
+      "consistency": "pass",
+      "spec": "pass",
+      "agent": "pass",
+      "agent_think_off": "pass",
+      "sampling": "pass",
+      "decision": "n/a",
+      "logits": "fail",
+      "build": "pass",
+      "card_benchmarks": "fail",
+      "compile": "pass",
+      "context_admit": "pass",
+      "functional:chat": "pass",
+      "functional:image_input": "pass",
+      "functional:tool_calling": "pass"
+    }
+  },
+  "primary_device": "strix-halo",
+  "remeasure": null,
+  "devices": {
+    "radeon-r9700": {
+      "state": "not_a_target",
+      "required_bytes": null
+    }
+  },
+  "quickstart": {
+    "strix-halo": {
+      "blocks": [
+        {
+          "kind": "code",
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/unsloth-Inkling-2-Mini-loom:chat --output=Inkling-2-Mini\nloom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+        },
+        {
+          "kind": "text",
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+        }
+      ],
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun-staging/unsloth-Inkling-2-Mini-loom:chat --output=Inkling-2-Mini",
+      "serve": "loom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+      "source_revision": "886f7fd3054372454c9a6648f892265d92db4ac4"
+    }
+  },
+  "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "In another terminal (optional thinking is turned off):"
+      },
+      {
+        "kind": "code",
+        "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Inkling-2-Mini\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
+      },
+      {
+        "kind": "text",
+        "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 for now (owner, Dec 1 2026): its attention kernels do not compile for RDNA4 on SDK 0.3.0; set false to add the R9700 once fixed."
+      }
+    ],
+    "source_revision": "886f7fd3054372454c9a6648f892265d92db4ac4"
+  }
+}
