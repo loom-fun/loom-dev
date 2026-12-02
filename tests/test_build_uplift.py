@@ -42,6 +42,18 @@ class BuildUpliftTests(unittest.TestCase):
         with patch.object(uplift, "pages", return_value=iter([releases])):
             self.assertEqual(uplift.latest_sdk(), {"version": "0.10.0", "url": "url/v0.10.0"})
 
+    def test_unreadable_record_is_skipped_not_fatal(self):
+        # FLUX.2-klein's record: the uplift could not plan an image package, so it has no baseline SDK
+        record = {"schema": 1, "candidate_sdk": "0.3.0", "baseline_sdk": None, "baseline_repo": "loom-fun/flux"}
+        with patch("sys.stderr", new_callable=io.StringIO) as err:
+            self.assertIsNone(uplift.report_of(record, "loom-fun/flux"))
+        self.assertIn("loom-fun/flux", err.getvalue())
+
+    def test_only_llm_packages_are_listed(self):
+        self.assertTrue(uplift.is_llm_package({"model.json", "llm_config.json"}))
+        self.assertTrue(uplift.is_llm_package({"model.json", "catalog.json"}))
+        self.assertFalse(uplift.is_llm_package({"model.json", "model.json.lock"}))   # an image package
+
     def test_model_list_includes_packages_and_staging_evidence(self):
         listing = [{
             "id": f"loom-fun/{slug}",

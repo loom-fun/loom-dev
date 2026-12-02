@@ -3,6 +3,7 @@
 import json
 import os
 import re
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlencode
@@ -158,12 +159,29 @@ def summarize_record(record, production_repo):
     }
 
 
+def report_of(record, production_repo):
+    """(sdk, summary) of an uplift record, or None for one the page cannot read: a record from a model the uplift
+    could not plan (e.g. an image package, with no baseline SDK) must not stop the whole page from refreshing."""
+    try:
+        return summarize_record(record, production_repo)
+    except (KeyError, TypeError, ValueError) as error:
+        print(f"skipped the uplift record of {production_repo}: {error}", file=sys.stderr)
+        return None
+
+
+def is_llm_package(files):
+    """The SDK uplift qualifies Loom LLM packages only (llm_config.json, or catalog.json for a catalog package);
+    image packages are not uplifted and are not listed."""
+    return "llm_config.json" in files or "catalog.json" in files
+
+
 def build():
     production = models(PRODUCTION)
     staging = models(STAGING)
     releases = matching_issues({slug.lower() for slug in production})
     latest = latest_sdk()
-    packages = sorted(production.items(), key=lambda item: item[0].lower())
+    packages = sorted(((slug, package) for slug, package in production.items() if is_llm_package(package[1])),
+                      key=lambda item: item[0].lower())
     with ThreadPoolExecutor(max_workers=8) as workers:
         sdk_pins = list(workers.map(lambda item: package_sdk(*item), packages))
     models_list = []
@@ -173,7 +191,10 @@ def build():
             if source and "uplift.json" in source[1]:
                 url = f"{HF}/{org}/{slug}/raw/{source[0]}/uplift.json"
                 record = next(pages(url))
-                sdk, result = summarize_record(record, f"{PRODUCTION}/{slug}")
+                summary = report_of(record, f"{PRODUCTION}/{slug}")
+                if summary is None:
+                    continue
+                sdk, result = summary
                 reports[sdk] = result  # The production report takes precedence after promotion.
                 releases.setdefault(sdk, {})
                 if org == STAGING:
