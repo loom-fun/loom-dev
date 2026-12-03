@@ -3,7 +3,7 @@
   "checkpoint": "Qwen3.8-27B-Q4_K_M",
   "name": "Qwen3.8-27B",
   "repo": "loom-fun/bartowski-Qwen3.8-27B-loom",
-  "revision": "fa71bdd572f95159610a3d7062dd8e5c510e9ee5",
+  "revision": "49344b579932ba13ed79110a3851ae521fce98f1",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -52,6 +52,56 @@
   },
   "performance": {
     "baselines": {
+      "gufo": {
+        "args": "1-stream rows: --model Qwen3.8-27B-UD-Q4_K_XL.gguf --served-model-name gufo-card --context 65536 --speculative dflash2 --dflash-model Qwen3.8-27B-DFlash2-Q4_K_M.gguf --sessions 1; 4 streams: --model Qwen3.8-27B-UD-Q4_K_XL.gguf --served-model-name gufo-card --context 65536 --speculative off --sessions 4",
+        "differs": [
+          "model: Gufo's own unsloth UD-Q4_K_XL file; on this card's bartowski Q4_K_M it leaves its fast FP16 prefill path (F32 ssm_alpha/beta)",
+          "drafting: DFlash2 (z-lab Qwen3.8-27B-DFlash2 Q4_K_M, up to 7 tokens, plus copies of text already in the conversation), not the GGUF's MTP head that Loom and llama.cpp use",
+          "engine: gufo release container 0.35.0, image sha256 99e9b547; 4 streams undrafted with --sessions 4"
+        ],
+        "model": {
+          "file": "unsloth/Qwen3.8-27B-GGUF/Qwen3.8-27B-UD-Q4_K_XL.gguf",
+          "label": "Gufo (UD-Q4_K_XL)",
+          "sha256": "2a5f3565f39cf885103da591182c1266da64745737b42b452fd3e675369f1211"
+        },
+        "name": "Gufo",
+        "version": "0.35.0 (0260e11)",
+        "date": "2026-12-02",
+        "source": {
+          "kind": "devlab",
+          "run": "46979117848",
+          "url": "https://github.com/loom-fun/loom-skills/actions/runs/46979117848/job/143814975495"
+        },
+        "metrics": {
+          "decode": {
+            "llamacpp": 25.4
+          },
+          "decode_2k": {
+            "llamacpp": 22.7
+          },
+          "decode_32k": {
+            "llamacpp": 17.3
+          },
+          "prefill_16k": {
+            "llamacpp": 490.2
+          },
+          "prefill_1k": {
+            "llamacpp": 448.4
+          },
+          "prefill_2k": {
+            "llamacpp": 466.9
+          },
+          "prefill_32k": {
+            "llamacpp": 461.4
+          },
+          "prefill_8k": {
+            "llamacpp": 493.2
+          },
+          "streams4": {
+            "llamacpp": 42.2
+          }
+        }
+      },
       "vulkan": {
         "args": "1-stream rows: -ngl 99 -cram 0 --spec-type draft-mtp -c 36864 -np 1; 4 streams: -ngl 99 -cram 0 -c 147456 -np 4",
         "name": "llama.cpp",
@@ -795,7 +845,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen3.8-27B-loom:chat --output=qwen3.8-27b",
       "serve": "loom-serve --model=qwen3.8-27b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "fa71bdd572f95159610a3d7062dd8e5c510e9ee5"
+      "source_revision": "49344b579932ba13ed79110a3851ae521fce98f1"
     },
     "radeon-r9700": {
       "blocks": [
@@ -815,7 +865,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen3.8-27B-loom:chat-r9700 --output=qwen3.8-27b",
       "serve": "loom-serve --model=qwen3.8-27b '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "fa71bdd572f95159610a3d7062dd8e5c510e9ee5"
+      "source_revision": "49344b579932ba13ed79110a3851ae521fce98f1"
     }
   },
   "shared_request": {
@@ -830,6 +880,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"qwen3.8-27b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "fa71bdd572f95159610a3d7062dd8e5c510e9ee5"
+    "source_revision": "49344b579932ba13ed79110a3851ae521fce98f1"
   }
 }

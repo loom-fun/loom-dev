@@ -1660,7 +1660,7 @@
     {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/bartowski-Qwen3.8-27B-loom/blob/fa71bdd572f95159610a3d7062dd8e5c510e9ee5/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/bartowski-Qwen3.8-27B-loom/blob/49344b579932ba13ed79110a3851ae521fce98f1/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {
@@ -8214,7 +8214,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.8-27B-UD-Q4_K_XL/blob/bbfe4f8ffd56dec7ff71da5a75be33bb546f3e9b/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen3.8-27B-UD-Q4_K_XL/blob/1aa214b293a5d1a989e5fafe290ec270c6b3bfda/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {
