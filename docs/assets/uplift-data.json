@@ -4845,11 +4845,11 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/RecursiveSI-flint-v1.1-int4-R9700-loom/blob/4fe2134d9361618bfff202c828a39d667832493b/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/RecursiveSI-flint-v1.1-int4-loom/blob/1c574215e6036accb9d75c934c40d50ff38abe29/llm_config.json",
         "version": "0.2.0"
       },
       "reports": {},
-      "slug": "RecursiveSI-flint-v1.1-int4-R9700-loom"
+      "slug": "RecursiveSI-flint-v1.1-int4-loom"
     },
     {
       "hasStaging": false,
@@ -4986,24 +4986,11 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/SenseNova-U1.6-MoT-R9700-loom/blob/e406e84503654655a65a9e8d972d0edb05e3795d/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/SenseNova-U1.6-MoT-loom/blob/a06065f82e5ab271768566abf98cc23cf755bd47/llm_config.json",
         "version": "0.2.0"
       },
-      "reports": {
-        "0.3.0": {
-          "baselineSdk": "0.2.0",
-          "deviceMetricChanges": {
-            "radeon-r9700": {},
-            "strix-halo": {}
-          },
-          "gateCount": 2,
-          "metricChanges": {},
-          "newPassing": 0,
-          "oldPassing": 0,
-          "stagingEvidenceOnly": true
-        }
-      },
-      "slug": "SenseNova-U1.6-MoT-R9700-loom"
+      "reports": {},
+      "slug": "SenseNova-U1.6-MoT-loom"
     },
     {
       "hasStaging": false,

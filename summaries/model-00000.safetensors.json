@@ -3,7 +3,7 @@
   "checkpoint": "model-00000.safetensors",
   "name": "flint-v1.1-int4",
   "repo": "loom-fun/RecursiveSI-flint-v1.1-int4-loom",
-  "revision": "4fe2134d9361618bfff202c828a39d667832493b",
+  "revision": "1c574215e6036accb9d75c934c40d50ff38abe29",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -29,7 +29,7 @@
     "rows": 4,
     "max_tokens": 4096,
     "presets": [
-      "chat"
+      "chat-gfx1201-32gb"
     ]
   },
   "features": {
@@ -231,7 +231,7 @@
       "blocks": [
         {
           "kind": "code",
-          "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/RecursiveSI-flint-v1.1-int4-loom:chat --materialize=copy --output=/mnt/win/h/models/work/flint-v1.1-int4/card\nloom-serve --model=/mnt/win/h/models/work/flint-v1.1-int4/card '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=34000000000 --state_slab_bytes=4mib --weight_slab_bytes=64mib"
+          "text": "pipx install \"hrx-loom[hf]==0.2.0\"\nloom-fetch huggingface:loom-fun/RecursiveSI-flint-v1.1-int4-loom:chat-gfx1201-32gb --materialize=copy --output=/mnt/win/h/models/work/flint-v1.1-int4/card\nloom-serve --model=/mnt/win/h/models/work/flint-v1.1-int4/card '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=34000000000 --state_slab_bytes=4mib --weight_slab_bytes=64mib"
         },
         {
           "kind": "text",
@@ -239,9 +239,9 @@
         }
       ],
       "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
-      "fetch": "loom-fetch huggingface:loom-fun/RecursiveSI-flint-v1.1-int4-loom:chat --materialize=copy --output=/mnt/win/h/models/work/flint-v1.1-int4/card",
+      "fetch": "loom-fetch huggingface:loom-fun/RecursiveSI-flint-v1.1-int4-loom:chat-gfx1201-32gb --materialize=copy --output=/mnt/win/h/models/work/flint-v1.1-int4/card",
       "serve": "loom-serve --model=/mnt/win/h/models/work/flint-v1.1-int4/card '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=34000000000 --state_slab_bytes=4mib --weight_slab_bytes=64mib",
-      "source_revision": "4fe2134d9361618bfff202c828a39d667832493b"
+      "source_revision": "1c574215e6036accb9d75c934c40d50ff38abe29"
     }
   },
   "shared_request": {
@@ -260,6 +260,6 @@
         "text": "On the AMD Radeon AI PRO R9700, `--memory_bytes=34000000000` bounds the memory pool: this package serves up to 36,864 tokens per request there (its native context is 262,144); the package files are the same on every GPU."
       }
     ],
-    "source_revision": "4fe2134d9361618bfff202c828a39d667832493b"
+    "source_revision": "1c574215e6036accb9d75c934c40d50ff38abe29"
   }
 }
