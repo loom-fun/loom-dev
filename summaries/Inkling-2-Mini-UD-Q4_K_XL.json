@@ -3,7 +3,7 @@
   "checkpoint": "Inkling-2-Mini-UD-Q4_K_XL",
   "name": "Inkling-2-Mini",
   "repo": "loom-fun/unsloth-Inkling-2-Mini-loom",
-  "revision": "549f20ec482eb1e0fc81b67e6d2e5f2e8a8df403",
+  "revision": "d46af6580aedf78ceb101ab167c3fa1f644dabb1",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -77,7 +77,7 @@
         "metrics": {}
       }
     },
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "llamacpp_build": "b1394",
     "drafting": {
       "loom": "dspark, depth 3",
@@ -90,59 +90,79 @@
     },
     "metrics": {
       "decode": {
-        "loom": 57.6,
+        "loom": 71.9,
         "llamacpp": 30.4,
-        "speedup": 1.89
+        "speedup": 2.37
       },
       "decode_2k": {
-        "loom": 55.5,
+        "loom": 57.3,
         "llamacpp": 34.1,
-        "speedup": 1.63
+        "speedup": 1.68
       },
       "decode_32k": {
-        "loom": 45.7,
+        "loom": 52.6,
         "llamacpp": 28.5,
-        "speedup": 1.6
+        "speedup": 1.85
       },
       "prefill_1k": {
-        "loom": 2262.0,
+        "loom": 2210.1,
         "llamacpp": 534.8,
-        "speedup": 4.23
+        "speedup": 4.13
       },
       "prefill_2k": {
-        "loom": 2537.3,
+        "loom": 2502.0,
         "llamacpp": 562.8,
-        "speedup": 4.51
+        "speedup": 4.45
       },
       "prefill_8k": {
-        "loom": 2675.4,
+        "loom": 2675.2,
         "llamacpp": 528.8,
         "speedup": 5.06
       },
       "prefill_16k": {
-        "loom": 2535.0,
+        "loom": 2537.4,
         "llamacpp": 436.3,
-        "speedup": 5.81
+        "speedup": 5.82
       },
       "prefill_32k": {
-        "loom": 2405.9,
+        "loom": 2411.7,
         "llamacpp": 304.1,
-        "speedup": 7.91
+        "speedup": 7.93
       },
       "streams4": {
-        "loom": 109.1,
+        "loom": 124.3,
         "llamacpp": 66.3,
-        "speedup": 1.65
+        "speedup": 1.87
       },
       "spec_acceptance": {
-        "loom": 0.52,
+        "loom": 0.7,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_128k": {
+        "loom": 39.1,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_64k": {
+        "loom": 47.7,
         "llamacpp": null,
         "speedup": null
       },
       "decode_code": {
-        "loom": 63.0,
+        "loom": 102.8,
         "llamacpp": 38.2,
-        "speedup": 1.65
+        "speedup": 2.69
+      },
+      "prefill_128k": {
+        "loom": 1787.3,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_64k": {
+        "loom": 2169.5,
+        "llamacpp": null,
+        "speedup": null
       }
     },
     "not_applicable": [],
@@ -197,250 +217,7 @@
         }
       }
     },
-    "programs_sha256": "8d903a9316fad3e0b28fd8ed9257e7bb9ab44df0241b928437f0bce339e7c704",
-    "historical_programs": [
-      {
-        "date": "2026-12-02",
-        "source": {
-          "kind": "local",
-          "run": null,
-          "url": null
-        },
-        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
-        "program_identity": "recorded",
-        "metrics": {
-          "spec_acceptance": {
-            "loom": 0.497
-          }
-        }
-      },
-      {
-        "date": "2026-12-02",
-        "source": {
-          "kind": "local",
-          "run": null,
-          "url": null
-        },
-        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
-        "program_identity": "recorded",
-        "metrics": {
-          "spec_acceptance": {
-            "loom": 0.497
-          }
-        }
-      },
-      {
-        "date": "2026-12-02",
-        "source": {
-          "kind": "local",
-          "run": null,
-          "url": null
-        },
-        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
-        "program_identity": "recorded",
-        "metrics": {
-          "decode": {
-            "loom": 58.0,
-            "baseline": 30.3
-          },
-          "decode_2k": {
-            "loom": 58.4,
-            "baseline": 37.2
-          },
-          "decode_32k": {
-            "loom": 46.5,
-            "baseline": 31.5
-          },
-          "decode_code": {
-            "loom": 83.3,
-            "baseline": 37.0
-          },
-          "prefill_16k": {
-            "loom": 2537.5,
-            "baseline": 438.7
-          },
-          "prefill_1k": {
-            "loom": 2270.7,
-            "baseline": 536.0
-          },
-          "prefill_2k": {
-            "loom": 2543.8,
-            "baseline": 567.0
-          },
-          "prefill_32k": {
-            "loom": 2407.8,
-            "baseline": 304.8
-          },
-          "prefill_8k": {
-            "loom": 2687.9,
-            "baseline": 532.9
-          },
-          "streams4": {
-            "loom": 109.8,
-            "baseline": 66.3
-          }
-        }
-      },
-      {
-        "date": "2026-12-02",
-        "source": {
-          "kind": "local",
-          "run": null,
-          "url": null
-        },
-        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
-        "program_identity": "recorded",
-        "metrics": {
-          "decode": {
-            "loom": 57.9,
-            "baseline": 28.8
-          },
-          "decode_2k": {
-            "loom": 61.2,
-            "baseline": 37.9
-          },
-          "decode_32k": {
-            "loom": 48.5,
-            "baseline": 26.6
-          },
-          "decode_code": {
-            "loom": 84.2,
-            "baseline": 37.2
-          },
-          "prefill_16k": {
-            "loom": 2547.8,
-            "baseline": 438.0
-          },
-          "prefill_1k": {
-            "loom": 2288.7,
-            "baseline": 535.1
-          },
-          "prefill_2k": {
-            "loom": 2561.9,
-            "baseline": 564.0
-          },
-          "prefill_32k": {
-            "loom": 2417.1,
-            "baseline": 304.5
-          },
-          "prefill_8k": {
-            "loom": 2695.9,
-            "baseline": 530.5
-          },
-          "streams4": {
-            "loom": 112.2,
-            "baseline": 66.3
-          }
-        }
-      },
-      {
-        "date": "2026-12-02",
-        "source": {
-          "kind": "local",
-          "run": null,
-          "url": null
-        },
-        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
-        "program_identity": "recorded",
-        "metrics": {
-          "decode": {
-            "loom": 57.9,
-            "baseline": 30.4
-          },
-          "decode_2k": {
-            "loom": 62.6,
-            "baseline": 34.1
-          },
-          "decode_32k": {
-            "loom": 45.4,
-            "baseline": 28.5
-          },
-          "decode_code": {
-            "loom": 63.7,
-            "baseline": 38.2
-          },
-          "prefill_16k": {
-            "loom": 2532.8,
-            "baseline": 436.3
-          },
-          "prefill_1k": {
-            "loom": 2271.4,
-            "baseline": 534.8
-          },
-          "prefill_2k": {
-            "loom": 2540.4,
-            "baseline": 562.8
-          },
-          "prefill_32k": {
-            "loom": 2405.2,
-            "baseline": 304.1
-          },
-          "prefill_8k": {
-            "loom": 2681.5,
-            "baseline": 528.8
-          },
-          "streams4": {
-            "loom": 111.4,
-            "baseline": 66.3
-          }
-        }
-      },
-      {
-        "date": "2026-12-02",
-        "source": {
-          "kind": "local",
-          "run": null,
-          "url": null
-        },
-        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
-        "program_identity": "recorded",
-        "metrics": {
-          "decode": {
-            "loom": 57.9,
-            "baseline": 30.4
-          },
-          "decode_2k": {
-            "loom": 61.2,
-            "baseline": 34.1
-          },
-          "decode_32k": {
-            "loom": 46.5,
-            "baseline": 28.5
-          },
-          "decode_code": {
-            "loom": 83.3,
-            "baseline": 38.2
-          },
-          "prefill_16k": {
-            "loom": 2537.5,
-            "baseline": 436.3
-          },
-          "prefill_1k": {
-            "loom": 2271.4,
-            "baseline": 534.8
-          },
-          "prefill_2k": {
-            "loom": 2543.8,
-            "baseline": 562.8
-          },
-          "prefill_32k": {
-            "loom": 2407.8,
-            "baseline": 304.1
-          },
-          "prefill_8k": {
-            "loom": 2687.9,
-            "baseline": 528.8
-          },
-          "streams4": {
-            "loom": 111.4,
-            "baseline": 66.3
-          },
-          "spec_acceptance": {
-            "loom": 0.615
-          }
-        }
-      }
-    ]
+    "programs_sha256": "3f89a32f6136bdde2cd7ef9ffadccb6804fb6a54ecb36ee8cfd759a96710bd79"
   },
   "gates": {
     "summary": {
@@ -482,17 +259,17 @@
       "blocks": [
         {
           "kind": "code",
-          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --output=Inkling-2-Mini\nloom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=Inkling-2-Mini\nloom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=elastic --memory_prewarm_bytes=8gib"
         },
         {
           "kind": "text",
-          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+          "text": "- `--materialize=copy` puts copies of the fetched package files in the output directory.\n- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting."
         }
       ],
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
-      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --output=Inkling-2-Mini",
-      "serve": "loom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "549f20ec482eb1e0fc81b67e6d2e5f2e8a8df403"
+      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --materialize=copy --output=Inkling-2-Mini",
+      "serve": "loom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=elastic --memory_prewarm_bytes=8gib",
+      "source_revision": "d46af6580aedf78ceb101ab167c3fa1f644dabb1"
     }
   },
   "shared_request": {
@@ -511,6 +288,6 @@
         "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 for now (owner, Dec 1 2026): its attention kernels do not compile for RDNA4 on SDK 0.3.0; set false to add the R9700 once fixed."
       }
     ],
-    "source_revision": "549f20ec482eb1e0fc81b67e6d2e5f2e8a8df403"
+    "source_revision": "d46af6580aedf78ceb101ab167c3fa1f644dabb1"
   }
 }
