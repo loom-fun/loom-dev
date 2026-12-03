@@ -4845,11 +4845,11 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/RecursiveSI-flint-v1.1-int4-loom/blob/4fe2134d9361618bfff202c828a39d667832493b/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/RecursiveSI-flint-v1.1-int4-R9700-loom/blob/4fe2134d9361618bfff202c828a39d667832493b/llm_config.json",
         "version": "0.2.0"
       },
       "reports": {},
-      "slug": "RecursiveSI-flint-v1.1-int4-loom"
+      "slug": "RecursiveSI-flint-v1.1-int4-R9700-loom"
     },
     {
       "hasStaging": false,
