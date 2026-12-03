@@ -6197,7 +6197,7 @@
     {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/unsloth-Inkling-2-Mini-loom/blob/832fa8b180f6f9b550e5698f9b347d4f031554c9/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/unsloth-Inkling-2-Mini-loom/blob/549f20ec482eb1e0fc81b67e6d2e5f2e8a8df403/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {

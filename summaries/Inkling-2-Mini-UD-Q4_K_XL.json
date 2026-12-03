@@ -3,7 +3,7 @@
   "checkpoint": "Inkling-2-Mini-UD-Q4_K_XL",
   "name": "Inkling-2-Mini",
   "repo": "loom-fun/unsloth-Inkling-2-Mini-loom",
-  "revision": "832fa8b180f6f9b550e5698f9b347d4f031554c9",
+  "revision": "549f20ec482eb1e0fc81b67e6d2e5f2e8a8df403",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -90,59 +90,59 @@
     },
     "metrics": {
       "decode": {
-        "loom": 57.9,
+        "loom": 57.6,
         "llamacpp": 30.4,
-        "speedup": 1.9
+        "speedup": 1.89
       },
       "decode_2k": {
-        "loom": 61.2,
+        "loom": 55.5,
         "llamacpp": 34.1,
-        "speedup": 1.79
-      },
-      "decode_32k": {
-        "loom": 46.5,
-        "llamacpp": 28.5,
         "speedup": 1.63
       },
+      "decode_32k": {
+        "loom": 45.7,
+        "llamacpp": 28.5,
+        "speedup": 1.6
+      },
       "prefill_1k": {
-        "loom": 2271.4,
+        "loom": 2262.0,
         "llamacpp": 534.8,
-        "speedup": 4.25
+        "speedup": 4.23
       },
       "prefill_2k": {
-        "loom": 2543.8,
+        "loom": 2537.3,
         "llamacpp": 562.8,
-        "speedup": 4.52
+        "speedup": 4.51
       },
       "prefill_8k": {
-        "loom": 2687.9,
+        "loom": 2675.4,
         "llamacpp": 528.8,
-        "speedup": 5.08
+        "speedup": 5.06
       },
       "prefill_16k": {
-        "loom": 2537.5,
+        "loom": 2535.0,
         "llamacpp": 436.3,
-        "speedup": 5.82
+        "speedup": 5.81
       },
       "prefill_32k": {
-        "loom": 2407.8,
+        "loom": 2405.9,
         "llamacpp": 304.1,
-        "speedup": 7.92
+        "speedup": 7.91
       },
       "streams4": {
-        "loom": 111.4,
+        "loom": 109.1,
         "llamacpp": 66.3,
-        "speedup": 1.68
+        "speedup": 1.65
       },
       "spec_acceptance": {
-        "loom": 0.615,
+        "loom": 0.52,
         "llamacpp": null,
         "speedup": null
       },
       "decode_code": {
-        "loom": 83.3,
+        "loom": 63.0,
         "llamacpp": 38.2,
-        "speedup": 2.18
+        "speedup": 1.65
       }
     },
     "not_applicable": [],
@@ -197,7 +197,250 @@
         }
       }
     },
-    "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5"
+    "programs_sha256": "8d903a9316fad3e0b28fd8ed9257e7bb9ab44df0241b928437f0bce339e7c704",
+    "historical_programs": [
+      {
+        "date": "2026-12-02",
+        "source": {
+          "kind": "local",
+          "run": null,
+          "url": null
+        },
+        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
+        "program_identity": "recorded",
+        "metrics": {
+          "spec_acceptance": {
+            "loom": 0.497
+          }
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "source": {
+          "kind": "local",
+          "run": null,
+          "url": null
+        },
+        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
+        "program_identity": "recorded",
+        "metrics": {
+          "spec_acceptance": {
+            "loom": 0.497
+          }
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "source": {
+          "kind": "local",
+          "run": null,
+          "url": null
+        },
+        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
+        "program_identity": "recorded",
+        "metrics": {
+          "decode": {
+            "loom": 58.0,
+            "baseline": 30.3
+          },
+          "decode_2k": {
+            "loom": 58.4,
+            "baseline": 37.2
+          },
+          "decode_32k": {
+            "loom": 46.5,
+            "baseline": 31.5
+          },
+          "decode_code": {
+            "loom": 83.3,
+            "baseline": 37.0
+          },
+          "prefill_16k": {
+            "loom": 2537.5,
+            "baseline": 438.7
+          },
+          "prefill_1k": {
+            "loom": 2270.7,
+            "baseline": 536.0
+          },
+          "prefill_2k": {
+            "loom": 2543.8,
+            "baseline": 567.0
+          },
+          "prefill_32k": {
+            "loom": 2407.8,
+            "baseline": 304.8
+          },
+          "prefill_8k": {
+            "loom": 2687.9,
+            "baseline": 532.9
+          },
+          "streams4": {
+            "loom": 109.8,
+            "baseline": 66.3
+          }
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "source": {
+          "kind": "local",
+          "run": null,
+          "url": null
+        },
+        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
+        "program_identity": "recorded",
+        "metrics": {
+          "decode": {
+            "loom": 57.9,
+            "baseline": 28.8
+          },
+          "decode_2k": {
+            "loom": 61.2,
+            "baseline": 37.9
+          },
+          "decode_32k": {
+            "loom": 48.5,
+            "baseline": 26.6
+          },
+          "decode_code": {
+            "loom": 84.2,
+            "baseline": 37.2
+          },
+          "prefill_16k": {
+            "loom": 2547.8,
+            "baseline": 438.0
+          },
+          "prefill_1k": {
+            "loom": 2288.7,
+            "baseline": 535.1
+          },
+          "prefill_2k": {
+            "loom": 2561.9,
+            "baseline": 564.0
+          },
+          "prefill_32k": {
+            "loom": 2417.1,
+            "baseline": 304.5
+          },
+          "prefill_8k": {
+            "loom": 2695.9,
+            "baseline": 530.5
+          },
+          "streams4": {
+            "loom": 112.2,
+            "baseline": 66.3
+          }
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "source": {
+          "kind": "local",
+          "run": null,
+          "url": null
+        },
+        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
+        "program_identity": "recorded",
+        "metrics": {
+          "decode": {
+            "loom": 57.9,
+            "baseline": 30.4
+          },
+          "decode_2k": {
+            "loom": 62.6,
+            "baseline": 34.1
+          },
+          "decode_32k": {
+            "loom": 45.4,
+            "baseline": 28.5
+          },
+          "decode_code": {
+            "loom": 63.7,
+            "baseline": 38.2
+          },
+          "prefill_16k": {
+            "loom": 2532.8,
+            "baseline": 436.3
+          },
+          "prefill_1k": {
+            "loom": 2271.4,
+            "baseline": 534.8
+          },
+          "prefill_2k": {
+            "loom": 2540.4,
+            "baseline": 562.8
+          },
+          "prefill_32k": {
+            "loom": 2405.2,
+            "baseline": 304.1
+          },
+          "prefill_8k": {
+            "loom": 2681.5,
+            "baseline": 528.8
+          },
+          "streams4": {
+            "loom": 111.4,
+            "baseline": 66.3
+          }
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "source": {
+          "kind": "local",
+          "run": null,
+          "url": null
+        },
+        "programs_sha256": "9cad16de42d9463eff5c79b602b6ecc91aad7267705702e3b467cc7ca09b65e5",
+        "program_identity": "recorded",
+        "metrics": {
+          "decode": {
+            "loom": 57.9,
+            "baseline": 30.4
+          },
+          "decode_2k": {
+            "loom": 61.2,
+            "baseline": 34.1
+          },
+          "decode_32k": {
+            "loom": 46.5,
+            "baseline": 28.5
+          },
+          "decode_code": {
+            "loom": 83.3,
+            "baseline": 38.2
+          },
+          "prefill_16k": {
+            "loom": 2537.5,
+            "baseline": 436.3
+          },
+          "prefill_1k": {
+            "loom": 2271.4,
+            "baseline": 534.8
+          },
+          "prefill_2k": {
+            "loom": 2543.8,
+            "baseline": 562.8
+          },
+          "prefill_32k": {
+            "loom": 2407.8,
+            "baseline": 304.1
+          },
+          "prefill_8k": {
+            "loom": 2687.9,
+            "baseline": 528.8
+          },
+          "streams4": {
+            "loom": 111.4,
+            "baseline": 66.3
+          },
+          "spec_acceptance": {
+            "loom": 0.615
+          }
+        }
+      }
+    ]
   },
   "gates": {
     "summary": {
@@ -249,7 +492,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-Inkling-2-Mini-loom:chat --output=Inkling-2-Mini",
       "serve": "loom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "832fa8b180f6f9b550e5698f9b347d4f031554c9"
+      "source_revision": "549f20ec482eb1e0fc81b67e6d2e5f2e8a8df403"
     }
   },
   "shared_request": {
@@ -268,6 +511,6 @@
         "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 for now (owner, Dec 1 2026): its attention kernels do not compile for RDNA4 on SDK 0.3.0; set false to add the R9700 once fixed."
       }
     ],
-    "source_revision": "832fa8b180f6f9b550e5698f9b347d4f031554c9"
+    "source_revision": "549f20ec482eb1e0fc81b67e6d2e5f2e8a8df403"
   }
 }
