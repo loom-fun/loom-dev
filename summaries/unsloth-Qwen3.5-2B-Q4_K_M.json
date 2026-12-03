@@ -1,6 +1,6 @@
 {
   "schema": "loom-summary/1",
-  "checkpoint": "Qwen3.5-2B-Q4_K_M",
+  "checkpoint": "unsloth-Qwen3.5-2B-Q4_K_M",
   "name": "Qwen3.5-2B",
   "repo": "loom-fun/unsloth-Qwen3.5-2B-loom",
   "revision": "e30756393d99f15bd84a574f97b28377c2d1a9f2",
