@@ -3,7 +3,7 @@
   "checkpoint": "Qwen4-35B-A3B-Q4_K_M",
   "name": "Qwen4-35B-A3B",
   "repo": "loom-fun/Qwen-Qwen4-35B-A3B-loom",
-  "revision": "6c7babeb14c4bfebce51378b4c9342c3cc344891",
+  "revision": "7fc4451864e28eecc7325e79a9c563f4deaff7fb",
   "status": null,
   "license": "mit",
   "service": {
@@ -45,7 +45,7 @@
     "image_input": "yes",
     "max_output_tokens": "yes",
     "reasoning_effort": "yes",
-    "sampling": "yes",
+    "sampling": "no",
     "speculative_decoding": "yes",
     "thinking": "yes",
     "tool_calling": "yes"
@@ -152,7 +152,7 @@
         "speedup": null
       },
       "spec_acceptance": {
-        "loom": null,
+        "loom": 0.49,
         "llamacpp": null,
         "speedup": null
       }
@@ -162,117 +162,76 @@
       "date": "2026-12-04",
       "source": {
         "kind": "devlab",
-        "run": "47332789738",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47332789738/job/145040503274"
+        "run": "47404774096",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47404774096/job/145292378364"
       },
       "metrics": {
         "decode": {
-          "loom": 70.2,
+          "loom": 70.7,
           "llamacpp": 43.5,
-          "speedup": 1.61
+          "speedup": 1.63
         },
         "decode_2k": {
-          "loom": 68.2,
+          "loom": 76.2,
           "llamacpp": 49.0,
-          "speedup": 1.39
+          "speedup": 1.56
         },
         "decode_32k": {
-          "loom": 59.9,
+          "loom": 69.5,
           "llamacpp": 42.1,
-          "speedup": 1.42
+          "speedup": 1.65
         },
         "prefill_1k": {
-          "loom": 2047.0,
+          "loom": 2151.0,
           "llamacpp": 886.3,
-          "speedup": 2.31
+          "speedup": 2.43
         },
         "prefill_2k": {
-          "loom": 2216.2,
+          "loom": 2311.3,
           "llamacpp": 970.6,
-          "speedup": 2.28
+          "speedup": 2.38
         },
         "prefill_8k": {
-          "loom": 2564.2,
+          "loom": 2534.2,
           "llamacpp": 1015.5,
-          "speedup": 2.53
+          "speedup": 2.5
         },
         "prefill_16k": {
-          "loom": 2349.3,
+          "loom": 2384.8,
           "llamacpp": 956.2,
-          "speedup": 2.46
+          "speedup": 2.49
         },
         "prefill_32k": {
-          "loom": 2046.1,
+          "loom": 2216.2,
           "llamacpp": 849.8,
-          "speedup": 2.41
+          "speedup": 2.61
         },
         "streams4": {
-          "loom": 147.3,
+          "loom": 147.5,
           "llamacpp": 111.0,
           "speedup": 1.33
         }
       }
     },
-    "programs_sha256": "78e9f3e9087f21ec73da6fc1fdddf629678fedc9716d9ba83a5baa7ee82a4d2a",
-    "historical_programs": [
-      {
-        "date": "2026-12-04",
-        "source": {
-          "kind": "devlab",
-          "run": "47272617823",
-          "url": "https://github.com/loom-fun/loom-skills/actions/runs/47272617823"
-        },
-        "programs_sha256": null,
-        "program_identity": "not_recorded",
-        "metrics": {
-          "decode": {
-            "baseline": 43.5
-          },
-          "decode_2k": {
-            "baseline": 49.0
-          },
-          "decode_32k": {
-            "baseline": 42.1
-          },
-          "prefill_16k": {
-            "baseline": 956.2
-          },
-          "prefill_1k": {
-            "baseline": 886.3
-          },
-          "prefill_2k": {
-            "baseline": 970.6
-          },
-          "prefill_32k": {
-            "baseline": 849.8
-          },
-          "prefill_8k": {
-            "baseline": 1015.5
-          },
-          "streams4": {
-            "baseline": 111.0
-          }
-        }
-      }
-    ]
+    "programs_sha256": "f1a1f054b611bb0ada1ac5ad322015d7f49e14ecd301e84e78da82a176ca8e6a"
   },
   "gates": {
     "summary": {
-      "pass": 4,
-      "fail": 4,
-      "unknown": 2,
+      "pass": 8,
+      "fail": 1,
+      "unknown": 1,
       "n/a": 1
     },
     "status": {
-      "kernel_tests": "unknown",
+      "kernel_tests": "pass",
       "golden": "pass",
-      "compare": "fail",
-      "vision": "fail",
+      "compare": "pass",
+      "vision": "pass",
       "consistency": "pass",
       "spec": "pass",
-      "agent": "fail",
-      "agent_think_off": "fail",
-      "sampling": "pass",
+      "agent": "pass",
+      "agent_think_off": "pass",
+      "sampling": "fail",
       "decision": "n/a",
       "logits": "unknown"
     }
@@ -387,7 +346,7 @@
             "speedup": null
           },
           "spec_acceptance": {
-            "loom": null,
+            "loom": 0.51,
             "llamacpp": null,
             "speedup": null
           }
@@ -397,19 +356,19 @@
           "date": "2026-12-04",
           "source": {
             "kind": "devlab",
-            "run": "47344838493",
-            "url": "https://github.com/loom-fun/loom-skills/actions/runs/47344838493/job/145081793081"
+            "run": "47404774096",
+            "url": "https://github.com/loom-fun/loom-skills/actions/runs/47404774096/job/145292378419"
           },
           "metrics": {
             "decode": {
-              "loom": 143.7,
+              "loom": 148.5,
               "llamacpp": 88.6,
-              "speedup": 1.62
+              "speedup": 1.68
             },
             "decode_2k": {
-              "loom": 134.9,
+              "loom": 156.6,
               "llamacpp": 94.1,
-              "speedup": 1.43
+              "speedup": 1.66
             },
             "decode_32k": {
               "loom": null,
@@ -417,24 +376,24 @@
               "speedup": null
             },
             "prefill_1k": {
-              "loom": 5916.6,
+              "loom": 5896.2,
               "llamacpp": 2416.9,
-              "speedup": 2.45
+              "speedup": 2.44
             },
             "prefill_2k": {
-              "loom": 6493.5,
+              "loom": 6365.0,
               "llamacpp": 2799.7,
-              "speedup": 2.32
+              "speedup": 2.27
             },
             "prefill_8k": {
-              "loom": 7029.1,
+              "loom": 6832.6,
               "llamacpp": 3064.8,
-              "speedup": 2.29
+              "speedup": 2.23
             },
             "prefill_16k": {
-              "loom": 6104.8,
+              "loom": 6058.0,
               "llamacpp": 2965.0,
-              "speedup": 2.06
+              "speedup": 2.04
             },
             "prefill_32k": {
               "loom": null,
@@ -442,72 +401,31 @@
               "speedup": null
             },
             "streams4": {
-              "loom": 316.0,
+              "loom": 308.0,
               "llamacpp": 228.4,
-              "speedup": 1.38
+              "speedup": 1.35
             }
           }
         },
-        "programs_sha256": "78e9f3e9087f21ec73da6fc1fdddf629678fedc9716d9ba83a5baa7ee82a4d2a",
-        "historical_programs": [
-          {
-            "date": "2026-12-04",
-            "source": {
-              "kind": "devlab",
-              "run": "47272617823",
-              "url": "https://github.com/loom-fun/loom-skills/actions/runs/47272617823"
-            },
-            "programs_sha256": null,
-            "program_identity": "not_recorded",
-            "metrics": {
-              "decode": {
-                "baseline": 88.6
-              },
-              "decode_2k": {
-                "baseline": 94.1
-              },
-              "decode_32k": {
-                "baseline": 80.9
-              },
-              "prefill_16k": {
-                "baseline": 2965.0
-              },
-              "prefill_1k": {
-                "baseline": 2416.9
-              },
-              "prefill_2k": {
-                "baseline": 2799.7
-              },
-              "prefill_32k": {
-                "baseline": 2740.9
-              },
-              "prefill_8k": {
-                "baseline": 3064.8
-              },
-              "streams4": {
-                "baseline": 228.4
-              }
-            }
-          }
-        ]
+        "programs_sha256": "f1a1f054b611bb0ada1ac5ad322015d7f49e14ecd301e84e78da82a176ca8e6a"
       },
       "gates": {
         "summary": {
-          "pass": 2,
+          "pass": 9,
           "fail": 0,
-          "unknown": 8,
+          "unknown": 1,
           "n/a": 1
         },
         "status": {
-          "kernel_tests": "unknown",
-          "golden": "unknown",
-          "compare": "unknown",
-          "vision": "unknown",
+          "kernel_tests": "pass",
+          "golden": "pass",
+          "compare": "pass",
+          "vision": "pass",
           "consistency": "pass",
           "spec": "pass",
-          "agent": "unknown",
-          "agent_think_off": "unknown",
-          "sampling": "unknown",
+          "agent": "pass",
+          "agent_think_off": "pass",
+          "sampling": "pass",
           "decision": "n/a",
           "logits": "unknown"
         }
@@ -541,7 +459,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/Qwen-Qwen4-35B-A3B-loom:chat --output=Qwen4-35B-A3B",
       "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "6c7babeb14c4bfebce51378b4c9342c3cc344891"
+      "source_revision": "7fc4451864e28eecc7325e79a9c563f4deaff7fb"
     },
     "radeon-r9700": {
       "blocks": [
@@ -569,7 +487,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/Qwen-Qwen4-35B-A3B-loom:chat-r9700 --output=Qwen4-35B-A3B",
       "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=33800000000",
-      "source_revision": "6c7babeb14c4bfebce51378b4c9342c3cc344891"
+      "source_revision": "7fc4451864e28eecc7325e79a9c563f4deaff7fb"
     }
   },
   "shared_request": {
@@ -584,6 +502,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen4-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "6c7babeb14c4bfebce51378b4c9342c3cc344891"
+    "source_revision": "7fc4451864e28eecc7325e79a9c563f4deaff7fb"
   }
 }
