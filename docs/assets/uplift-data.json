@@ -4843,12 +4843,127 @@
       "slug": "nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom"
     },
     {
-      "hasStaging": false,
+      "hasStaging": true,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/openbmb-MiniCPM-V-4.7-1B-F16-loom/blob/5f4e8ff65ee5a869e69b56d6cb303036216d2d47/llm_config.json",
         "version": "0.2.0"
       },
-      "reports": {},
+      "reports": {
+        "0.3.0": {
+          "baselineSdk": "0.2.0",
+          "deviceMetricChanges": {
+            "radeon-r9700": {},
+            "strix-halo": {
+              "acceptance:decode": [
+                0.24937655860349148,
+                0.24937655860349148
+              ],
+              "acceptance:decode_2k": [
+                0.0,
+                0.0
+              ],
+              "acceptance:decode_32k": null,
+              "acceptance:streams4": null,
+              "decode": [
+                -0.023341308280341054,
+                -0.023341308280341054
+              ],
+              "decode_2k": [
+                1.4284593046071683,
+                1.4284593046071683
+              ],
+              "decode_32k": [
+                0.3900692946629316,
+                0.3900692946629316
+              ],
+              "prefill_16k": [
+                1.974887955898503,
+                1.974887955898503
+              ],
+              "prefill_1k": [
+                0.393588572099229,
+                0.393588572099229
+              ],
+              "prefill_2k": [
+                0.14662860966184443,
+                0.14662860966184443
+              ],
+              "prefill_32k": [
+                -0.09902816477510633,
+                -0.09902816477510633
+              ],
+              "prefill_8k": [
+                -0.032649453698780154,
+                -0.032649453698780154
+              ],
+              "spec_acceptance": [
+                15.254237288135606,
+                15.254237288135606
+              ],
+              "streams4": [
+                -0.11525565800504362,
+                -0.11525565800504362
+              ]
+            }
+          },
+          "gateCount": 101,
+          "metricChanges": {
+            "acceptance:decode": [
+              0.24937655860349148,
+              0.24937655860349148
+            ],
+            "acceptance:decode_2k": [
+              0.0,
+              0.0
+            ],
+            "acceptance:decode_32k": null,
+            "acceptance:streams4": null,
+            "decode": [
+              -0.023341308280341054,
+              -0.023341308280341054
+            ],
+            "decode_2k": [
+              1.4284593046071683,
+              1.4284593046071683
+            ],
+            "decode_32k": [
+              0.3900692946629316,
+              0.3900692946629316
+            ],
+            "prefill_16k": [
+              1.974887955898503,
+              1.974887955898503
+            ],
+            "prefill_1k": [
+              0.393588572099229,
+              0.393588572099229
+            ],
+            "prefill_2k": [
+              0.14662860966184443,
+              0.14662860966184443
+            ],
+            "prefill_32k": [
+              -0.09902816477510633,
+              -0.09902816477510633
+            ],
+            "prefill_8k": [
+              -0.032649453698780154,
+              -0.032649453698780154
+            ],
+            "spec_acceptance": [
+              15.254237288135606,
+              15.254237288135606
+            ],
+            "streams4": [
+              -0.11525565800504362,
+              -0.11525565800504362
+            ]
+          },
+          "newPassing": 99,
+          "oldPassing": 99,
+          "stagingEvidenceOnly": false
+        }
+      },
       "slug": "openbmb-MiniCPM-V-4.7-1B-F16-loom"
     },
     {
@@ -8560,6 +8675,10 @@
     }
   ],
   "releases": {
-    "0.3.0": {}
+    "0.3.0": {
+      "openbmb-minicpm-v-4.7-1b-f16-loom": {
+        "2014": "https://github.com/loom-fun/loom-skills/issues/2014"
+      }
+    }
   }
 }
