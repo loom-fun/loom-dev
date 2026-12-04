@@ -3,7 +3,7 @@
   "checkpoint": "MiniCPM-V-4_7-1B-F16",
   "name": "MiniCPM-V-4.7-1B",
   "repo": "loom-fun/openbmb-MiniCPM-V-4.7-1B-F16-loom",
-  "revision": "57be06688d48a4e7cb796938f0f2de30ad725a1a",
+  "revision": "5f4e8ff65ee5a869e69b56d6cb303036216d2d47",
   "status": null,
   "license": "mit",
   "service": {
@@ -54,6 +54,52 @@
     "tool_calling": "yes"
   },
   "performance": {
+    "baselines": {
+      "vulkan": {
+        "args": "-ngl 99 -cram 0 --spec-type draft-dspark --spec-draft-model card:parameter/dspark-MiniCPM-V-4_7-1B-F16.gguf --spec-draft-n-max 15 -ngld 99 -c 36864 -np 1",
+        "differs": [
+          "context: one 36864-token slot on 1-stream rows (ROCm 65536); both hold every measured row"
+        ],
+        "name": "llama.cpp",
+        "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
+        "version": "llamacpp-vulkan/b12211",
+        "date": "2026-12-04",
+        "source": {
+          "kind": "devlab",
+          "run": "47339332205",
+          "url": "https://github.com/loom-fun/loom-skills/actions/runs/47339332205/job/145062889459"
+        },
+        "metrics": {
+          "decode": {
+            "llamacpp": 29.4
+          },
+          "decode_2k": {
+            "llamacpp": 39.6
+          },
+          "decode_32k": {
+            "llamacpp": 14.5
+          },
+          "prefill_16k": {
+            "llamacpp": 2865.1
+          },
+          "prefill_1k": {
+            "llamacpp": 3142.2
+          },
+          "prefill_2k": {
+            "llamacpp": 2943.6
+          },
+          "prefill_32k": {
+            "llamacpp": 2788.4
+          },
+          "prefill_8k": {
+            "llamacpp": 3147.9
+          },
+          "streams4": {
+            "llamacpp": 248.5
+          }
+        }
+      }
+    },
     "date": null,
     "llamacpp_build": "b1397",
     "drafting": {
@@ -118,54 +164,54 @@
       "date": "2026-12-04",
       "source": {
         "kind": "devlab",
-        "run": "47332455192",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47332455192"
+        "run": "47339332205",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47339332205/job/145062889428"
       },
       "metrics": {
         "decode": {
-          "loom": 171.1,
-          "llamacpp": 53.0,
-          "speedup": 3.23
+          "loom": 171.2,
+          "llamacpp": 50.8,
+          "speedup": 3.37
         },
         "decode_2k": {
-          "loom": 182.7,
-          "llamacpp": 54.3,
-          "speedup": 3.36
+          "loom": 184.7,
+          "llamacpp": 59.0,
+          "speedup": 3.13
         },
         "decode_32k": {
-          "loom": 109.2,
-          "llamacpp": 25.7,
-          "speedup": 4.25
+          "loom": 109.3,
+          "llamacpp": 25.8,
+          "speedup": 4.24
         },
         "prefill_1k": {
-          "loom": 11446.8,
-          "llamacpp": 6631.4,
-          "speedup": 1.73
+          "loom": 12184.5,
+          "llamacpp": 7604.4,
+          "speedup": 1.6
         },
         "prefill_2k": {
-          "loom": 13094.5,
-          "llamacpp": 7044.0,
-          "speedup": 1.86
+          "loom": 14304.3,
+          "llamacpp": 8675.3,
+          "speedup": 1.65
         },
         "prefill_8k": {
-          "loom": 13960.4,
-          "llamacpp": 7261.0,
-          "speedup": 1.92
+          "loom": 15333.0,
+          "llamacpp": 8959.7,
+          "speedup": 1.71
         },
         "prefill_16k": {
-          "loom": 11954.4,
-          "llamacpp": 5562.4,
-          "speedup": 2.15
+          "loom": 13004.8,
+          "llamacpp": 7639.5,
+          "speedup": 1.7
         },
         "prefill_32k": {
-          "loom": 9787.8,
-          "llamacpp": 4271.6,
-          "speedup": 2.29
+          "loom": 10449.9,
+          "llamacpp": 6042.4,
+          "speedup": 1.73
         },
         "streams4": {
-          "loom": 466.6,
-          "llamacpp": 109.3,
-          "speedup": 4.27
+          "loom": 450.1,
+          "llamacpp": 258.9,
+          "speedup": 1.74
         }
       }
     },
@@ -222,7 +268,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.2.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/openbmb-MiniCPM-V-4.7-1B-F16-loom:chat --materialize=copy --output=MiniCPM-V-4.7-1B",
       "serve": "loom-serve --model=MiniCPM-V-4.7-1B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed --parameter_mode=preload",
-      "source_revision": "57be06688d48a4e7cb796938f0f2de30ad725a1a"
+      "source_revision": "5f4e8ff65ee5a869e69b56d6cb303036216d2d47"
     }
   },
   "shared_request": {
@@ -237,6 +283,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"openbmb/MiniCPM-V-4.7-1B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "57be06688d48a4e7cb796938f0f2de30ad725a1a"
+    "source_revision": "5f4e8ff65ee5a869e69b56d6cb303036216d2d47"
   }
 }
