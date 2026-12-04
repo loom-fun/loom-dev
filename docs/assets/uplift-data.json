@@ -4843,6 +4843,15 @@
       "slug": "nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom"
     },
     {
+      "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/openbmb-MiniCPM-V-4.7-1B-F16-loom/blob/5cf3e76b07a18f9045c30351a4b3f7fc1085c705/llm_config.json",
+        "version": "0.2.0"
+      },
+      "reports": {},
+      "slug": "openbmb-MiniCPM-V-4.7-1B-F16-loom"
+    },
+    {
       "hasStaging": true,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/Qwen-Qwen4-35B-A3B-loom/blob/63e500f2399a3ad27c0b55ec9e4d2540a7aa986c/llm_config.json",
