@@ -3,7 +3,7 @@
   "checkpoint": "Qwen4-35B-A3B-Q4_K_M",
   "name": "Qwen4-35B-A3B",
   "repo": "loom-fun-staging/Qwen-Qwen4-35B-A3B-loom",
-  "revision": "fcd48eb48f1c9024d22751cb734700af4448ade6",
+  "revision": "292600810bafa9148b59e6e8f2d47bea2943f8cf",
   "status": null,
   "license": "mit",
   "service": {
@@ -28,8 +28,8 @@
   },
   "serve": {
     "device": "amdgpu",
-    "memory_bytes": 72000000000,
-    "context_tokens": 131072,
+    "memory_bytes": 60000000000,
+    "context_tokens": 262144,
     "rows": 4,
     "max_tokens": 4096,
     "presets": [
@@ -162,58 +162,58 @@
       "date": "2026-12-04",
       "source": {
         "kind": "devlab",
-        "run": "47404774096",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47404774096/job/145292378364"
+        "run": "47433188203",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47433188203/job/145391608311"
       },
       "metrics": {
         "decode": {
-          "loom": 70.7,
+          "loom": 70.8,
           "llamacpp": 43.5,
           "speedup": 1.63
         },
         "decode_2k": {
-          "loom": 76.2,
+          "loom": 72.1,
           "llamacpp": 49.0,
-          "speedup": 1.56
+          "speedup": 1.47
         },
         "decode_32k": {
-          "loom": 69.5,
+          "loom": 67.4,
           "llamacpp": 42.1,
-          "speedup": 1.65
+          "speedup": 1.6
         },
         "prefill_1k": {
-          "loom": 2151.0,
+          "loom": 2115.4,
           "llamacpp": 886.3,
-          "speedup": 2.43
+          "speedup": 2.39
         },
         "prefill_2k": {
-          "loom": 2311.3,
+          "loom": 2289.1,
           "llamacpp": 970.6,
-          "speedup": 2.38
+          "speedup": 2.36
         },
         "prefill_8k": {
-          "loom": 2534.2,
+          "loom": 2373.1,
           "llamacpp": 1015.5,
-          "speedup": 2.5
+          "speedup": 2.34
         },
         "prefill_16k": {
-          "loom": 2384.8,
+          "loom": 2322.9,
           "llamacpp": 956.2,
-          "speedup": 2.49
+          "speedup": 2.43
         },
         "prefill_32k": {
-          "loom": 2216.2,
+          "loom": 2159.0,
           "llamacpp": 849.8,
-          "speedup": 2.61
+          "speedup": 2.54
         },
         "streams4": {
-          "loom": 147.5,
+          "loom": 144.9,
           "llamacpp": 111.0,
-          "speedup": 1.33
+          "speedup": 1.31
         }
       }
     },
-    "programs_sha256": "f1a1f054b611bb0ada1ac5ad322015d7f49e14ecd301e84e78da82a176ca8e6a"
+    "programs_sha256": "aa78a7b2f58edc255e6154ead9b75fbc4f964b1d660fbb14e584c5b7c053f593"
   },
   "gates": {
     "summary": {
@@ -241,7 +241,20 @@
   "devices": {
     "radeon-r9700": {
       "state": null,
-      "remeasure": null,
+      "remeasure": {
+        "date": "2026-12-04",
+        "result": "identical",
+        "band": 0,
+        "source": "local",
+        "programs_sha256": "aa78a7b2f58edc255e6154ead9b75fbc4f964b1d660fbb14e584c5b7c053f593",
+        "carried_programs": [
+          "f1a1f054b611bb0ada1ac5ad322015d7f49e14ecd301e84e78da82a176ca8e6a"
+        ],
+        "proof": "the R9700 preset (chat-r9700) runs only program/r9700/*.loom, weights_r9700.loom and llm_config_r9700.json; every program/r9700 file and weights_r9700.loom is byte-identical to the measured build's, and model.json differs only in the Strix preset's context_capacity",
+        "improved": [],
+        "exceptions": [],
+        "previous": null
+      },
       "memory_bytes": 33800000000,
       "context_tokens": 32768,
       "performance": {
@@ -407,7 +420,7 @@
             }
           }
         },
-        "programs_sha256": "f1a1f054b611bb0ada1ac5ad322015d7f49e14ecd301e84e78da82a176ca8e6a"
+        "programs_sha256": "aa78a7b2f58edc255e6154ead9b75fbc4f964b1d660fbb14e584c5b7c053f593"
       },
       "gates": {
         "summary": {
@@ -459,7 +472,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat --output=Qwen4-35B-A3B",
       "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "fcd48eb48f1c9024d22751cb734700af4448ade6"
+      "source_revision": "292600810bafa9148b59e6e8f2d47bea2943f8cf"
     },
     "radeon-r9700": {
       "blocks": [
@@ -487,7 +500,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat-r9700 --output=Qwen4-35B-A3B",
       "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=33800000000",
-      "source_revision": "fcd48eb48f1c9024d22751cb734700af4448ade6"
+      "source_revision": "292600810bafa9148b59e6e8f2d47bea2943f8cf"
     }
   },
   "shared_request": {
@@ -502,6 +515,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen4-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "fcd48eb48f1c9024d22751cb734700af4448ade6"
+    "source_revision": "292600810bafa9148b59e6e8f2d47bea2943f8cf"
   }
 }
