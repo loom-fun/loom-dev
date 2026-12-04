@@ -4845,8 +4845,8 @@
     {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/openbmb-MiniCPM-V-4.7-1B-F16-loom/blob/5f4e8ff65ee5a869e69b56d6cb303036216d2d47/llm_config.json",
-        "version": "0.2.0"
+        "url": "https://huggingface.co/loom-fun/openbmb-MiniCPM-V-4.7-1B-F16-loom/blob/aa28b5a33c6efb9841a93663dce774bd1c3230f3/llm_config.json",
+        "version": "0.3.0"
       },
       "reports": {
         "0.3.0": {
@@ -5119,7 +5119,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/SenseNova-U1.6-MoT-loom/blob/a06065f82e5ab271768566abf98cc23cf755bd47/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/SenseNova-U1.6-MoT-loom/blob/74401c9781842e295e31aec075cd2206d7d91628/llm_config.json",
         "version": "0.2.0"
       },
       "reports": {},
