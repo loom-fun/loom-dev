@@ -28,7 +28,7 @@ window.LOOM_DATA = {
    "short": "Radeon R9700",
    "spec": "gfx1201, 32 GB",
    "preset_suffix": "-r9700",
-   "models": 24
+   "models": 25
   }
  ],
  "models": [
@@ -17614,7 +17614,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen4-35B-A3B-Q4_K_M",
    "name": "Qwen4-35B-A3B",
    "repo": "loom-fun-staging/Qwen-Qwen4-35B-A3B-loom",
-   "revision": "d5cdec335646aec181b3b98d75e65c060abbb1e7",
+   "revision": "fcd48eb48f1c9024d22751cb734700af4448ade6",
    "status": null,
    "license": "mit",
    "service": {
@@ -17763,7 +17763,7 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "spec_acceptance": {
-      "loom": null,
+      "loom": 0.49,
       "llamacpp": null,
       "speedup": null
      }
@@ -17773,8 +17773,8 @@ window.LOOM_DATA = {
      "date": "2026-12-04",
      "source": {
       "kind": "devlab",
-      "run": "47357328610",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/47357328610/job/145125317743"
+      "run": "47404774096",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/47404774096/job/145292378364"
      },
      "metrics": {
       "decode": {
@@ -17783,48 +17783,48 @@ window.LOOM_DATA = {
        "speedup": 1.63
       },
       "decode_2k": {
-       "loom": 79.8,
+       "loom": 76.2,
        "llamacpp": 49.0,
-       "speedup": 1.63
+       "speedup": 1.56
       },
       "decode_32k": {
-       "loom": 62.1,
+       "loom": 69.5,
        "llamacpp": 42.1,
-       "speedup": 1.48
+       "speedup": 1.65
       },
       "prefill_1k": {
-       "loom": 2115.3,
+       "loom": 2151.0,
        "llamacpp": 886.3,
-       "speedup": 2.39
+       "speedup": 2.43
       },
       "prefill_2k": {
-       "loom": 2304.7,
+       "loom": 2311.3,
        "llamacpp": 970.6,
-       "speedup": 2.37
+       "speedup": 2.38
       },
       "prefill_8k": {
-       "loom": 2461.4,
+       "loom": 2534.2,
        "llamacpp": 1015.5,
-       "speedup": 2.42
+       "speedup": 2.5
       },
       "prefill_16k": {
-       "loom": 2331.8,
+       "loom": 2384.8,
        "llamacpp": 956.2,
-       "speedup": 2.44
+       "speedup": 2.49
       },
       "prefill_32k": {
-       "loom": 2162.9,
+       "loom": 2216.2,
        "llamacpp": 849.8,
-       "speedup": 2.55
+       "speedup": 2.61
       },
       "streams4": {
-       "loom": 145.2,
+       "loom": 147.5,
        "llamacpp": 111.0,
-       "speedup": 1.31
+       "speedup": 1.33
       }
      }
     },
-    "programs_sha256": "e27e48641d6978c9e028dc74440b71ac7b00d95265c631dc9acc99dfdc7f68e2"
+    "programs_sha256": "f1a1f054b611bb0ada1ac5ad322015d7f49e14ecd301e84e78da82a176ca8e6a"
    },
    "gates": {
     "summary": {
@@ -17851,8 +17851,196 @@ window.LOOM_DATA = {
    "remeasure": null,
    "devices": {
     "radeon-r9700": {
-     "state": "not_measured",
-     "required_bytes": null
+     "state": null,
+     "remeasure": null,
+     "memory_bytes": 33800000000,
+     "context_tokens": 32768,
+     "performance": {
+      "baselines": {
+       "vulkan": {
+        "args": "-ngl 99 -cram 0 --spec-type draft-mtp --spec-draft-model hf:loom-fun/Qwen4-35B-A3B-GGUF/mtp-Qwen4-35B-A3B-Q4_K_M.gguf -ngl 99 -c 36864 -np 1",
+        "differs": [
+         "context: -c 36864 on the 1-stream rows (ROCm: -c 40960): the Vulkan per-slot size devlab_perf.sh uses",
+         "4 streams: per-slot KV caches (-c 147456 -np 4, 4 x 36864) instead of ROCm's one unified pool (-c 40960 -kvu -np 4)"
+        ],
+        "name": "llama.cpp",
+        "sha256": "aadbc4fdc0ea7fea4ed613768fa225f8fe2742b6d85c3cfb8363a8748b2297fa",
+        "version": "llamacpp-vulkan/b12973",
+        "date": "2026-12-04",
+        "source": {
+         "kind": "devlab",
+         "run": "47272617823",
+         "url": "https://github.com/loom-fun/loom-skills/actions/runs/47272617823"
+        },
+        "metrics": {
+         "decode": {
+          "llamacpp": 102.3
+         },
+         "decode_2k": {
+          "llamacpp": 105.2
+         },
+         "decode_32k": {
+          "llamacpp": 94.7
+         },
+         "prefill_16k": {
+          "llamacpp": 2393.3
+         },
+         "prefill_1k": {
+          "llamacpp": 1863.8
+         },
+         "prefill_2k": {
+          "llamacpp": 2211.9
+         },
+         "prefill_32k": {
+          "llamacpp": 2263.6
+         },
+         "prefill_8k": {
+          "llamacpp": 2451.2
+         },
+         "streams4": {
+          "llamacpp": 245.6
+         }
+        }
+       }
+      },
+      "date": null,
+      "llamacpp_build": "b1397",
+      "drafting": {
+       "loom": "MTP, depth 3",
+       "llamacpp": "draft-mtp"
+      },
+      "source": null,
+      "metrics": {
+       "decode": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "decode_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "decode_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_1k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_8k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_16k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "prefill_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "streams4": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+       },
+       "spec_acceptance": {
+        "loom": 0.51,
+        "llamacpp": null,
+        "speedup": null
+       }
+      },
+      "not_applicable": [],
+      "devlab": {
+       "date": "2026-12-04",
+       "source": {
+        "kind": "devlab",
+        "run": "47404774096",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47404774096/job/145292378419"
+       },
+       "metrics": {
+        "decode": {
+         "loom": 148.5,
+         "llamacpp": 88.6,
+         "speedup": 1.68
+        },
+        "decode_2k": {
+         "loom": 156.6,
+         "llamacpp": 94.1,
+         "speedup": 1.66
+        },
+        "decode_32k": {
+         "loom": null,
+         "llamacpp": null,
+         "speedup": null
+        },
+        "prefill_1k": {
+         "loom": 5896.2,
+         "llamacpp": 2416.9,
+         "speedup": 2.44
+        },
+        "prefill_2k": {
+         "loom": 6365.0,
+         "llamacpp": 2799.7,
+         "speedup": 2.27
+        },
+        "prefill_8k": {
+         "loom": 6832.6,
+         "llamacpp": 3064.8,
+         "speedup": 2.23
+        },
+        "prefill_16k": {
+         "loom": 6058.0,
+         "llamacpp": 2965.0,
+         "speedup": 2.04
+        },
+        "prefill_32k": {
+         "loom": null,
+         "llamacpp": null,
+         "speedup": null
+        },
+        "streams4": {
+         "loom": 308.0,
+         "llamacpp": 228.4,
+         "speedup": 1.35
+        }
+       }
+      },
+      "programs_sha256": "f1a1f054b611bb0ada1ac5ad322015d7f49e14ecd301e84e78da82a176ca8e6a"
+     },
+     "gates": {
+      "summary": {
+       "pass": 9,
+       "fail": 0,
+       "unknown": 1,
+       "n/a": 1
+      },
+      "status": {
+       "kernel_tests": "pass",
+       "golden": "pass",
+       "compare": "pass",
+       "vision": "pass",
+       "consistency": "pass",
+       "spec": "pass",
+       "agent": "pass",
+       "agent_think_off": "pass",
+       "sampling": "pass",
+       "decision": "n/a",
+       "logits": "unknown"
+      }
+     }
     }
    },
    "quickstart": {
@@ -17882,7 +18070,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat --output=Qwen4-35B-A3B",
      "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "d5cdec335646aec181b3b98d75e65c060abbb1e7"
+     "source_revision": "fcd48eb48f1c9024d22751cb734700af4448ade6"
     },
     "radeon-r9700": {
      "blocks": [
@@ -17900,17 +18088,17 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat-r9700 --output=Qwen4-35B-A3B\nloom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat-r9700 --output=Qwen4-35B-A3B\nloom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=33800000000"
       },
       {
        "kind": "text",
-       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n\nOn this GPU, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 32,768 tokens per request (its native context is 1,048,576)."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--memory_bytes` sets the serving memory budget for this GPU.\n\nOn this GPU, `--memory_bytes=33800000000` bounds the memory pool: this package serves up to 32,768 tokens per request (its native context is 1,048,576)."
       }
      ],
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat-r9700 --output=Qwen4-35B-A3B",
-     "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "d5cdec335646aec181b3b98d75e65c060abbb1e7"
+     "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=33800000000",
+     "source_revision": "fcd48eb48f1c9024d22751cb734700af4448ade6"
     }
    },
    "shared_request": {
@@ -17925,7 +18113,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen4-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "d5cdec335646aec181b3b98d75e65c060abbb1e7"
+    "source_revision": "fcd48eb48f1c9024d22751cb734700af4448ade6"
    }
   },
   {
