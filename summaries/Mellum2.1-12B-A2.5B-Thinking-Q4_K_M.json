@@ -3,7 +3,7 @@
   "checkpoint": "Mellum2.1-12B-A2.5B-Thinking-Q4_K_M",
   "name": "Mellum2.1-12B-A2.5B-Thinking",
   "repo": "loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom",
-  "revision": "5d47090a699076b70ba044338c5ba2830c6099db",
+  "revision": "6edaf6d8c6142c9fa95617c202bfc034a075620a",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -607,7 +607,15 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -621,13 +629,21 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom:chat --output=Mellum2.1-12B-A2.5B-Thinking",
       "serve": "loom-serve --model=Mellum2.1-12B-A2.5B-Thinking '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "5d47090a699076b70ba044338c5ba2830c6099db"
+      "source_revision": "6edaf6d8c6142c9fa95617c202bfc034a075620a"
     },
     "radeon-r9700": {
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -641,7 +657,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Mellum2.1-12B-A2.5B-Thinking-loom:chat --output=Mellum2.1-12B-A2.5B-Thinking",
       "serve": "loom-serve --model=Mellum2.1-12B-A2.5B-Thinking '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "5d47090a699076b70ba044338c5ba2830c6099db"
+      "source_revision": "6edaf6d8c6142c9fa95617c202bfc034a075620a"
     }
   },
   "shared_request": {
@@ -656,6 +672,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"JetBrains/Mellum2.1-12B-A2.5B-Thinking\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "5d47090a699076b70ba044338c5ba2830c6099db"
+    "source_revision": "6edaf6d8c6142c9fa95617c202bfc034a075620a"
   }
 }

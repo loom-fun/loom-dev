@@ -3,7 +3,7 @@
   "checkpoint": "JoyAI-LLM-Flash-IQ4_XS",
   "name": "JoyAI-LLM-Flash",
   "repo": "loom-fun/jdopensource-JoyAI-LLM-Flash-loom",
-  "revision": "ebca568043303ce1788ba9b6fcdaee164bcea247",
+  "revision": "5c5697f42bf67eba4845fd4343ac50be5fe9a925",
   "status": null,
   "license": "mit",
   "service": {
@@ -279,6 +279,18 @@
     "strix-halo": {
       "blocks": [
         {
+          "kind": "text",
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/jdopensource-JoyAI-LLM-Flash-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly:"
+        },
+        {
           "kind": "code",
           "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/jdopensource-JoyAI-LLM-Flash-loom:chat --output=JoyAI-LLM-Flash-loom\nloom-serve --model=JoyAI-LLM-Flash-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
         },
@@ -290,7 +302,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/jdopensource-JoyAI-LLM-Flash-loom:chat --output=JoyAI-LLM-Flash-loom",
       "serve": "loom-serve --model=JoyAI-LLM-Flash-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "ebca568043303ce1788ba9b6fcdaee164bcea247"
+      "source_revision": "5c5697f42bf67eba4845fd4343ac50be5fe9a925"
     }
   },
   "shared_request": {
@@ -309,6 +321,6 @@
         "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Out of scope for the R9700 (low priority): its MLA decode kernel does not compile for RDNA4 on SDK 0.3.0."
       }
     ],
-    "source_revision": "ebca568043303ce1788ba9b6fcdaee164bcea247"
+    "source_revision": "5c5697f42bf67eba4845fd4343ac50be5fe9a925"
   }
 }

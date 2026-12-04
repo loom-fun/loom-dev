@@ -3,7 +3,7 @@
   "checkpoint": "Qwen2.5-7B-Instruct-Q4_K_M",
   "name": "Qwen2.5-7B-Instruct",
   "repo": "loom-fun/bartowski-Qwen2.5-7B-Instruct-loom",
-  "revision": "b1f64c2c7c80c14cd41d8bc8bc2c329cdaafbe5d",
+  "revision": "e2178090f1a58e865c581916d9346af55f13e6a0",
   "status": null,
   "license": "mit",
   "service": {
@@ -579,7 +579,15 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/bartowski-Qwen2.5-7B-Instruct-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -593,13 +601,21 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-7B-Instruct-loom:chat --output=Qwen2.5-7B-Instruct",
       "serve": "loom-serve --model=Qwen2.5-7B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "b1f64c2c7c80c14cd41d8bc8bc2c329cdaafbe5d"
+      "source_revision": "e2178090f1a58e865c581916d9346af55f13e6a0"
     },
     "radeon-r9700": {
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/bartowski-Qwen2.5-7B-Instruct-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -613,7 +629,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/bartowski-Qwen2.5-7B-Instruct-loom:chat --output=Qwen2.5-7B-Instruct",
       "serve": "loom-serve --model=Qwen2.5-7B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "b1f64c2c7c80c14cd41d8bc8bc2c329cdaafbe5d"
+      "source_revision": "e2178090f1a58e865c581916d9346af55f13e6a0"
     }
   },
   "shared_request": {
@@ -628,6 +644,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen2.5-7B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "b1f64c2c7c80c14cd41d8bc8bc2c329cdaafbe5d"
+    "source_revision": "e2178090f1a58e865c581916d9346af55f13e6a0"
   }
 }

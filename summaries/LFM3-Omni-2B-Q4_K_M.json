@@ -3,7 +3,7 @@
   "checkpoint": "LFM3-Omni-2B-Q4_K_M",
   "name": "LFM3-Omni-2B",
   "repo": "loom-fun/ggml-org-LFM3-Omni-2B-loom",
-  "revision": "614f00ab4d70ef7c131390b89c65bb54aff8ac60",
+  "revision": "415d04e1c8f791a8deb7fd757c7782fb56c0aabd",
   "status": null,
   "license": "mit",
   "service": {
@@ -527,7 +527,15 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/ggml-org-LFM3-Omni-2B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -541,13 +549,21 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-LFM3-Omni-2B-loom:chat --output=LFM3-Omni-2B",
       "serve": "loom-serve --model=LFM3-Omni-2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "614f00ab4d70ef7c131390b89c65bb54aff8ac60"
+      "source_revision": "415d04e1c8f791a8deb7fd757c7782fb56c0aabd"
     },
     "radeon-r9700": {
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/ggml-org-LFM3-Omni-2B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -561,7 +577,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-LFM3-Omni-2B-loom:chat-r9700 --output=LFM3-Omni-2B",
       "serve": "loom-serve --model=LFM3-Omni-2B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "614f00ab4d70ef7c131390b89c65bb54aff8ac60"
+      "source_revision": "415d04e1c8f791a8deb7fd757c7782fb56c0aabd"
     }
   },
   "shared_request": {
@@ -576,6 +592,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"LiquidAI/LFM3-Omni-2B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "614f00ab4d70ef7c131390b89c65bb54aff8ac60"
+    "source_revision": "415d04e1c8f791a8deb7fd757c7782fb56c0aabd"
   }
 }

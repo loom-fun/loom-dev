@@ -3,7 +3,7 @@
   "checkpoint": "Qwen3-14B-Q4_K_M",
   "name": "Qwen3-14B",
   "repo": "loom-fun/ggml-org-Qwen3-14B-loom",
-  "revision": "d98be8ed4e3d2c6708cf34b4e63b39079a0be4cc",
+  "revision": "b01f961f992040dc1b7bb64e24c9722f76a87b8d",
   "status": null,
   "license": "mit",
   "service": {
@@ -579,7 +579,15 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/ggml-org-Qwen3-14B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -593,13 +601,21 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-14B-loom:chat --output=Qwen3-14B",
       "serve": "loom-serve --model=Qwen3-14B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "d98be8ed4e3d2c6708cf34b4e63b39079a0be4cc"
+      "source_revision": "b01f961f992040dc1b7bb64e24c9722f76a87b8d"
     },
     "radeon-r9700": {
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/ggml-org-Qwen3-14B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -613,7 +629,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Qwen3-14B-loom:chat --output=Qwen3-14B",
       "serve": "loom-serve --model=Qwen3-14B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "d98be8ed4e3d2c6708cf34b4e63b39079a0be4cc"
+      "source_revision": "b01f961f992040dc1b7bb64e24c9722f76a87b8d"
     }
   },
   "shared_request": {
@@ -628,6 +644,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-14B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "d98be8ed4e3d2c6708cf34b4e63b39079a0be4cc"
+    "source_revision": "b01f961f992040dc1b7bb64e24c9722f76a87b8d"
   }
 }

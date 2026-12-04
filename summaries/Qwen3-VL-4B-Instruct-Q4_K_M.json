@@ -3,7 +3,7 @@
   "checkpoint": "Qwen3-VL-4B-Instruct-Q4_K_M",
   "name": "Qwen3-VL-4B-Instruct",
   "repo": "loom-fun/unsloth-Qwen3-VL-4B-Instruct-loom",
-  "revision": "b0e92450373f33dde9e3ee3d020029ed76b27a4e",
+  "revision": "e142cc3114f2792df50926ce23a6cf03f40f2df0",
   "status": null,
   "license": "mit",
   "service": {
@@ -596,7 +596,15 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/unsloth-Qwen3-VL-4B-Instruct-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -610,13 +618,21 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-VL-4B-Instruct-loom:chat --output=Qwen3-VL-4B-Instruct",
       "serve": "loom-serve --model=Qwen3-VL-4B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "b0e92450373f33dde9e3ee3d020029ed76b27a4e"
+      "source_revision": "e142cc3114f2792df50926ce23a6cf03f40f2df0"
     },
     "radeon-r9700": {
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/unsloth-Qwen3-VL-4B-Instruct-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -630,7 +646,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen3-VL-4B-Instruct-loom:chat-r9700 --output=Qwen3-VL-4B-Instruct",
       "serve": "loom-serve --model=Qwen3-VL-4B-Instruct '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "b0e92450373f33dde9e3ee3d020029ed76b27a4e"
+      "source_revision": "e142cc3114f2792df50926ce23a6cf03f40f2df0"
     }
   },
   "shared_request": {
@@ -645,6 +661,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen3-VL-4B-Instruct\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "b0e92450373f33dde9e3ee3d020029ed76b27a4e"
+    "source_revision": "e142cc3114f2792df50926ce23a6cf03f40f2df0"
   }
 }

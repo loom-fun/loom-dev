@@ -3,7 +3,7 @@
   "checkpoint": "Muse-Glimmer-30B-Q4_K_M",
   "name": "Muse-Glimmer-30B",
   "repo": "loom-fun/ggml-org-Muse-Glimmer-30B-loom",
-  "revision": "0b7d68a18d4de5aa75fcac3c74712f1605edc23a",
+  "revision": "0b30e4cf1b6c5ccdfd63403e5afcc73c2e6b3fe2",
   "status": null,
   "license": "mit",
   "service": {
@@ -639,7 +639,15 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/ggml-org-Muse-Glimmer-30B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -653,13 +661,21 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Muse-Glimmer-30B-loom:chat --output=final",
       "serve": "loom-serve --model=final '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "0b7d68a18d4de5aa75fcac3c74712f1605edc23a"
+      "source_revision": "0b30e4cf1b6c5ccdfd63403e5afcc73c2e6b3fe2"
     },
     "radeon-r9700": {
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/ggml-org-Muse-Glimmer-30B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -673,7 +689,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Muse-Glimmer-30B-loom:chat-r9700 --output=final",
       "serve": "loom-serve --model=final '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "0b7d68a18d4de5aa75fcac3c74712f1605edc23a"
+      "source_revision": "0b30e4cf1b6c5ccdfd63403e5afcc73c2e6b3fe2"
     }
   },
   "shared_request": {
@@ -688,6 +704,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "0b7d68a18d4de5aa75fcac3c74712f1605edc23a"
+    "source_revision": "0b30e4cf1b6c5ccdfd63403e5afcc73c2e6b3fe2"
   }
 }

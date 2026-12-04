@@ -3,7 +3,7 @@
   "checkpoint": "Flint-Q4_K_M",
   "name": "Flint",
   "repo": "loom-fun/ggml-org-Flint-loom",
-  "revision": "13b7e61e7984bd7c287c484a3b490ac3f6a009ad",
+  "revision": "8f0c925c9fa96bc5dcac2e60a030a691ba798647",
   "status": null,
   "license": "mit",
   "service": {
@@ -627,7 +627,15 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/ggml-org-Flint-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -641,13 +649,21 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Flint-loom:chat --output=flint",
       "serve": "loom-serve --model=flint '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "13b7e61e7984bd7c287c484a3b490ac3f6a009ad"
+      "source_revision": "8f0c925c9fa96bc5dcac2e60a030a691ba798647"
     },
     "radeon-r9700": {
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/ggml-org-Flint-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -661,7 +677,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/ggml-org-Flint-loom:chat-r9700 --output=flint",
       "serve": "loom-serve --model=flint '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "13b7e61e7984bd7c287c484a3b490ac3f6a009ad"
+      "source_revision": "8f0c925c9fa96bc5dcac2e60a030a691ba798647"
     }
   },
   "shared_request": {
@@ -676,6 +692,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"flint\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
       }
     ],
-    "source_revision": "13b7e61e7984bd7c287c484a3b490ac3f6a009ad"
+    "source_revision": "8f0c925c9fa96bc5dcac2e60a030a691ba798647"
   }
 }

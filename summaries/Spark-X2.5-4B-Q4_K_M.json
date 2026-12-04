@@ -3,7 +3,7 @@
   "checkpoint": "Spark-X2.5-4B-Q4_K_M",
   "name": "Spark-X2.5-4B",
   "repo": "loom-fun/XHToken-Spark-X2.5-4B-loom",
-  "revision": "3af9b5d21ba316510def5d3def5196b5689ad4c5",
+  "revision": "1c571738dd5bddae7dd71ea3761415c22c7638eb",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -600,7 +600,15 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/XHToken-Spark-X2.5-4B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -614,13 +622,21 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/XHToken-Spark-X2.5-4B-loom:chat --output=Spark-X2.5-4B",
       "serve": "loom-serve --model=Spark-X2.5-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "3af9b5d21ba316510def5d3def5196b5689ad4c5"
+      "source_revision": "1c571738dd5bddae7dd71ea3761415c22c7638eb"
     },
     "radeon-r9700": {
       "blocks": [
         {
           "kind": "text",
-          "text": "Open your GPU and copy its commands."
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/XHToken-Spark-X2.5-4B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
         },
         {
           "kind": "code",
@@ -634,7 +650,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/XHToken-Spark-X2.5-4B-loom:chat-r9700 --output=Spark-X2.5-4B",
       "serve": "loom-serve --model=Spark-X2.5-4B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "3af9b5d21ba316510def5d3def5196b5689ad4c5"
+      "source_revision": "1c571738dd5bddae7dd71ea3761415c22c7638eb"
     }
   },
   "shared_request": {
@@ -649,6 +665,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"XHToken/Spark-X2.5-4B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "3af9b5d21ba316510def5d3def5196b5689ad4c5"
+    "source_revision": "1c571738dd5bddae7dd71ea3761415c22c7638eb"
   }
 }

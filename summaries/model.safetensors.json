@@ -3,7 +3,7 @@
   "checkpoint": "model.safetensors",
   "name": "Qwen3.8-27B-Quark-AWQ-MXFP4",
   "repo": "loom-fun/amd-Qwen3.8-27B-Quark-AWQ-MXFP4-loom",
-  "revision": "475cfdfc99160b6865382652c698b85ad0eeb2ed",
+  "revision": "e3960fc76f1f929376836c2a5ffcdb17200952f9",
   "status": null,
   "license": "mit",
   "service": {
@@ -383,6 +383,18 @@
     "radeon-r9700": {
       "blocks": [
         {
+          "kind": "text",
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/amd-Qwen3.8-27B-Quark-AWQ-MXFP4-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly:"
+        },
+        {
           "kind": "code",
           "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/amd-Qwen3.8-27B-Quark-AWQ-MXFP4-loom:chat-r9700 --output=qwen3.8-27b-mxfp4\nloom-serve --model=qwen3.8-27b-mxfp4 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
         },
@@ -394,7 +406,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/amd-Qwen3.8-27B-Quark-AWQ-MXFP4-loom:chat-r9700 --output=qwen3.8-27b-mxfp4",
       "serve": "loom-serve --model=qwen3.8-27b-mxfp4 '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "475cfdfc99160b6865382652c698b85ad0eeb2ed"
+      "source_revision": "e3960fc76f1f929376836c2a5ffcdb17200952f9"
     }
   },
   "shared_request": {
@@ -413,6 +425,6 @@
         "text": "On the AMD Radeon AI PRO R9700, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 110,592 tokens per request there (its native context is 262,144); the package files are the same on every GPU.\n\nOn the AMD Radeon AI PRO R9700, the Quick start fetches the `chat-r9700` preset of `model.json`: the default preset with `context_capacity` 110,592 for its 32 GB. The programs, weights and tokenizer are the same.\n\nAMD Ryzen AI Max+ 395 \"Strix Halo\" (gfx1151): not a target of this package, not measured: the fast path is FP8 WMMA (gfx12); gfx11 (Strix Halo) has none, and the GGUF Q4_K_M card serves it. Owner decision 2026-11-15: MXFP4 safetensors cards have no Strix rows."
       }
     ],
-    "source_revision": "475cfdfc99160b6865382652c698b85ad0eeb2ed"
+    "source_revision": "e3960fc76f1f929376836c2a5ffcdb17200952f9"
   }
 }
