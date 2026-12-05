@@ -3,7 +3,7 @@
   "checkpoint": "Qwen4-35B-A3B-Q4_K_M",
   "name": "Qwen4-35B-A3B",
   "repo": "loom-fun-staging/Qwen-Qwen4-35B-A3B-loom",
-  "revision": "292600810bafa9148b59e6e8f2d47bea2943f8cf",
+  "revision": "b4122fbdfb6345694e1cc7984b3cbb639bd029f8",
   "status": null,
   "license": "mit",
   "service": {
@@ -28,8 +28,8 @@
   },
   "serve": {
     "device": "amdgpu",
-    "memory_bytes": 60000000000,
-    "context_tokens": 262144,
+    "memory_bytes": 83000000000,
+    "context_tokens": 1048576,
     "rows": 4,
     "max_tokens": 4096,
     "presets": [
@@ -152,7 +152,7 @@
         "speedup": null
       },
       "spec_acceptance": {
-        "loom": 0.49,
+        "loom": 0.48,
         "llamacpp": null,
         "speedup": null
       }
@@ -162,58 +162,58 @@
       "date": "2026-12-04",
       "source": {
         "kind": "devlab",
-        "run": "47433188203",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47433188203/job/145391608311"
+        "run": "47447030969",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47447030969/job/145439058578"
       },
       "metrics": {
         "decode": {
-          "loom": 70.8,
+          "loom": 71.5,
           "llamacpp": 43.5,
-          "speedup": 1.63
+          "speedup": 1.64
         },
         "decode_2k": {
-          "loom": 72.1,
+          "loom": 80.7,
           "llamacpp": 49.0,
-          "speedup": 1.47
+          "speedup": 1.65
         },
         "decode_32k": {
-          "loom": 67.4,
+          "loom": 66.8,
           "llamacpp": 42.1,
-          "speedup": 1.6
+          "speedup": 1.59
         },
         "prefill_1k": {
-          "loom": 2115.4,
+          "loom": 2113.2,
           "llamacpp": 886.3,
-          "speedup": 2.39
+          "speedup": 2.38
         },
         "prefill_2k": {
-          "loom": 2289.1,
+          "loom": 2305.9,
           "llamacpp": 970.6,
-          "speedup": 2.36
+          "speedup": 2.38
         },
         "prefill_8k": {
-          "loom": 2373.1,
+          "loom": 2366.9,
           "llamacpp": 1015.5,
-          "speedup": 2.34
+          "speedup": 2.33
         },
         "prefill_16k": {
-          "loom": 2322.9,
+          "loom": 2313.3,
           "llamacpp": 956.2,
-          "speedup": 2.43
+          "speedup": 2.42
         },
         "prefill_32k": {
-          "loom": 2159.0,
+          "loom": 2152.5,
           "llamacpp": 849.8,
-          "speedup": 2.54
+          "speedup": 2.53
         },
         "streams4": {
-          "loom": 144.9,
+          "loom": 144.6,
           "llamacpp": 111.0,
-          "speedup": 1.31
+          "speedup": 1.3
         }
       }
     },
-    "programs_sha256": "aa78a7b2f58edc255e6154ead9b75fbc4f964b1d660fbb14e584c5b7c053f593"
+    "programs_sha256": "3ff1348765597acfac5d39d5177c1dd8f30d33a1399d01c8188e380de55a0224"
   },
   "gates": {
     "summary": {
@@ -246,11 +246,11 @@
         "result": "identical",
         "band": 0,
         "source": "local",
-        "programs_sha256": "aa78a7b2f58edc255e6154ead9b75fbc4f964b1d660fbb14e584c5b7c053f593",
+        "programs_sha256": "3ff1348765597acfac5d39d5177c1dd8f30d33a1399d01c8188e380de55a0224",
         "carried_programs": [
           "f1a1f054b611bb0ada1ac5ad322015d7f49e14ecd301e84e78da82a176ca8e6a"
         ],
-        "proof": "the R9700 preset (chat-r9700) runs only program/r9700/*.loom, weights_r9700.loom and llm_config_r9700.json; every program/r9700 file and weights_r9700.loom is byte-identical to the measured build's, and model.json differs only in the Strix preset's context_capacity",
+        "proof": "the R9700 preset (chat-r9700) runs only program/r9700/*.loom, weights_r9700.loom and llm_config_r9700.json; every program/r9700 file and weights_r9700.loom is byte-identical to the measured build's, llm_config_r9700.json differs only in knowledge-base evidence text, and model.json differs only in the Strix preset's context_capacity",
         "improved": [],
         "exceptions": [],
         "previous": null
@@ -420,7 +420,7 @@
             }
           }
         },
-        "programs_sha256": "aa78a7b2f58edc255e6154ead9b75fbc4f964b1d660fbb14e584c5b7c053f593"
+        "programs_sha256": "3ff1348765597acfac5d39d5177c1dd8f30d33a1399d01c8188e380de55a0224"
       },
       "gates": {
         "summary": {
@@ -462,17 +462,17 @@
         },
         {
           "kind": "code",
-          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat --output=Qwen4-35B-A3B\nloom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat --output=Qwen4-35B-A3B\nloom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=83000000000"
         },
         {
           "kind": "text",
-          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--memory_bytes` sets the serving memory budget for this GPU."
         }
       ],
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat --output=Qwen4-35B-A3B",
-      "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "292600810bafa9148b59e6e8f2d47bea2943f8cf"
+      "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=83000000000",
+      "source_revision": "b4122fbdfb6345694e1cc7984b3cbb639bd029f8"
     },
     "radeon-r9700": {
       "blocks": [
@@ -500,7 +500,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun-staging/Qwen-Qwen4-35B-A3B-loom:chat-r9700 --output=Qwen4-35B-A3B",
       "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=33800000000",
-      "source_revision": "292600810bafa9148b59e6e8f2d47bea2943f8cf"
+      "source_revision": "b4122fbdfb6345694e1cc7984b3cbb639bd029f8"
     }
   },
   "shared_request": {
@@ -515,6 +515,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen4-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "292600810bafa9148b59e6e8f2d47bea2943f8cf"
+    "source_revision": "b4122fbdfb6345694e1cc7984b3cbb639bd029f8"
   }
 }
