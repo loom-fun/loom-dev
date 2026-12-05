@@ -5128,7 +5128,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/SenseNova-U1.6-MoT-loom/blob/74401c9781842e295e31aec075cd2206d7d91628/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/SenseNova-U1.6-MoT-loom/blob/a39740add80a1033b3b43abaf70696ba114a2939/llm_config.json",
         "version": "0.2.0"
       },
       "reports": {},
