@@ -4969,11 +4969,20 @@
     {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/Qwen-Qwen4-35B-A3B-loom/blob/7066040535281aca317d0fc54cce0cd1943494cf/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/Qwen-Qwen4-35B-A3B-loom/blob/0d30b911492509dbda5bb6534ab5c82f6a3e7096/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},
       "slug": "Qwen-Qwen4-35B-A3B-loom"
+    },
+    {
+      "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom/blob/0baaca9c2f48f525667f1f05fc7c9ed5cc774618/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "Qwen4-35B-A3B-UD-Q4_K_XL-loom"
     },
     {
       "hasStaging": false,
