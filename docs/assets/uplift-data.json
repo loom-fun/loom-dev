@@ -4976,7 +4976,7 @@
       "slug": "Qwen-Qwen4-35B-A3B-loom"
     },
     {
-      "hasStaging": false,
+      "hasStaging": true,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom/blob/c69b59dccf839ca512d7c9d7dbda2a24893cc1d1/llm_config.json",
         "version": "0.3.0"
