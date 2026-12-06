@@ -35871,7 +35871,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen4-35B-A3B-Q4_K_M",
    "name": "Qwen4-35B-A3B",
    "repo": "loom-fun/Qwen-Qwen4-35B-A3B-loom",
-   "revision": "7b187d51b2105ab9a289cfb90668c7beb14df071",
+   "revision": "83fd8dd66cf877ffd9d29b1795c1e82188487dcf",
    "status": null,
    "license": "mit",
    "service": {
@@ -36011,7 +36011,7 @@ window.LOOM_DATA = {
         "llamacpp": 767.9
        },
        "streams4": {
-        "llamacpp": 109.3
+        "llamacpp": 108.3
        }
       }
      }
@@ -36080,8 +36080,8 @@ window.LOOM_DATA = {
      "date": "2026-12-06",
      "source": {
       "kind": "devlab",
-      "run": "47592152895",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/47592152895"
+      "run": "47584819381",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/47584819381"
      },
      "metrics": {
       "decode": {
@@ -36125,9 +36125,9 @@ window.LOOM_DATA = {
        "speedup": 3.17
       },
       "streams4": {
-       "loom": 158.8,
-       "llamacpp": 111.0,
-       "speedup": 1.43
+       "loom": 190.2,
+       "llamacpp": 116.4,
+       "speedup": 1.63
       }
      }
     },
@@ -36205,7 +36205,7 @@ window.LOOM_DATA = {
           "llamacpp": 2451.2
          },
          "streams4": {
-          "llamacpp": 245.6
+          "llamacpp": 245.4
          }
         }
        }
@@ -36271,11 +36271,11 @@ window.LOOM_DATA = {
       },
       "not_applicable": [],
       "devlab": {
-       "date": "2026-12-06",
+       "date": "2026-12-05",
        "source": {
         "kind": "devlab",
-        "run": "47592152895",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47592152895"
+        "run": "47579513276",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/47579513276"
        },
        "metrics": {
         "decode": {
@@ -36319,9 +36319,9 @@ window.LOOM_DATA = {
          "speedup": null
         },
         "streams4": {
-         "loom": 336.4,
-         "llamacpp": 228.4,
-         "speedup": 1.47
+         "loom": 331.4,
+         "llamacpp": 227.4,
+         "speedup": 1.46
         }
        }
       },
@@ -36377,7 +36377,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Qwen-Qwen4-35B-A3B-loom:chat --output=Qwen4-35B-A3B",
      "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=83000000000",
-     "source_revision": "7b187d51b2105ab9a289cfb90668c7beb14df071"
+     "source_revision": "83fd8dd66cf877ffd9d29b1795c1e82188487dcf"
     },
     "radeon-r9700": {
      "blocks": [
@@ -36405,7 +36405,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Qwen-Qwen4-35B-A3B-loom:chat-r9700 --output=Qwen4-35B-A3B",
      "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=33800000000 --pool_backing=elastic --state_slab_bytes=8mib --weight_slab_bytes=64mib",
-     "source_revision": "7b187d51b2105ab9a289cfb90668c7beb14df071"
+     "source_revision": "83fd8dd66cf877ffd9d29b1795c1e82188487dcf"
     }
    },
    "shared_request": {
@@ -36420,7 +36420,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen4-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "7b187d51b2105ab9a289cfb90668c7beb14df071"
+    "source_revision": "83fd8dd66cf877ffd9d29b1795c1e82188487dcf"
    }
   },
   {
