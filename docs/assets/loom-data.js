@@ -13770,7 +13770,7 @@ window.LOOM_DATA = {
    "checkpoint": "mtp-Qwen4-35B-A3B-Q8_0",
    "name": "Qwen4-35B-A3B",
    "repo": "loom-fun/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom",
-   "revision": "69ac45f0ff18ff9e36daea91ac0e57ea8f72987f",
+   "revision": "00353147a45915ed5940c0b36e87bd4ac3502977",
    "status": null,
    "license": "mit",
    "service": {
@@ -13811,7 +13811,7 @@ window.LOOM_DATA = {
     "image_input": "yes",
     "max_output_tokens": "yes",
     "reasoning_effort": "yes",
-    "sampling": "unknown",
+    "sampling": "no",
     "speculative_decoding": "yes",
     "thinking": "yes",
     "tool_calling": "yes"
@@ -13936,21 +13936,21 @@ window.LOOM_DATA = {
    },
    "gates": {
     "summary": {
-     "pass": 0,
-     "fail": 0,
-     "unknown": 9,
+     "pass": 6,
+     "fail": 2,
+     "unknown": 1,
      "n/a": 2
     },
     "status": {
-     "kernel_tests": "unknown",
-     "golden": "unknown",
-     "compare": "unknown",
-     "vision": "unknown",
-     "consistency": "unknown",
-     "spec": "unknown",
-     "agent": "unknown",
+     "kernel_tests": "pass",
+     "golden": "pass",
+     "compare": "fail",
+     "vision": "pass",
+     "consistency": "pass",
+     "spec": "pass",
+     "agent": "pass",
      "agent_think_off": "n/a",
-     "sampling": "unknown",
+     "sampling": "fail",
      "decision": "n/a",
      "logits": "unknown"
     }
@@ -13985,7 +13985,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom:chat --output=Qwen4-35B-A3B-UD-Q8_K_XL",
      "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q8_K_XL '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "69ac45f0ff18ff9e36daea91ac0e57ea8f72987f"
+     "source_revision": "00353147a45915ed5940c0b36e87bd4ac3502977"
     }
    },
    "shared_request": {
@@ -14000,7 +14000,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"unsloth/Qwen4-35B-A3B-UD-Q8_K_XL\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "69ac45f0ff18ff9e36daea91ac0e57ea8f72987f"
+    "source_revision": "00353147a45915ed5940c0b36e87bd4ac3502977"
    }
   },
   {
