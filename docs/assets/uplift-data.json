@@ -4978,7 +4978,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/Qwen-Qwen4-35B-A3B-Q4_K_M-RDNA4-R9700-loom/blob/08dafd6d447128984a7b825476378ebecab1271f/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/Qwen-Qwen4-35B-A3B-Q4_K_M-RDNA4-R9700-loom/blob/b366f542e6d148ce42cb7591fcb5b85918eb147f/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},
@@ -4987,7 +4987,7 @@
     {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom/blob/07e0d86ac6325f96c2a5484f9ad2d100d832b9f3/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom/blob/8e30a3c483cf412518ea23541af9dc79437e75fc/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},
