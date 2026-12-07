@@ -4976,9 +4976,18 @@
       "slug": "Qwen-Qwen4-35B-A3B-loom"
     },
     {
+      "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Qwen-Qwen4-35B-A3B-Q4_K_M-RDNA4-R9700-loom/blob/08dafd6d447128984a7b825476378ebecab1271f/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "Qwen-Qwen4-35B-A3B-Q4_K_M-RDNA4-R9700-loom"
+    },
+    {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom/blob/74cdbb92194cbcf53174484cbbd1fa03fae116dd/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom/blob/dc244f978efe61c7a7cd41c289eeb2450a0bb33d/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},
