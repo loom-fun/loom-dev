@@ -2,8 +2,8 @@
   "schema": "loom-summary/1",
   "checkpoint": "Qwen4-35B-A3B-UD-Q8_K_XL",
   "name": "Qwen4-35B-A3B",
-  "repo": "loom-fun-staging/Qwen4-35B-A3B-UD-Q8_K_XL-loom",
-  "revision": "77214cef4216c196e86edaf2ef6c900f85656194",
+  "repo": "loom-fun-staging/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom",
+  "revision": "c6d717e8dc74c216add64e3057fcde4f42413bf5",
   "status": null,
   "license": "mit",
   "service": {
@@ -227,7 +227,7 @@
         },
         {
           "kind": "code",
-          "text": "lemonade pull loom-fun-staging/Qwen4-35B-A3B-UD-Q8_K_XL-loom"
+          "text": "lemonade pull loom-fun-staging/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom"
         },
         {
           "kind": "text",
@@ -235,7 +235,7 @@
         },
         {
           "kind": "code",
-          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Qwen4-35B-A3B-UD-Q8_K_XL-loom:chat --output=Qwen4-35B-A3B-UD-Q8_K_XL\nloom-serve --model=Qwen4-35B-A3B-UD-Q8_K_XL '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom:chat --output=Qwen4-35B-A3B-UD-Q8_K_XL\nloom-serve --model=Qwen4-35B-A3B-UD-Q8_K_XL '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
         },
         {
           "kind": "text",
@@ -243,7 +243,7 @@
         },
         {
           "kind": "code",
-          "text": "loom-fetch huggingface:loom-fun-staging/Qwen4-35B-A3B-UD-Q8_K_XL-loom:chat-1m --output=Qwen4-35B-A3B-UD-Q8_K_XL\nloom-serve --model=Qwen4-35B-A3B-UD-Q8_K_XL '--device=amdgpu://?completion_spin_ns=4294967295' --preset=chat-1m --pool_backing=elastic --memory_bytes=110000000000"
+          "text": "loom-fetch huggingface:loom-fun-staging/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom:chat-1m --output=Qwen4-35B-A3B-UD-Q8_K_XL\nloom-serve --model=Qwen4-35B-A3B-UD-Q8_K_XL '--device=amdgpu://?completion_spin_ns=4294967295' --preset=chat-1m --pool_backing=elastic --memory_bytes=110000000000"
         },
         {
           "kind": "text",
@@ -251,9 +251,9 @@
         }
       ],
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
-      "fetch": "loom-fetch huggingface:loom-fun-staging/Qwen4-35B-A3B-UD-Q8_K_XL-loom:chat --output=Qwen4-35B-A3B-UD-Q8_K_XL",
+      "fetch": "loom-fetch huggingface:loom-fun-staging/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom:chat --output=Qwen4-35B-A3B-UD-Q8_K_XL",
       "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q8_K_XL '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "77214cef4216c196e86edaf2ef6c900f85656194"
+      "source_revision": "c6d717e8dc74c216add64e3057fcde4f42413bf5"
     }
   },
   "shared_request": {
@@ -268,6 +268,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"unsloth/Qwen4-35B-A3B-UD-Q8_K_XL\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "77214cef4216c196e86edaf2ef6c900f85656194"
+    "source_revision": "c6d717e8dc74c216add64e3057fcde4f42413bf5"
   }
 }
