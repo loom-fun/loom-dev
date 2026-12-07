@@ -8562,15 +8562,6 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom/blob/c04d8c58c839b1c53d9cda0c649f59a120a029a9/llm_config.json",
-        "version": "0.3.0"
-      },
-      "reports": {},
-      "slug": "unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom"
-    },
-    {
-      "hasStaging": false,
-      "productionSdk": {
         "url": "https://huggingface.co/loom-fun/XHToken-Spark-X2.5-4B-loom/blob/1c571738dd5bddae7dd71ea3761415c22c7638eb/llm_config.json",
         "version": "0.3.0"
       },
