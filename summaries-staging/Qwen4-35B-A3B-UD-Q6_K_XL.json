@@ -3,7 +3,7 @@
   "checkpoint": "Qwen4-35B-A3B-UD-Q6_K_XL",
   "name": "Qwen4-35B-A3B",
   "repo": "loom-fun-staging/Qwen4-35B-A3B-UD-Q6_K_XL-loom",
-  "revision": "bce7cf0138eb7e7dda110cdee9a0e9625b5753fa",
+  "revision": "8314e90b7ea9bb47c0e786518befcf4d0ba9ab77",
   "status": null,
   "license": "mit",
   "service": {
@@ -220,7 +220,7 @@
         }
       }
     },
-    "programs_sha256": "d5e25fe06930b0b6d9e373314fd26b75ba668beb1862d5a6233a619855fe389d",
+    "programs_sha256": "1438d3a3cbc447023a6742be6268b8c344e71e59e4d6493708861bc9dbc0ea5b",
     "historical_programs": [
       {
         "date": "2026-12-07",
@@ -361,7 +361,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun-staging/Qwen4-35B-A3B-UD-Q6_K_XL-loom:chat --output=Qwen4-35B-A3B-UD-Q6_K_XL",
       "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q6_K_XL '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "bce7cf0138eb7e7dda110cdee9a0e9625b5753fa"
+      "source_revision": "8314e90b7ea9bb47c0e786518befcf4d0ba9ab77"
     }
   },
   "shared_request": {
@@ -376,6 +376,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"unsloth/Qwen4-35B-A3B-UD-Q6_K_XL\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
       }
     ],
-    "source_revision": "bce7cf0138eb7e7dda110cdee9a0e9625b5753fa"
+    "source_revision": "8314e90b7ea9bb47c0e786518befcf4d0ba9ab77"
   }
 }
