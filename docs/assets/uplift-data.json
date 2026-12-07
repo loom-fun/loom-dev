@@ -4985,6 +4985,15 @@
       "slug": "Qwen4-35B-A3B-UD-Q4_K_XL-loom"
     },
     {
+      "hasStaging": true,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q8_K_XL-loom/blob/8f6bdf8f2ab83db42a479ca3a97a55819e42d351/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "Qwen4-35B-A3B-UD-Q8_K_XL-loom"
+    },
+    {
       "hasStaging": false,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/RecursiveSI-flint-v1.1-int4-loom/blob/1c574215e6036accb9d75c934c40d50ff38abe29/llm_config.json",
