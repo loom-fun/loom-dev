@@ -8553,7 +8553,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom/blob/00353147a45915ed5940c0b36e87bd4ac3502977/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom/blob/c04d8c58c839b1c53d9cda0c649f59a120a029a9/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},

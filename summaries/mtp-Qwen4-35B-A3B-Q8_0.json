@@ -3,7 +3,7 @@
   "checkpoint": "mtp-Qwen4-35B-A3B-Q8_0",
   "name": "Qwen4-35B-A3B",
   "repo": "loom-fun/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom",
-  "revision": "00353147a45915ed5940c0b36e87bd4ac3502977",
+  "revision": "c04d8c58c839b1c53d9cda0c649f59a120a029a9",
   "status": null,
   "license": "mit",
   "service": {
@@ -51,7 +51,7 @@
   },
   "performance": {
     "date": null,
-    "llamacpp_build": null,
+    "llamacpp_build": "b1400",
     "drafting": {
       "loom": "MTP, depth 3",
       "llamacpp": null
@@ -111,7 +111,7 @@
     },
     "not_applicable": [],
     "devlab": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": {
         "kind": "devlab",
         "run": null,
@@ -119,49 +119,49 @@
       },
       "metrics": {
         "decode": {
-          "loom": 45.0,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 47.8,
+          "llamacpp": 29.1,
+          "speedup": 1.64
         },
         "decode_2k": {
-          "loom": 48.3,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 51.7,
+          "llamacpp": 28.7,
+          "speedup": 1.8
         },
         "decode_32k": {
-          "loom": 38.5,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 44.9,
+          "llamacpp": 25.7,
+          "speedup": 1.75
         },
         "prefill_1k": {
-          "loom": 1292.1,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 1771.2,
+          "llamacpp": 870.2,
+          "speedup": 2.04
         },
         "prefill_2k": {
-          "loom": 1543.3,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 1951.8,
+          "llamacpp": 959.1,
+          "speedup": 2.04
         },
         "prefill_8k": {
-          "loom": 1761.3,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 2173.9,
+          "llamacpp": 1030.7,
+          "speedup": 2.11
         },
         "prefill_16k": {
-          "loom": 1693.9,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 2057.8,
+          "llamacpp": 988.7,
+          "speedup": 2.08
         },
         "prefill_32k": {
-          "loom": 1588.0,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 1937.6,
+          "llamacpp": 912.3,
+          "speedup": 2.12
         },
         "streams4": {
-          "loom": 93.1,
-          "llamacpp": null,
-          "speedup": null
+          "loom": 100.1,
+          "llamacpp": 65.2,
+          "speedup": 1.54
         }
       }
     },
@@ -218,7 +218,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/unsloth-Qwen4-35B-A3B-UD-Q8_K_XL-loom:chat --output=Qwen4-35B-A3B-UD-Q8_K_XL",
       "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q8_K_XL '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "00353147a45915ed5940c0b36e87bd4ac3502977"
+      "source_revision": "c04d8c58c839b1c53d9cda0c649f59a120a029a9"
     }
   },
   "shared_request": {
@@ -233,6 +233,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"unsloth/Qwen4-35B-A3B-UD-Q8_K_XL\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "00353147a45915ed5940c0b36e87bd4ac3502977"
+    "source_revision": "c04d8c58c839b1c53d9cda0c649f59a120a029a9"
   }
 }
