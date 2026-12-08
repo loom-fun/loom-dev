@@ -36780,7 +36780,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen4-35B-A3B-UD-Q4_K_XL",
    "name": "Qwen4-35B-A3B",
    "repo": "loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom",
-   "revision": "08be607988407cfaf045cd62807dcedaee495f41",
+   "revision": "7776d688dcbe9dd84bb4a1e4a2609f7cba429e57",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -36854,13 +36854,22 @@ window.LOOM_DATA = {
       },
       "metrics": {
        "decode": {
-        "llamacpp": 59.0
+        "llamacpp": 57.1
        },
        "decode_2k": {
-        "llamacpp": 57.3
+        "llamacpp": 58.4
+       },
+       "decode_2k_sampled": {
+        "llamacpp": 62.1
        },
        "decode_32k": {
-        "llamacpp": 55.9
+        "llamacpp": 59.7
+       },
+       "decode_32k_sampled": {
+        "llamacpp": 50.7
+       },
+       "decode_sampled": {
+        "llamacpp": 52.5
        },
        "prefill_16k": {
         "llamacpp": 860.0
@@ -36879,6 +36888,9 @@ window.LOOM_DATA = {
        },
        "streams4": {
         "llamacpp": 114.8
+       },
+       "streams4_sampled": {
+        "llamacpp": 115.8
        }
       }
      }
@@ -36897,17 +36909,17 @@ window.LOOM_DATA = {
     "metrics": {
      "decode": {
       "loom": 86.8,
-      "llamacpp": 55.9,
-      "speedup": 1.55
+      "llamacpp": 54.0,
+      "speedup": 1.61
      },
      "decode_2k": {
       "loom": 89.8,
-      "llamacpp": 50.7,
-      "speedup": 1.77
+      "llamacpp": 55.9,
+      "speedup": 1.61
      },
      "decode_32k": {
       "loom": 78.5,
-      "llamacpp": 49.7,
+      "llamacpp": 49.6,
       "speedup": 1.58
      },
      "prefill_1k": {
@@ -36947,23 +36959,23 @@ window.LOOM_DATA = {
      },
      "decode_2k_sampled": {
       "loom": 91.4,
-      "llamacpp": null,
-      "speedup": null
+      "llamacpp": 63.1,
+      "speedup": 1.45
      },
      "decode_32k_sampled": {
       "loom": 70.9,
-      "llamacpp": null,
-      "speedup": null
+      "llamacpp": 52.3,
+      "speedup": 1.36
      },
      "decode_sampled": {
       "loom": 87.5,
-      "llamacpp": null,
-      "speedup": null
+      "llamacpp": 53.2,
+      "speedup": 1.64
      },
      "streams4_sampled": {
       "loom": 195.9,
-      "llamacpp": null,
-      "speedup": null
+      "llamacpp": 117.8,
+      "speedup": 1.66
      }
     },
     "not_applicable": [],
@@ -37076,7 +37088,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom:vision-mtp --output=Qwen4-35B-A3B-UD-Q4_K_XL-loom",
      "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q4_K_XL-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "08be607988407cfaf045cd62807dcedaee495f41"
+     "source_revision": "7776d688dcbe9dd84bb4a1e4a2609f7cba429e57"
     }
    },
    "shared_request": {
@@ -37095,7 +37107,7 @@ window.LOOM_DATA = {
       "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Not yet supported on the R9700 (owner, Dec 3 2026): RDNA4 kernel variants are in progress and not yet validated on R9700 hardware."
      }
     ],
-    "source_revision": "08be607988407cfaf045cd62807dcedaee495f41"
+    "source_revision": "7776d688dcbe9dd84bb4a1e4a2609f7cba429e57"
    }
   },
   {
