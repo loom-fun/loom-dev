@@ -3,7 +3,7 @@
   "checkpoint": "Qwen4-35B-A3B-UD-Q4_K_XL",
   "name": "Qwen4-35B-A3B",
   "repo": "loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom",
-  "revision": "5a5ded84eeaebab8f5d5e8e7ef38dfc4a2577965",
+  "revision": "8233696045f9f3c9858dccf9a6cce3bcefea4747",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -311,7 +311,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom:vision-mtp --output=Qwen4-35B-A3B-UD-Q4_K_XL-loom",
       "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q4_K_XL-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "5a5ded84eeaebab8f5d5e8e7ef38dfc4a2577965"
+      "source_revision": "8233696045f9f3c9858dccf9a6cce3bcefea4747"
     }
   },
   "shared_request": {
@@ -330,6 +330,6 @@
         "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Not yet supported on the R9700 (owner, Dec 3 2026): RDNA4 kernel variants are in progress and not yet validated on R9700 hardware."
       }
     ],
-    "source_revision": "5a5ded84eeaebab8f5d5e8e7ef38dfc4a2577965"
+    "source_revision": "8233696045f9f3c9858dccf9a6cce3bcefea4747"
   }
 }
