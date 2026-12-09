@@ -36780,7 +36780,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen4-35B-A3B-UD-Q4_K_XL",
    "name": "Qwen4-35B-A3B",
    "repo": "loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom",
-   "revision": "655bebe7d7cedfd047a5c027076114b1ceff8416",
+   "revision": "5a5ded84eeaebab8f5d5e8e7ef38dfc4a2577965",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -36838,23 +36838,38 @@ window.LOOM_DATA = {
     "baselines": {
      "vulkan": {
       "args": "-ngl 99 -fa on -c 73728 -np 1 --cache-reuse 0 --jinja --spec-type draft-mtp -md mtp-Qwen4-35B-A3B-Q8_0.gguf (4 streams: -c 16384 -np 4, undrafted)",
+      "model": {
+       "file": "Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+       "label": null,
+       "quant": "UD-Q4_K_XL",
+       "sha256": null
+      },
       "name": "llama.cpp",
       "version": "llamacpp-vulkan/b12973 (59b716523)",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": {
        "kind": "local",
-       "run": "halo3-qwen4-123w-81cc5dc4",
+       "run": "halo3-qwen4-123w-main-655bebe7-ba498007",
        "url": null
       },
       "metrics": {
        "decode": {
-        "llamacpp": 59.0
+        "llamacpp": 57.1
        },
        "decode_2k": {
-        "llamacpp": 57.3
+        "llamacpp": 58.4
+       },
+       "decode_2k_sampled": {
+        "llamacpp": 62.1
        },
        "decode_32k": {
-        "llamacpp": 55.9
+        "llamacpp": 59.7
+       },
+       "decode_32k_sampled": {
+        "llamacpp": 50.7
+       },
+       "decode_sampled": {
+        "llamacpp": 52.5
        },
        "prefill_16k": {
         "llamacpp": 860.0
@@ -36873,67 +36888,94 @@ window.LOOM_DATA = {
        },
        "streams4": {
         "llamacpp": 114.8
+       },
+       "streams4_sampled": {
+        "llamacpp": 115.8
        }
       }
      }
     },
-    "date": null,
+    "date": "2026-12-09",
     "llamacpp_build": "b1397",
     "drafting": {
-     "loom": "MTP, depth 3",
+     "loom": "MTP, depth 7",
      "llamacpp": "draft-mtp"
     },
-    "source": null,
+    "source": {
+     "kind": "local",
+     "run": "halo3-qwen4-123w-main-655bebe7-ba498007",
+     "url": null
+    },
     "metrics": {
      "decode": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 91.3,
+      "llamacpp": 54.0,
+      "speedup": 1.69
      },
      "decode_2k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 94.1,
+      "llamacpp": 55.9,
+      "speedup": 1.68
      },
      "decode_32k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 87.0,
+      "llamacpp": 49.6,
+      "speedup": 1.75
      },
      "prefill_1k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 3232.4,
+      "llamacpp": 1013.1,
+      "speedup": 3.19
      },
      "prefill_2k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 3540.8,
+      "llamacpp": 1072.6,
+      "speedup": 3.3
      },
      "prefill_8k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 4041.1,
+      "llamacpp": 1114.7,
+      "speedup": 3.63
      },
      "prefill_16k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 4262.0,
+      "llamacpp": 1045.8,
+      "speedup": 4.08
      },
      "prefill_32k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 4184.3,
+      "llamacpp": 927.9,
+      "speedup": 4.51
      },
      "streams4": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 200.3,
+      "llamacpp": 118.7,
+      "speedup": 1.69
      },
      "spec_acceptance": {
       "loom": null,
       "llamacpp": null,
       "speedup": null
+     },
+     "decode_2k_sampled": {
+      "loom": 96.5,
+      "llamacpp": 63.1,
+      "speedup": 1.53
+     },
+     "decode_32k_sampled": {
+      "loom": 84.1,
+      "llamacpp": 52.3,
+      "speedup": 1.61
+     },
+     "decode_sampled": {
+      "loom": 92.4,
+      "llamacpp": 53.2,
+      "speedup": 1.74
+     },
+     "streams4_sampled": {
+      "loom": 196.8,
+      "llamacpp": 117.8,
+      "speedup": 1.67
      }
     },
     "not_applicable": [],
@@ -36988,75 +37030,25 @@ window.LOOM_DATA = {
       }
      }
     },
-    "programs_sha256": "ba4980071e569607841a391154eca32c680e3125a4e2590e0ec227ec33901d71",
-    "historical_programs": [
-     {
-      "date": "2026-12-08",
-      "source": {
-       "kind": "local",
-       "run": "halo3-qwen4-123w-81cc5dc4",
-       "url": null
-      },
-      "programs_sha256": "02568b7df3a652ee55ddc211954102971c47161b7a18540d6705a18ea4d77c26",
-      "program_identity": "recorded",
-      "metrics": {
-       "decode": {
-        "loom": 93.5,
-        "baseline": 55.9
-       },
-       "decode_2k": {
-        "loom": 92.0,
-        "baseline": 50.7
-       },
-       "decode_32k": {
-        "loom": 94.9,
-        "baseline": 49.7
-       },
-       "prefill_16k": {
-        "loom": 4056.7,
-        "baseline": 1045.8
-       },
-       "prefill_1k": {
-        "loom": 3072.0,
-        "baseline": 1013.1
-       },
-       "prefill_2k": {
-        "loom": 3554.5,
-        "baseline": 1072.6
-       },
-       "prefill_32k": {
-        "loom": 4112.5,
-        "baseline": 927.9
-       },
-       "prefill_8k": {
-        "loom": 4117.0,
-        "baseline": 1114.7
-       },
-       "streams4": {
-        "loom": 144.3,
-        "baseline": 118.7
-       }
-      }
-     }
-    ]
+    "programs_sha256": "ba4980071e569607841a391154eca32c680e3125a4e2590e0ec227ec33901d71"
    },
    "gates": {
     "summary": {
-     "pass": 0,
+     "pass": 8,
      "fail": 0,
-     "unknown": 9,
+     "unknown": 1,
      "n/a": 2
     },
     "status": {
      "kernel_tests": "unknown",
-     "golden": "unknown",
-     "compare": "unknown",
-     "vision": "unknown",
-     "consistency": "unknown",
-     "spec": "unknown",
-     "agent": "unknown",
-     "agent_think_off": "unknown",
-     "sampling": "unknown",
+     "golden": "pass",
+     "compare": "pass",
+     "vision": "pass",
+     "consistency": "pass",
+     "spec": "pass",
+     "agent": "pass",
+     "agent_think_off": "pass",
+     "sampling": "pass",
      "decision": "n/a",
      "logits": "n/a"
     }
@@ -37073,6 +37065,18 @@ window.LOOM_DATA = {
     "strix-halo": {
      "blocks": [
       {
+       "kind": "text",
+       "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+      },
+      {
+       "kind": "code",
+       "text": "lemonade pull loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom"
+      },
+      {
+       "kind": "text",
+       "text": "To run with `loom-serve` directly:"
+      },
+      {
        "kind": "code",
        "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom:vision-mtp --output=Qwen4-35B-A3B-UD-Q4_K_XL-loom\nloom-serve --model=Qwen4-35B-A3B-UD-Q4_K_XL-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
@@ -37084,7 +37088,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom:vision-mtp --output=Qwen4-35B-A3B-UD-Q4_K_XL-loom",
      "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q4_K_XL-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "655bebe7d7cedfd047a5c027076114b1ceff8416"
+     "source_revision": "5a5ded84eeaebab8f5d5e8e7ef38dfc4a2577965"
     }
    },
    "shared_request": {
@@ -37103,7 +37107,7 @@ window.LOOM_DATA = {
       "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Not yet supported on the R9700 (owner, Dec 3 2026): RDNA4 kernel variants are in progress and not yet validated on R9700 hardware."
      }
     ],
-    "source_revision": "655bebe7d7cedfd047a5c027076114b1ceff8416"
+    "source_revision": "5a5ded84eeaebab8f5d5e8e7ef38dfc4a2577965"
    }
   },
   {
