@@ -4996,7 +4996,7 @@
     {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q6_K_XL-loom/blob/2b686794a07c2ff783de431a5c7e124678e462aa/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-Q6_K_XL-loom/blob/52a0f240c2e83d6ce762717c8284c83c771502c7/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},

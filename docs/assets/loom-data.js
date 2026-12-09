@@ -37115,7 +37115,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen4-35B-A3B-UD-Q6_K_XL",
    "name": "Qwen4-35B-A3B",
    "repo": "loom-fun/Qwen4-35B-A3B-UD-Q6_K_XL-loom",
-   "revision": "2b686794a07c2ff783de431a5c7e124678e462aa",
+   "revision": "52a0f240c2e83d6ce762717c8284c83c771502c7",
    "status": null,
    "license": "mit",
    "service": {
@@ -37417,7 +37417,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-Q6_K_XL-loom:chat --output=Qwen4-35B-A3B-UD-Q6_K_XL",
      "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q6_K_XL '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "2b686794a07c2ff783de431a5c7e124678e462aa"
+     "source_revision": "52a0f240c2e83d6ce762717c8284c83c771502c7"
     }
    },
    "shared_request": {
@@ -37432,7 +37432,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"unsloth/Qwen4-35B-A3B-UD-Q6_K_XL\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "2b686794a07c2ff783de431a5c7e124678e462aa"
+    "source_revision": "52a0f240c2e83d6ce762717c8284c83c771502c7"
    }
   },
   {
