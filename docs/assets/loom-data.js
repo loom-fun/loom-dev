@@ -36896,7 +36896,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen4-35B-A3B-UD-Q4_K_XL",
    "name": "Qwen4-35B-A3B",
    "repo": "loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom",
-   "revision": "2df96b9d51774416f3469da37713ee5880fdf18b",
+   "revision": "daec0d16a4881174c5b5969bc1269200996d65b7",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -36965,7 +36965,7 @@ window.LOOM_DATA = {
       "date": "2026-12-10",
       "source": {
        "kind": "local",
-       "run": "halo3-qwen4-123w-stack-df6d65d-27942e55",
+       "run": "halo3-qwen4-123w-c36fix-f2a000a-9537f789",
        "url": null
       },
       "metrics": {
@@ -37019,54 +37019,54 @@ window.LOOM_DATA = {
     },
     "source": {
      "kind": "local",
-     "run": "halo3-qwen4-123w-stack-df6d65d-27942e55",
+     "run": "halo3-qwen4-123w-c36fix-f2a000a-9537f789",
      "url": null
     },
     "metrics": {
      "decode": {
-      "loom": 93.5,
+      "loom": 91.6,
       "llamacpp": 54.0,
-      "speedup": 1.73
+      "speedup": 1.7
      },
      "decode_2k": {
-      "loom": 96.5,
+      "loom": 94.3,
       "llamacpp": 55.9,
-      "speedup": 1.73
+      "speedup": 1.69
      },
      "decode_32k": {
-      "loom": 86.1,
+      "loom": 77.6,
       "llamacpp": 49.6,
-      "speedup": 1.74
+      "speedup": 1.56
      },
      "prefill_1k": {
-      "loom": 3260.0,
+      "loom": 3164.1,
       "llamacpp": 1013.1,
-      "speedup": 3.22
+      "speedup": 3.12
      },
      "prefill_2k": {
-      "loom": 3540.8,
+      "loom": 3551.2,
       "llamacpp": 1072.6,
-      "speedup": 3.3
+      "speedup": 3.31
      },
      "prefill_8k": {
-      "loom": 4079.2,
+      "loom": 3626.7,
       "llamacpp": 1114.7,
-      "speedup": 3.66
+      "speedup": 3.25
      },
      "prefill_16k": {
-      "loom": 4279.0,
+      "loom": 4052.7,
       "llamacpp": 1045.8,
-      "speedup": 4.09
+      "speedup": 3.88
      },
      "prefill_32k": {
-      "loom": 4217.0,
+      "loom": 4005.4,
       "llamacpp": 927.9,
-      "speedup": 4.54
+      "speedup": 4.32
      },
      "streams4": {
-      "loom": 204.8,
+      "loom": 207.0,
       "llamacpp": 118.7,
-      "speedup": 1.73
+      "speedup": 1.74
      },
      "spec_acceptance": {
       "loom": null,
@@ -37074,24 +37074,24 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "decode_2k_sampled": {
-      "loom": 98.3,
+      "loom": 93.9,
       "llamacpp": 63.1,
-      "speedup": 1.56
+      "speedup": 1.49
      },
      "decode_32k_sampled": {
-      "loom": 84.4,
+      "loom": 79.3,
       "llamacpp": 52.3,
-      "speedup": 1.61
+      "speedup": 1.52
      },
      "decode_sampled": {
-      "loom": 94.2,
+      "loom": 89.0,
       "llamacpp": 53.2,
-      "speedup": 1.77
+      "speedup": 1.67
      },
      "streams4_sampled": {
-      "loom": 196.9,
+      "loom": 195.4,
       "llamacpp": 117.8,
-      "speedup": 1.67
+      "speedup": 1.66
      }
     },
     "not_applicable": [],
@@ -37146,7 +37146,7 @@ window.LOOM_DATA = {
       }
      }
     },
-    "programs_sha256": "27942e554f9ee15690ac9e6be712f6c69551fcf2b8904cf17f87df4d33a06383"
+    "programs_sha256": "9537f789003a01e9054cbb5bfd2d9d4cc35eb51fecc8b5dd48d5472e7811fbf3"
    },
    "gates": {
     "summary": {
@@ -37204,7 +37204,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom:vision-mtp --output=Qwen4-35B-A3B-UD-Q4_K_XL-loom",
      "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q4_K_XL-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "2df96b9d51774416f3469da37713ee5880fdf18b"
+     "source_revision": "daec0d16a4881174c5b5969bc1269200996d65b7"
     }
    },
    "shared_request": {
@@ -37223,7 +37223,7 @@ window.LOOM_DATA = {
       "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Not yet supported on the R9700 (owner, Dec 3 2026): RDNA4 kernel variants are in progress and not yet validated on R9700 hardware."
      }
     ],
-    "source_revision": "2df96b9d51774416f3469da37713ee5880fdf18b"
+    "source_revision": "daec0d16a4881174c5b5969bc1269200996d65b7"
    }
   },
   {
