@@ -3,7 +3,7 @@
   "checkpoint": "Qwen4-35B-A3B-UD-Q4_K_XL",
   "name": "Qwen4-35B-A3B",
   "repo": "loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom",
-  "revision": "daec0d16a4881174c5b5969bc1269200996d65b7",
+  "revision": "d538300c47d723158d3137398f89e2db868fa927",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -69,10 +69,10 @@
         },
         "name": "llama.cpp",
         "version": "llamacpp-vulkan/b12973 (59b716523)",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": {
           "kind": "local",
-          "run": "halo3-qwen4-123w-c36fix-f2a000a-9537f789",
+          "run": "halo3-qwen4-123w-hfissue-34e9d4a-7b501f69",
           "url": null
         },
         "metrics": {
@@ -118,7 +118,7 @@
         }
       }
     },
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "llamacpp_build": "b1397",
     "drafting": {
       "loom": "MTP, depth 7",
@@ -126,54 +126,54 @@
     },
     "source": {
       "kind": "local",
-      "run": "halo3-qwen4-123w-c36fix-f2a000a-9537f789",
+      "run": "halo3-qwen4-123w-hfissue-34e9d4a-7b501f69",
       "url": null
     },
     "metrics": {
       "decode": {
-        "loom": 91.6,
+        "loom": 88.0,
         "llamacpp": 54.0,
-        "speedup": 1.7
+        "speedup": 1.63
       },
       "decode_2k": {
-        "loom": 94.3,
+        "loom": 92.0,
         "llamacpp": 55.9,
-        "speedup": 1.69
+        "speedup": 1.65
       },
       "decode_32k": {
-        "loom": 77.6,
+        "loom": 80.2,
         "llamacpp": 49.6,
-        "speedup": 1.56
+        "speedup": 1.62
       },
       "prefill_1k": {
-        "loom": 3164.1,
+        "loom": 3275.4,
         "llamacpp": 1013.1,
-        "speedup": 3.12
+        "speedup": 3.23
       },
       "prefill_2k": {
-        "loom": 3551.2,
+        "loom": 3560.8,
         "llamacpp": 1072.6,
-        "speedup": 3.31
+        "speedup": 3.32
       },
       "prefill_8k": {
-        "loom": 3626.7,
+        "loom": 3937.2,
         "llamacpp": 1114.7,
-        "speedup": 3.25
+        "speedup": 3.53
       },
       "prefill_16k": {
-        "loom": 4052.7,
+        "loom": 4231.4,
         "llamacpp": 1045.8,
-        "speedup": 3.88
+        "speedup": 4.05
       },
       "prefill_32k": {
-        "loom": 4005.4,
+        "loom": 3986.7,
         "llamacpp": 927.9,
-        "speedup": 4.32
+        "speedup": 4.3
       },
       "streams4": {
-        "loom": 207.0,
+        "loom": 205.4,
         "llamacpp": 118.7,
-        "speedup": 1.74
+        "speedup": 1.73
       },
       "spec_acceptance": {
         "loom": null,
@@ -181,24 +181,24 @@
         "speedup": null
       },
       "decode_2k_sampled": {
-        "loom": 93.9,
+        "loom": 93.3,
         "llamacpp": 63.1,
-        "speedup": 1.49
+        "speedup": 1.48
       },
       "decode_32k_sampled": {
-        "loom": 79.3,
+        "loom": 78.9,
         "llamacpp": 52.3,
-        "speedup": 1.52
+        "speedup": 1.51
       },
       "decode_sampled": {
-        "loom": 89.0,
+        "loom": 89.3,
         "llamacpp": 53.2,
-        "speedup": 1.67
+        "speedup": 1.68
       },
       "streams4_sampled": {
-        "loom": 195.4,
+        "loom": 196.8,
         "llamacpp": 117.8,
-        "speedup": 1.66
+        "speedup": 1.67
       }
     },
     "not_applicable": [],
@@ -253,11 +253,11 @@
         }
       }
     },
-    "programs_sha256": "9537f789003a01e9054cbb5bfd2d9d4cc35eb51fecc8b5dd48d5472e7811fbf3"
+    "programs_sha256": "7b501f695dc419fb305e9c1a240c71a435fdbc337aa1283d2dc9477830c14e33"
   },
   "gates": {
     "summary": {
-      "pass": 8,
+      "pass": 9,
       "fail": 0,
       "unknown": 1,
       "n/a": 2
@@ -273,7 +273,8 @@
       "agent_think_off": "pass",
       "sampling": "pass",
       "decision": "n/a",
-      "logits": "n/a"
+      "logits": "n/a",
+      "kl": "pass"
     }
   },
   "primary_device": "strix-halo",
@@ -305,13 +306,13 @@
         },
         {
           "kind": "text",
-          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` (default) commits the preset's memory pool up front (`~51.2 GiB` idle / `~67.7 GiB` peak GTT on `vision-mtp`) for peak prefill throughput. On low-RAM (64 GB) machines, `--pool_backing=elastic` (optionally with `--memory_bytes=48gib`) is available as a user option (`~1.25 GiB` idle / `~50.9 GiB` peak, at `-2%..-12%` cold uncached `8k..256k` prefill cost).\n- **Chat defaults**: thinking is **ON** by default (`reasoning_effort = \"high\"`; pass `\"chat_template_kwargs\": {\"enable_thinking\": false}` to disable), and assistant-final continuation (`continue_final_message`, e.g. `code-debug`) is supported natively."
         }
       ],
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom:vision-mtp --output=Qwen4-35B-A3B-UD-Q4_K_XL-loom",
       "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q4_K_XL-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "daec0d16a4881174c5b5969bc1269200996d65b7"
+      "source_revision": "d538300c47d723158d3137398f89e2db868fa927"
     }
   },
   "shared_request": {
@@ -330,6 +331,6 @@
         "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Not yet supported on the R9700 (owner, Dec 3 2026): RDNA4 kernel variants are in progress and not yet validated on R9700 hardware."
       }
     ],
-    "source_revision": "daec0d16a4881174c5b5969bc1269200996d65b7"
+    "source_revision": "d538300c47d723158d3137398f89e2db868fa927"
   }
 }
