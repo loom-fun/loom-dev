@@ -36896,7 +36896,7 @@ window.LOOM_DATA = {
    "checkpoint": "Qwen4-35B-A3B-UD-Q4_K_XL",
    "name": "Qwen4-35B-A3B",
    "repo": "loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom",
-   "revision": "550754f61a4ae6a02150bf7646ba22ec842f3a55",
+   "revision": "da3648458a5fd85b7e354a98f38bb69aec30bc90",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -36962,10 +36962,10 @@ window.LOOM_DATA = {
       },
       "name": "llama.cpp",
       "version": "llamacpp-vulkan/b12973 (59b716523)",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "source": {
        "kind": "local",
-       "run": "halo3-qwen4-123w-hfissue-34e9d4a-7b501f69",
+       "run": "halo3-qwen4-123w-pr5fix-9d7426d-7fc1b36b",
        "url": null
       },
       "metrics": {
@@ -37011,63 +37011,87 @@ window.LOOM_DATA = {
       }
      }
     },
-    "date": null,
+    "date": "2026-12-12",
     "llamacpp_build": "b1397",
     "drafting": {
      "loom": "MTP, depth 7",
      "llamacpp": "draft-mtp"
     },
-    "source": null,
+    "source": {
+     "kind": "local",
+     "run": "halo3-qwen4-123w-pr5fix-9d7426d-7fc1b36b",
+     "url": null
+    },
     "metrics": {
      "decode": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 93.5,
+      "llamacpp": 54.0,
+      "speedup": 1.73
      },
      "decode_2k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 93.8,
+      "llamacpp": 55.9,
+      "speedup": 1.68
      },
      "decode_32k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 89.7,
+      "llamacpp": 49.6,
+      "speedup": 1.81
      },
      "prefill_1k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 3173.2,
+      "llamacpp": 1013.1,
+      "speedup": 3.13
      },
      "prefill_2k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 3582.3,
+      "llamacpp": 1072.6,
+      "speedup": 3.34
      },
      "prefill_8k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 4066.5,
+      "llamacpp": 1114.7,
+      "speedup": 3.65
      },
      "prefill_16k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 4185.7,
+      "llamacpp": 1045.8,
+      "speedup": 4.0
      },
      "prefill_32k": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 4217.8,
+      "llamacpp": 927.9,
+      "speedup": 4.55
      },
      "streams4": {
-      "loom": null,
-      "llamacpp": null,
-      "speedup": null
+      "loom": 211.2,
+      "llamacpp": 118.7,
+      "speedup": 1.78
      },
      "spec_acceptance": {
       "loom": null,
       "llamacpp": null,
       "speedup": null
+     },
+     "decode_2k_sampled": {
+      "loom": 93.3,
+      "llamacpp": 63.1,
+      "speedup": 1.48
+     },
+     "decode_32k_sampled": {
+      "loom": 86.2,
+      "llamacpp": 52.3,
+      "speedup": 1.65
+     },
+     "decode_sampled": {
+      "loom": 98.0,
+      "llamacpp": 53.2,
+      "speedup": 1.84
+     },
+     "streams4_sampled": {
+      "loom": 202.3,
+      "llamacpp": 117.8,
+      "speedup": 1.72
      }
     },
     "not_applicable": [],
@@ -37122,94 +37146,28 @@ window.LOOM_DATA = {
       }
      }
     },
-    "programs_sha256": "921a6e4cc78d1d51fce74cec609ca9b1b22e0428cb96b1d5b3a7024fbdcfc87a",
-    "historical_programs": [
-     {
-      "date": "2026-12-11",
-      "source": {
-       "kind": "local",
-       "run": "halo3-qwen4-123w-hfissue-34e9d4a-7b501f69",
-       "url": null
-      },
-      "programs_sha256": "7b501f695dc419fb305e9c1a240c71a435fdbc337aa1283d2dc9477830c14e33",
-      "program_identity": "recorded",
-      "metrics": {
-       "decode": {
-        "loom": 88.0,
-        "baseline": 54.0
-       },
-       "decode_2k": {
-        "loom": 92.0,
-        "baseline": 55.9
-       },
-       "decode_2k_sampled": {
-        "loom": 93.3,
-        "baseline": 63.1
-       },
-       "decode_32k": {
-        "loom": 80.2,
-        "baseline": 49.6
-       },
-       "decode_32k_sampled": {
-        "loom": 78.9,
-        "baseline": 52.3
-       },
-       "decode_sampled": {
-        "loom": 89.3,
-        "baseline": 53.2
-       },
-       "prefill_16k": {
-        "loom": 4231.4,
-        "baseline": 1045.8
-       },
-       "prefill_1k": {
-        "loom": 3275.4,
-        "baseline": 1013.1
-       },
-       "prefill_2k": {
-        "loom": 3560.8,
-        "baseline": 1072.6
-       },
-       "prefill_32k": {
-        "loom": 3986.7,
-        "baseline": 927.9
-       },
-       "prefill_8k": {
-        "loom": 3937.2,
-        "baseline": 1114.7
-       },
-       "streams4": {
-        "loom": 205.4,
-        "baseline": 118.7
-       },
-       "streams4_sampled": {
-        "loom": 196.8,
-        "baseline": 117.8
-       }
-      }
-     }
-    ]
+    "programs_sha256": "7fc1b36bcca1e9f0ad7b70aca0f7eef5f61461e7978fe22963cec8c85a6acc07"
    },
    "gates": {
     "summary": {
-     "pass": 0,
+     "pass": 9,
      "fail": 0,
-     "unknown": 10,
+     "unknown": 1,
      "n/a": 2
     },
     "status": {
      "kernel_tests": "unknown",
-     "golden": "unknown",
-     "compare": "unknown",
-     "vision": "unknown",
-     "consistency": "unknown",
-     "spec": "unknown",
-     "agent": "unknown",
-     "agent_think_off": "unknown",
-     "sampling": "unknown",
+     "golden": "pass",
+     "compare": "pass",
+     "vision": "pass",
+     "consistency": "pass",
+     "spec": "pass",
+     "agent": "pass",
+     "agent_think_off": "pass",
+     "sampling": "pass",
      "decision": "n/a",
      "logits": "n/a",
-     "kl": "unknown"
+     "kl": "pass"
     }
    },
    "primary_device": "strix-halo",
@@ -37241,13 +37199,13 @@ window.LOOM_DATA = {
       },
       {
        "kind": "text",
-       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` (default) commits the preset's memory pool up front (`~51.2 GiB` idle / `~67.7 GiB` peak GTT on `vision-mtp`) for peak prefill throughput. On low-RAM (64 GB) machines, `--pool_backing=elastic` (optionally with `--memory_bytes=48gib`) is available as a user option (`~1.25 GiB` idle / `~50.9 GiB` peak, at `-2%..-12%` cold uncached `8k..256k` prefill cost).\n- **Chat defaults**: thinking is **ON** by default (`reasoning_effort = \"high\"`; pass `\"chat_template_kwargs\": {\"enable_thinking\": false}` to disable), and assistant-final continuation (`continue_final_message`, e.g. `code-debug`) is supported natively."
+       "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` (default) commits the preset's memory pool up front (`~51.7 GiB` idle / `~68.2 GiB` peak GTT on `vision-mtp`) for peak prefill throughput. On low-RAM (64 GB) machines, `--pool_backing=elastic` (optionally with `--memory_bytes=48gib`) is available as a user option (`~1.25 GiB` idle / `~50.9 GiB` peak, at `-2%..-12%` cold uncached `8k..256k` prefill cost).\n- **Chat defaults**: thinking is **ON** by default (`reasoning_effort = \"high\"`; pass `\"chat_template_kwargs\": {\"enable_thinking\": false}` to disable), and assistant-final continuation (`continue_final_message`, e.g. `code-debug`) is supported natively."
       }
      ],
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-Q4_K_XL-loom:vision-mtp --output=Qwen4-35B-A3B-UD-Q4_K_XL-loom",
      "serve": "loom-serve --model=Qwen4-35B-A3B-UD-Q4_K_XL-loom '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "550754f61a4ae6a02150bf7646ba22ec842f3a55"
+     "source_revision": "da3648458a5fd85b7e354a98f38bb69aec30bc90"
     }
    },
    "shared_request": {
@@ -37266,7 +37224,7 @@ window.LOOM_DATA = {
       "text": "AMD Radeon AI PRO R9700 (gfx1201, 32 GB): not a target of this package, not measured: Not yet supported on the R9700 (owner, Dec 3 2026): RDNA4 kernel variants are in progress and not yet validated on R9700 hardware."
      }
     ],
-    "source_revision": "550754f61a4ae6a02150bf7646ba22ec842f3a55"
+    "source_revision": "da3648458a5fd85b7e354a98f38bb69aec30bc90"
    }
   },
   {
