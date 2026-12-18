@@ -8,9 +8,10 @@ its performance and gates per GPU (devices.<gpu>): the top-level keys are the pr
 results, else the first GPU that has), identical to what a loom-card/2 card gives, and "primary_device" and "devices"
 (the other GPUs: their results, or the state that says why they have none) are added. A value that isn't
 known is null, never left out. Each summary records the repo and revision it was made from: that is the mapping
-from a summary back to its Hugging Face repo. When two repos ship checkpoints with the same file name, both
-summaries are prefixed with the checkpoint's uploader (unsloth-Qwen3-Coder-30B-A3B-Instruct-Q4_K_M). Summaries of
-repos that are no longer in the org, or are private, are deleted.
+from a summary back to its Hugging Face repo. When two repos ship checkpoints with the same file name from different
+uploaders, both summaries are prefixed with the checkpoint's uploader (unsloth-Qwen3-Coder-30B-A3B-Instruct-Q4_K_M);
+when multiple packages still share a name (same checkpoint and uploader), extra packages are disambiguated with their
+repo name. Summaries of repos that are no longer in the org, or are private, are deleted.
 
     python summarize_info.py [--org loom-fun] [--out summaries]
     python summarize_info.py --check    # list repo -> summary file and what a run would change, write nothing
@@ -610,17 +611,30 @@ def load(api, repo_id):
         return info, None, f"{type(e).__name__}: {e}"
 
 
-def file_names(summaries):
-    """{repo: summary file name}: the checkpoint stem, prefixed with the checkpoint's uploader when it is not unique."""
+def file_names(summaries, existing_names=None):
+    """{repo: summary file name}: the checkpoint stem, prefixed with the checkpoint's uploader when uploaders differ,
+    and disambiguated by package repo name when packages still share a name (keeping a single existing summary's file
+    name when possible)."""
+    existing_names = existing_names or {}
     by_stem = {}
     for s in summaries:
         by_stem.setdefault(s["checkpoint"].lower(), []).append(s)
-    names = {}
     for group in by_stem.values():
-        for s in group:
-            if len(group) > 1:
+        if len(group) > 1 and len({s["weights"]["checkpoint"]["repo"].split("/")[0].lower() for s in group}) > 1:
+            for s in group:
                 s["checkpoint"] = f"{s['weights']['checkpoint']['repo'].split('/')[0]}-{s['checkpoint']}"
-            names[s["repo"]] = s["checkpoint"] + ".json"
+    by_name = {}
+    for s in summaries:
+        by_name.setdefault(s["checkpoint"].lower(), []).append(s)
+    for group in by_name.values():
+        if len(group) > 1:
+            keepers = [s for s in group
+                       if (existing_names.get(s["repo"]) or "").lower() == (s["checkpoint"] + ".json").lower()]
+            keep = keepers[0] if len(keepers) == 1 else None
+            for s in group:
+                if s is not keep:
+                    s["checkpoint"] = f"{s['checkpoint']}-{s['repo'].split('/')[-1]}"
+    names = {s["repo"]: s["checkpoint"] + ".json" for s in summaries}
     seen = {}
     for repo, name in names.items():
         if name.lower() in seen:
@@ -684,8 +698,9 @@ def main():
     if failed:
         print("skipped, these repos have no usable card:\n  " + "\n  ".join(failed), file=sys.stderr)
 
-    names = file_names(summaries)
-    old = {repo: v for repo, v in existing(a.out).items() if repo not in skipped}
+    have = existing(a.out)
+    names = file_names(summaries, {repo: name for repo, (name, _) in have.items()})
+    old = {repo: v for repo, v in have.items() if repo not in skipped}
     os.makedirs(a.out, exist_ok=True)
     for s in summaries:
         with open(os.path.join(a.out, names[s["repo"]]), "w", encoding="utf-8", newline="\n") as f:
