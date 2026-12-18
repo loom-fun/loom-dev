@@ -1,0 +1,266 @@
+{
+  "schema": "loom-summary/1",
+  "checkpoint": "Qwen4-35B-A3B-UD-IQ4_XS",
+  "name": "Qwen4-35B-A3B",
+  "repo": "loom-fun/Qwen4-35B-A3B-UD-IQ4_XS-Loom-780M-890M",
+  "revision": "b143f863ba9c16f728b39cca81faa2b112a13dbc",
+  "status": null,
+  "license": "mit",
+  "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+  },
+  "weights": {
+    "checkpoint": {
+      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+      "file": "UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+      "quant": "UD-IQ4_XS",
+      "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+      "sha256": "9ac1d6d207656af457571f7acd06896f0af1a71c40cd14ea1c99d2c1d2bd1832",
+      "size": 32036540704
+    },
+    "drafter": {
+      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+      "file": "MTP/mtp-Qwen4-35B-A3B-Q4_K.gguf",
+      "quant": "Q4_K"
+    },
+    "projector": null
+  },
+  "serve": {
+    "device": "amdgpu",
+    "memory_bytes": null,
+    "context_tokens": 32768,
+    "rows": 4,
+    "max_tokens": 32768,
+    "presets": [
+      "chat",
+      "chat-25gb",
+      "chat-gfx1150",
+      "chat-gfx1103"
+    ]
+  },
+  "features": {
+    "api": "yes",
+    "audio": "n/a",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "no",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "yes",
+    "sampling": "yes",
+    "speculative_decoding": "yes",
+    "thinking": "yes",
+    "tool_calling": "yes"
+  },
+  "performance": {
+    "date": "2026-12-15",
+    "llamacpp_build": "b1397",
+    "drafting": {
+      "loom": "MTP, depth 3",
+      "llamacpp": null
+    },
+    "source": {
+      "kind": "machine",
+      "run": null,
+      "url": null,
+      "device": {
+        "cpu": "AMD Ryzen AI 9 HX 375 w/ Radeon 890M (HP OmniBook Ultra 14, 32 GB LPDDR5X-7500; local machine hp-omni-1, not a DevLab runner)",
+        "gpu": "AMD Radeon 890M Graphics (gfx1150)",
+        "os": "Ubuntu 26.04.1 LTS, Linux 7.0.0-48-generic"
+      },
+      "hrx_loom": {
+        "artifact_id": null,
+        "branch": "v0.3.0",
+        "hrx_loom": "0.3.0",
+        "hrx_system_sha": "e2c41a720363911c04606ce0f4417e2d55630352",
+        "source": "pypi",
+        "wheel_sha256": "6252bb0df262351175bdb2c4aaca22ffa63d80d791659aa4d2fa5c92a0af426f"
+      }
+    },
+    "metrics": {
+      "decode": {
+        "loom": 33.7,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_2k": {
+        "loom": 40.1,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_1k": {
+        "loom": 631.2,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_2k": {
+        "loom": 704.1,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_8k": {
+        "loom": 673.3,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_16k": {
+        "loom": 632.3,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "streams4": {
+        "loom": 66.1,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "spec_acceptance": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      }
+    },
+    "not_applicable": [],
+    "devlab": {
+      "date": null,
+      "source": null,
+      "metrics": {
+        "decode": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "decode_2k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "decode_32k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_1k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_2k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_8k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_16k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_32k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "streams4": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        }
+      }
+    },
+    "programs_sha256": "f3d23d535f8d5b592863554163531032a869994903d49c107fefbf84fb200126",
+    "named_machine_sources": [
+      {
+        "date": "2026-12-15",
+        "programs_sha256": "f3d23d535f8d5b592863554163531032a869994903d49c107fefbf84fb200126",
+        "source": {
+          "kind": "machine",
+          "run": null,
+          "url": null,
+          "device": {
+            "cpu": "AMD Ryzen AI 9 HX 375 w/ Radeon 890M (HP OmniBook Ultra 14, 32 GB LPDDR5X-7500; local machine hp-omni-1, not a DevLab runner)",
+            "gpu": "AMD Radeon 890M Graphics (gfx1150)",
+            "os": "Ubuntu 26.04.1 LTS, Linux 7.0.0-48-generic"
+          },
+          "hrx_loom": {
+            "artifact_id": null,
+            "branch": "v0.3.0",
+            "hrx_loom": "0.3.0",
+            "hrx_system_sha": "e2c41a720363911c04606ce0f4417e2d55630352",
+            "source": "pypi",
+            "wheel_sha256": "6252bb0df262351175bdb2c4aaca22ffa63d80d791659aa4d2fa5c92a0af426f"
+          }
+        }
+      }
+    ]
+  },
+  "gates": {
+    "summary": {
+      "pass": 5,
+      "fail": 2,
+      "unknown": 2,
+      "n/a": 2
+    },
+    "status": {
+      "kernel_tests": "unknown",
+      "golden": "pass",
+      "compare": "fail",
+      "vision": "n/a",
+      "consistency": "fail",
+      "spec": "pass",
+      "agent": "pass",
+      "agent_think_off": "pass",
+      "sampling": "pass",
+      "decision": "n/a",
+      "logits": "unknown"
+    }
+  },
+  "primary_device": "gfx1150",
+  "remeasure": null,
+  "devices": {},
+  "quickstart": {
+    "gfx1150": {
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Requires a 32 GB machine."
+        },
+        {
+          "kind": "code",
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-IQ4_XS-Loom-780M-890M:chat-25gb --output=Qwen4-35B-A3B\nloom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=25000000000 --pool_backing=elastic --state_slab_bytes=8mib --weight_slab_bytes=64mib"
+        },
+        {
+          "kind": "text",
+          "text": "The `chat-25gb` preset serves up to 32,768 tokens per request within a `--memory_bytes` budget of 25 GB (23.3 GiB).\n\nThe GPU uses system RAM through the GTT, which Linux limits to half of RAM by default. Raise it to 24 GiB (25.8 GB) once, then reboot: `sudo amd-ttm --set 24` (Ubuntu package `amd-debug-tools`).\n\nLoom needs an unlimited locked-memory limit (Ubuntu's default is 8 MiB). Set it once, then log out and back in: `echo '* - memlock unlimited' | sudo tee /etc/security/limits.d/90-memlock.conf`"
+        }
+      ],
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun/Qwen4-35B-A3B-UD-IQ4_XS-Loom-780M-890M:chat-25gb --output=Qwen4-35B-A3B",
+      "serve": "loom-serve --model=Qwen4-35B-A3B '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=25000000000 --pool_backing=elastic --state_slab_bytes=8mib --weight_slab_bytes=64mib",
+      "source_revision": "b143f863ba9c16f728b39cca81faa2b112a13dbc"
+    }
+  },
+  "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+      {
+        "kind": "code",
+        "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Qwen/Qwen4-35B-A3B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
+      }
+    ],
+    "source_revision": "b143f863ba9c16f728b39cca81faa2b112a13dbc"
+  }
+}

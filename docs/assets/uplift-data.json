@@ -1970,6 +1970,15 @@
       "slug": "bartowski-Spark-X2.6-4B-loom"
     },
     {
+      "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-loom/blob/2f38e23654626b4150e233d90df528c55ed53a70/llm_config.json",
+        "version": "0.1.0"
+      },
+      "reports": {},
+      "slug": "DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-loom"
+    },
+    {
       "hasStaging": true,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/ggml-org-Flint-loom/blob/8f0c925c9fa96bc5dcac2e60a030a691ba798647/llm_config.json",
@@ -4096,6 +4105,15 @@
     {
       "hasStaging": true,
       "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Inkling-2-Mini-Loom-780M-890M/blob/2046e7301b29049045fadcaf18d2e2d2405521da/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "Inkling-2-Mini-Loom-780M-890M"
+    },
+    {
+      "hasStaging": true,
+      "productionSdk": {
         "url": "https://huggingface.co/loom-fun/InternScience-Sage-A1.5-loom/blob/2e8c8e2e9c0eadf456930db8ac773c2aad12bdcd/llm_config.json",
         "version": "0.3.0"
       },
@@ -4663,6 +4681,24 @@
       "slug": "lmstudio-community-Ornith-1.0-35B-loom"
     },
     {
+      "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom/blob/db785d3edb895a77bfd2b6e63cd87819823e73a2/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "NemoChonk-Nano-95B-A7B-Preview-loom"
+    },
+    {
+      "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/NemoChonk-Nano-95B-A7B-Preview-safetensors-loom/blob/d52c790715323ea0d2ab40e957ef678dec3e9fd6/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "NemoChonk-Nano-95B-A7B-Preview-safetensors-loom"
+    },
+    {
       "hasStaging": true,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/nvidia-NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-loom/blob/06c3807770bf8c6335ef7a5f90837813a3e7e510/llm_config.json",
@@ -4983,6 +5019,24 @@
       },
       "reports": {},
       "slug": "Qwen-Qwen4-35B-A3B-Q4_K_M-RDNA4-R9700-loom"
+    },
+    {
+      "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-Loom-780M-890M/blob/468555092ec72cf933ab1436a695e89d4b72034f/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "Qwen4-35B-A3B-Loom-780M-890M"
+    },
+    {
+      "hasStaging": true,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Qwen4-35B-A3B-UD-IQ4_XS-Loom-780M-890M/blob/b143f863ba9c16f728b39cca81faa2b112a13dbc/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "Qwen4-35B-A3B-UD-IQ4_XS-Loom-780M-890M"
     },
     {
       "hasStaging": true,

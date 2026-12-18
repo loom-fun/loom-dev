@@ -1,0 +1,320 @@
+{
+  "schema": "loom-summary/1",
+  "checkpoint": "consolidated-00001-of-00004.safetensors",
+  "name": "NemoChonk-Nano-95B-A7B-Preview",
+  "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-safetensors-loom",
+  "revision": "d52c790715323ea0d2ab40e957ef678dec3e9fd6",
+  "status": null,
+  "license": "other",
+  "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+  },
+  "weights": {
+    "checkpoint": {
+      "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "file": "consolidated-00001-of-00004.safetensors",
+      "quant": null,
+      "revision": "9cd610c3f4de49ebdaed5ca745acee74757713d6",
+      "sha256": "f7a6ffbcbe96242076b318ede8d13e9e38564722a32408d8518a8120ba25ba3e",
+      "size": 19998636842
+    },
+    "drafter": null,
+    "projector": {
+      "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "file": "consolidated-00003-of-00004.safetensors",
+      "quant": null
+    }
+  },
+  "serve": {
+    "device": "amdgpu",
+    "memory_bytes": 82943305152,
+    "context_tokens": 1048576,
+    "rows": 4,
+    "max_tokens": 8192,
+    "presets": [
+      "mtp",
+      "chat"
+    ]
+  },
+  "features": {
+    "api": "yes",
+    "audio": "unknown",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "yes",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "yes",
+    "sampling": "yes",
+    "speculative_decoding": "yes",
+    "thinking": "yes",
+    "tool_calling": "yes"
+  },
+  "performance": {
+    "baseline": {
+      "args": null,
+      "differs": [
+        "vLLM ROCm 0.18.0 cannot load mistral_large5 preview checkpoint (requires Mistral's CUDA-only fork)"
+      ],
+      "name": "vLLM",
+      "version": null
+    },
+    "date": "2026-12-18",
+    "llamacpp_build": null,
+    "drafting": {
+      "loom": "MTP, depth 1",
+      "llamacpp": null
+    },
+    "source": {
+      "kind": "machine",
+      "run": null,
+      "url": null,
+      "device": {
+        "cpu": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S (GMKtec EVO-X2, 85 W)",
+        "gpu": "AMD Radeon 8060S Graphics",
+        "os": "Ubuntu 26.10"
+      },
+      "hrx_loom": {
+        "artifact_id": null,
+        "branch": "v0.3.0",
+        "hrx_loom": "0.3.0",
+        "hrx_system_sha": "e2c41a720363911c04606ce0f4417e2d55630352",
+        "source": "pypi",
+        "wheel_sha256": "6252bb0df262351175bdb2c4aaca22ffa63d80d791659aa4d2fa5c92a0af426f"
+      }
+    },
+    "metrics": {
+      "decode": {
+        "loom": 27.8,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      },
+      "decode_2k": {
+        "loom": 29.4,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      },
+      "decode_32k": {
+        "loom": 27.5,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      },
+      "prefill_1k": {
+        "loom": 829.3,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      },
+      "prefill_2k": {
+        "loom": 1166.5,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      },
+      "prefill_8k": {
+        "loom": 1307.3,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      },
+      "prefill_16k": {
+        "loom": 1325.2,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      },
+      "prefill_32k": {
+        "loom": 1319.6,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      },
+      "streams4": {
+        "loom": 53.7,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      },
+      "spec_acceptance": {
+        "loom": 0.784,
+        "llamacpp": null,
+        "speedup": null,
+        "baseline": null
+      }
+    },
+    "not_applicable": [],
+    "devlab": {
+      "date": null,
+      "source": null,
+      "metrics": {
+        "decode": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null,
+          "baseline": null
+        },
+        "decode_2k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null,
+          "baseline": null
+        },
+        "decode_32k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null,
+          "baseline": null
+        },
+        "prefill_1k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null,
+          "baseline": null
+        },
+        "prefill_2k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null,
+          "baseline": null
+        },
+        "prefill_8k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null,
+          "baseline": null
+        },
+        "prefill_16k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null,
+          "baseline": null
+        },
+        "prefill_32k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null,
+          "baseline": null
+        },
+        "streams4": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null,
+          "baseline": null
+        }
+      }
+    },
+    "programs_sha256": "0e9e280862b52d80a87086343c099e93bec8bbe9b900b470f4eca569b9a11284",
+    "named_machine_sources": [
+      {
+        "date": "2026-12-18",
+        "programs_sha256": "0e9e280862b52d80a87086343c099e93bec8bbe9b900b470f4eca569b9a11284",
+        "source": {
+          "kind": "machine",
+          "run": null,
+          "url": null,
+          "device": {
+            "cpu": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S (GMKtec EVO-X2, 85 W)",
+            "gpu": "AMD Radeon 8060S Graphics",
+            "os": "Ubuntu 26.10"
+          },
+          "hrx_loom": {
+            "artifact_id": null,
+            "branch": "v0.3.0",
+            "hrx_loom": "0.3.0",
+            "hrx_system_sha": "e2c41a720363911c04606ce0f4417e2d55630352",
+            "source": "pypi",
+            "wheel_sha256": "6252bb0df262351175bdb2c4aaca22ffa63d80d791659aa4d2fa5c92a0af426f"
+          }
+        }
+      }
+    ]
+  },
+  "gates": {
+    "summary": {
+      "pass": 5,
+      "fail": 0,
+      "unknown": 4,
+      "n/a": 2
+    },
+    "status": {
+      "kernel_tests": "pass",
+      "golden": "unknown",
+      "compare": "unknown",
+      "vision": "unknown",
+      "consistency": "pass",
+      "spec": "pass",
+      "agent": "pass",
+      "agent_think_off": "n/a",
+      "sampling": "pass",
+      "decision": "n/a",
+      "logits": "unknown"
+    }
+  },
+  "primary_device": "strix-halo",
+  "remeasure": {
+    "date": "2026-12-18",
+    "result": "identical",
+    "band": 0,
+    "source": "local",
+    "programs_sha256": "0e9e280862b52d80a87086343c099e93bec8bbe9b900b470f4eca569b9a11284",
+    "carried_programs": [
+      "76c40f579103867be25f46867b5fc86a205f61538147a8243e04c1e22e73b489"
+    ],
+    "proof": "only program/control.loom changed (JSON \\uXXXX unescaping in tool definitions and arguments); all GPU stages byte-identical",
+    "improved": [],
+    "exceptions": [],
+    "previous": null
+  },
+  "devices": {},
+  "quickstart": {
+    "strix-halo": {
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/NemoChonk-Nano-95B-A7B-Preview-safetensors-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly:"
+        },
+        {
+          "kind": "code",
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-safetensors-loom:mtp --output=NemoChonk-Nano-95B-A7B-Preview\nloom-serve --model=NemoChonk-Nano-95B-A7B-Preview '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+        },
+        {
+          "kind": "text",
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n\nThe `chat` preset serves up to 1,048,576 tokens per request with `--pool_backing=fixed`:"
+        },
+        {
+          "kind": "code",
+          "text": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-safetensors-loom:chat --output=NemoChonk-Nano-95B-A7B-Preview\nloom-serve --model=NemoChonk-Nano-95B-A7B-Preview '--device=amdgpu://?completion_spin_ns=4294967295' --preset=chat --pool_backing=fixed"
+        }
+      ],
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-safetensors-loom:mtp --output=NemoChonk-Nano-95B-A7B-Preview",
+      "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+      "source_revision": "d52c790715323ea0d2ab40e957ef678dec3e9fd6"
+    }
+  },
+  "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "In another terminal (`reasoning_effort` is set to `low`):"
+      },
+      {
+        "kind": "code",
+        "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
+      }
+    ],
+    "source_revision": "d52c790715323ea0d2ab40e957ef678dec3e9fd6"
+  }
+}

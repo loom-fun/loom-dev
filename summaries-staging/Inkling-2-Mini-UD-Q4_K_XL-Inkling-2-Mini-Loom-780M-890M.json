@@ -1,0 +1,274 @@
+{
+  "schema": "loom-summary/1",
+  "checkpoint": "Inkling-2-Mini-UD-Q4_K_XL-Inkling-2-Mini-Loom-780M-890M",
+  "name": "Inkling-2-Mini",
+  "repo": "loom-fun-staging/Inkling-2-Mini-Loom-780M-890M",
+  "revision": "bc2e5dcdcd45608391a3f5ab658097f1f6121757",
+  "status": null,
+  "license": "mit",
+  "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+  },
+  "weights": {
+    "checkpoint": {
+      "repo": "unsloth/Inkling-2-Mini-GGUF",
+      "file": "Inkling-2-Mini-UD-Q4_K_XL.gguf",
+      "quant": "UD-Q4_K_XL",
+      "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+      "sha256": "e64276656f072e9b2197a61723667cbdb71da66a716ffd966e572c21088f3cd3",
+      "size": 17629760736
+    },
+    "drafter": {
+      "repo": "unsloth/Inkling-2-Mini-GGUF",
+      "file": "dspark-Inkling-2-Mini-Q8_0.gguf",
+      "quant": "Q8_0"
+    },
+    "projector": {
+      "repo": "unsloth/Inkling-2-Mini-GGUF",
+      "file": "mmproj-F16.gguf",
+      "quant": "F16"
+    }
+  },
+  "serve": {
+    "device": "amdgpu",
+    "memory_bytes": null,
+    "context_tokens": 262144,
+    "rows": 4,
+    "max_tokens": 65536,
+    "presets": [
+      "chat",
+      "chat-gfx1150",
+      "chat-gfx1103",
+      "chat-25gb"
+    ]
+  },
+  "features": {
+    "api": "yes",
+    "audio": "n/a",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "yes",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "yes",
+    "sampling": "yes",
+    "speculative_decoding": "yes",
+    "thinking": "yes",
+    "tool_calling": "yes"
+  },
+  "performance": {
+    "date": "2026-12-14",
+    "llamacpp_build": "b1394",
+    "drafting": {
+      "loom": "DFlash, depth 7",
+      "llamacpp": "draft-dspark, n-max 3"
+    },
+    "source": {
+      "kind": "machine",
+      "run": null,
+      "url": null,
+      "device": {
+        "cpu": "AMD Ryzen AI 9 HX 375 w/ Radeon 890M (HP OmniBook Ultra 14, 32 GB LPDDR5X-7500; local machine hp-omni-1, not a DevLab runner)",
+        "gpu": "AMD Radeon 890M Graphics (gfx1150)",
+        "os": "Ubuntu 26.04.1 LTS, Linux 7.0.0-48-generic"
+      },
+      "hrx_loom": {
+        "artifact_id": null,
+        "branch": "v0.3.0",
+        "hrx_loom": "0.3.0",
+        "hrx_system_sha": "e2c41a720363911c04606ce0f4417e2d55630352",
+        "source": "pypi",
+        "wheel_sha256": "6252bb0df262351175bdb2c4aaca22ffa63d80d791659aa4d2fa5c92a0af426f"
+      }
+    },
+    "metrics": {
+      "decode": {
+        "loom": 27.2,
+        "llamacpp": 10.0,
+        "speedup": 2.72
+      },
+      "decode_2k": {
+        "loom": 22.7,
+        "llamacpp": 14.8,
+        "speedup": 1.53
+      },
+      "decode_32k": {
+        "loom": 19.8,
+        "llamacpp": 10.5,
+        "speedup": 1.89
+      },
+      "prefill_1k": {
+        "loom": 807.1,
+        "llamacpp": 179.7,
+        "speedup": 4.49
+      },
+      "prefill_2k": {
+        "loom": 813.6,
+        "llamacpp": 188.3,
+        "speedup": 4.32
+      },
+      "prefill_8k": {
+        "loom": 811.7,
+        "llamacpp": 183.9,
+        "speedup": 4.41
+      },
+      "prefill_16k": {
+        "loom": 788.6,
+        "llamacpp": 159.7,
+        "speedup": 4.94
+      },
+      "prefill_32k": {
+        "loom": 705.5,
+        "llamacpp": 106.3,
+        "speedup": 6.64
+      },
+      "streams4": {
+        "loom": 41.8,
+        "llamacpp": 22.7,
+        "speedup": 1.84
+      },
+      "spec_acceptance": {
+        "loom": 0.78,
+        "llamacpp": null,
+        "speedup": null
+      }
+    },
+    "not_applicable": [],
+    "devlab": {
+      "date": null,
+      "source": null,
+      "metrics": {
+        "decode": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "decode_2k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "decode_32k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_1k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_2k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_8k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_16k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_32k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "streams4": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        }
+      }
+    },
+    "programs_sha256": "902f0c45a6fef7a12aeda207322dcbdd89ef619964a6b4fd3bf65cd21fa380d1",
+    "named_machine_sources": [
+      {
+        "date": "2026-12-14",
+        "programs_sha256": "902f0c45a6fef7a12aeda207322dcbdd89ef619964a6b4fd3bf65cd21fa380d1",
+        "source": {
+          "kind": "machine",
+          "run": null,
+          "url": null,
+          "device": {
+            "cpu": "AMD Ryzen AI 9 HX 375 w/ Radeon 890M (HP OmniBook Ultra 14, 32 GB LPDDR5X-7500; local machine hp-omni-1, not a DevLab runner)",
+            "gpu": "AMD Radeon 890M Graphics (gfx1150)",
+            "os": "Ubuntu 26.04.1 LTS, Linux 7.0.0-48-generic"
+          },
+          "hrx_loom": {
+            "artifact_id": null,
+            "branch": "v0.3.0",
+            "hrx_loom": "0.3.0",
+            "hrx_system_sha": "e2c41a720363911c04606ce0f4417e2d55630352",
+            "source": "pypi",
+            "wheel_sha256": "6252bb0df262351175bdb2c4aaca22ffa63d80d791659aa4d2fa5c92a0af426f"
+          }
+        }
+      }
+    ]
+  },
+  "gates": {
+    "summary": {
+      "pass": 8,
+      "fail": 0,
+      "unknown": 2,
+      "n/a": 1
+    },
+    "status": {
+      "kernel_tests": "unknown",
+      "golden": "pass",
+      "compare": "pass",
+      "vision": "pass",
+      "consistency": "pass",
+      "spec": "pass",
+      "agent": "pass",
+      "agent_think_off": "pass",
+      "sampling": "pass",
+      "decision": "n/a",
+      "logits": "unknown"
+    }
+  },
+  "primary_device": "gfx1150",
+  "remeasure": null,
+  "devices": {},
+  "quickstart": {
+    "gfx1150": {
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "On the AMD Radeon 890M (gfx1150) and the AMD Radeon 780M (gfx1103):"
+        },
+        {
+          "kind": "code",
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Inkling-2-Mini-Loom-780M-890M:chat-25gb --output=Inkling-2-Mini\nloom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=25000000000 --state_slab_bytes=8mib --weight_slab_bytes=64mib"
+        },
+        {
+          "kind": "text",
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--memory_bytes` sets the serving memory budget for these GPUs.\n- `--state_slab_bytes` sets the allocation slab size for state memory.\n- `--weight_slab_bytes` sets the allocation slab size for weight memory.\n\nOn these GPUs, `--memory_bytes=25000000000` bounds the memory pool: this package serves up to 65,536 tokens per request (its native context is 1,048,576).\n\nThese GPUs' memory is system RAM through the GTT, which Linux sets to half of RAM by default. `--memory_bytes=25000000000` needs a GTT of at least 24 GiB (a 32 GB machine): `sudo amd-ttm --set 24` (Ubuntu package `amd-debug-tools`), then reboot; `cat /sys/class/drm/card*/device/mem_info_gtt_total` shows the size.\n\nSet an unlimited locked-memory limit (Ubuntu's default is 8 MiB, below the 16 MiB buffer Loom pins; on a Radeon 780M the default limit resets the GPU on prompts above about 1,000 tokens): `echo '* - memlock unlimited' | sudo tee /etc/security/limits.d/90-memlock.conf`, then log out and back in; `ulimit -l` shows `unlimited`."
+        }
+      ],
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun-staging/Inkling-2-Mini-Loom-780M-890M:chat-25gb --output=Inkling-2-Mini",
+      "serve": "loom-serve --model=Inkling-2-Mini '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=25000000000 --state_slab_bytes=8mib --weight_slab_bytes=64mib",
+      "source_revision": "bc2e5dcdcd45608391a3f5ab658097f1f6121757"
+    }
+  },
+  "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "In another terminal (optional thinking is turned off):"
+      },
+      {
+        "kind": "code",
+        "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"Inkling-2-Mini\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
+      }
+    ],
+    "source_revision": "bc2e5dcdcd45608391a3f5ab658097f1f6121757"
+  }
+}
