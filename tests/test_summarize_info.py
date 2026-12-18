@@ -411,5 +411,90 @@ class NonLlamaReference(unittest.TestCase):
         self.assertEqual(row['baseline_from']['date'], '2026-11-17')
 
 
+class FileNames(unittest.TestCase):
+    @staticmethod
+    def summary(repo, checkpoint, source_repo):
+        return {"repo": repo, "checkpoint": checkpoint, "weights": {"checkpoint": {"repo": source_repo}}}
+
+    def test_no_collision_keeps_stem(self):
+        items = [
+            self.summary("loom-fun/unsloth-Qwen3-8B-loom", "Qwen3-8B-Q4_K_M", "unsloth/Qwen3-8B-GGUF"),
+            self.summary("loom-fun/bartowski-Flint-loom", "Flint-Q4_K_M", "bartowski/Flint-GGUF"),
+        ]
+        names = S.file_names(items)
+        self.assertEqual(names, {
+            "loom-fun/unsloth-Qwen3-8B-loom": "Qwen3-8B-Q4_K_M.json",
+            "loom-fun/bartowski-Flint-loom": "Flint-Q4_K_M.json",
+        })
+        self.assertEqual([s["checkpoint"] for s in items], ["Qwen3-8B-Q4_K_M", "Flint-Q4_K_M"])
+
+    def test_different_uploaders_keep_uploader_prefix(self):
+        items = [
+            self.summary("loom-fun/unsloth-Qwen3-Coder-loom", "Qwen3-Coder-Q4_K_M", "unsloth/Qwen3-Coder-GGUF"),
+            self.summary("loom-fun/bartowski-Qwen3-Coder-loom", "Qwen3-Coder-Q4_K_M", "bartowski/Qwen3-Coder-GGUF"),
+        ]
+        names = S.file_names(items)
+        self.assertEqual(names, {
+            "loom-fun/unsloth-Qwen3-Coder-loom": "unsloth-Qwen3-Coder-Q4_K_M.json",
+            "loom-fun/bartowski-Qwen3-Coder-loom": "bartowski-Qwen3-Coder-Q4_K_M.json",
+        })
+        self.assertEqual([s["checkpoint"] for s in items],
+                         ["unsloth-Qwen3-Coder-Q4_K_M", "bartowski-Qwen3-Coder-Q4_K_M"])
+
+    def test_same_checkpoint_and_uploader_disambiguates_deterministically(self):
+        def pair():
+            return [
+                self.summary("loom-fun/unsloth-Inkling-2-Mini-loom", "Inkling-2-Mini-UD-Q4_K_XL",
+                             "unsloth/Inkling-2-Mini-GGUF"),
+                self.summary("loom-fun/Inkling-2-Mini-Loom-780M-890M", "Inkling-2-Mini-UD-Q4_K_XL",
+                             "unsloth/Inkling-2-Mini-GGUF"),
+            ]
+
+        # Without existing summaries: both get deterministic repo-based names regardless of input order.
+        forward = S.file_names(pair())
+        reverse = S.file_names(list(reversed(pair())))
+        self.assertEqual(forward, reverse)
+        self.assertEqual(forward, {
+            "loom-fun/unsloth-Inkling-2-Mini-loom": "Inkling-2-Mini-UD-Q4_K_XL-unsloth-Inkling-2-Mini-loom.json",
+            "loom-fun/Inkling-2-Mini-Loom-780M-890M": "Inkling-2-Mini-UD-Q4_K_XL-Inkling-2-Mini-Loom-780M-890M.json",
+        })
+
+        # With an existing summary for one package: keep its current file name and disambiguate the new one.
+        items = pair()
+        existing = {"loom-fun/unsloth-Inkling-2-Mini-loom": "Inkling-2-Mini-UD-Q4_K_XL.json"}
+        names = S.file_names(items, existing)
+        self.assertEqual(names, {
+            "loom-fun/unsloth-Inkling-2-Mini-loom": "Inkling-2-Mini-UD-Q4_K_XL.json",
+            "loom-fun/Inkling-2-Mini-Loom-780M-890M": "Inkling-2-Mini-UD-Q4_K_XL-Inkling-2-Mini-Loom-780M-890M.json",
+        })
+        self.assertEqual([s["checkpoint"] for s in items], [
+            "Inkling-2-Mini-UD-Q4_K_XL",
+            "Inkling-2-Mini-UD-Q4_K_XL-Inkling-2-Mini-Loom-780M-890M",
+        ])
+        # Stable on subsequent runs once both summaries exist on disk.
+        self.assertEqual(S.file_names(pair(), names), names)
+
+        # Mixed case: two uploaders where one uploader also has two packages.
+        mixed = pair() + [
+            self.summary("loom-fun/bartowski-Inkling-2-Mini-loom", "Inkling-2-Mini-UD-Q4_K_XL",
+                         "bartowski/Inkling-2-Mini-GGUF"),
+        ]
+        mixed_names = S.file_names(mixed, {"loom-fun/unsloth-Inkling-2-Mini-loom": "unsloth-Inkling-2-Mini-UD-Q4_K_XL.json"})
+        self.assertEqual(mixed_names, {
+            "loom-fun/unsloth-Inkling-2-Mini-loom": "unsloth-Inkling-2-Mini-UD-Q4_K_XL.json",
+            "loom-fun/Inkling-2-Mini-Loom-780M-890M": "unsloth-Inkling-2-Mini-UD-Q4_K_XL-Inkling-2-Mini-Loom-780M-890M.json",
+            "loom-fun/bartowski-Inkling-2-Mini-loom": "bartowski-Inkling-2-Mini-UD-Q4_K_XL.json",
+        })
+
+    def test_unresolved_collision_still_exits(self):
+        items = [
+            self.summary("org-a/same-pkg", "Inkling-2-Mini-UD-Q4_K_XL", "unsloth/Inkling-2-Mini-GGUF"),
+            self.summary("org-b/same-pkg", "Inkling-2-Mini-UD-Q4_K_XL", "unsloth/Inkling-2-Mini-GGUF"),
+        ]
+        with self.assertRaises(SystemExit) as ctx:
+            S.file_names(items)
+        self.assertIn("map to the same summary", str(ctx.exception))
+
+
 if __name__ == "__main__":
     unittest.main()
