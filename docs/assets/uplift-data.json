@@ -1972,7 +1972,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-loom/blob/876c6e95d98d5a53f81b604a3a101ae7594cc016/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-loom/blob/1452d30f0eb35d9c662918ce7eee338594f47998/llm_config.json",
         "version": "0.1.0"
       },
       "reports": {},
