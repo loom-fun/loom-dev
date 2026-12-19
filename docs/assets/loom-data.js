@@ -15742,7 +15742,7 @@ window.LOOM_DATA = {
    "checkpoint": "NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL",
    "name": "NemoChonk-Nano-95B-A7B-Preview",
    "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom",
-   "revision": "bcbf0fef18b24cb594be970dd7753d1cfe5de079",
+   "revision": "d7abdb56b95e6f542b46dfe6c354befefad24495",
    "status": null,
    "license": "other",
    "service": {
@@ -15807,7 +15807,7 @@ window.LOOM_DATA = {
       "date": "2026-12-18",
       "source": {
        "kind": "local",
-       "run": "evox2-123w-nemochonk-ae9a928-20261219",
+       "run": "evox2-123w-nemochonk-386e74b-20261219",
        "url": null
       },
       "metrics": {
@@ -15861,79 +15861,79 @@ window.LOOM_DATA = {
     },
     "source": {
      "kind": "local",
-     "run": "evox2-123w-nemochonk-ae9a928-20261219",
+     "run": "evox2-123w-nemochonk-386e74b-20261219",
      "url": null
     },
     "metrics": {
      "decode": {
-      "loom": 66.0,
+      "loom": 67.9,
       "llamacpp": 30.2,
-      "speedup": 2.19
-     },
-     "decode_2k": {
-      "loom": 74.9,
-      "llamacpp": 37.2,
-      "speedup": 2.01
-     },
-     "decode_32k": {
-      "loom": 68.5,
-      "llamacpp": 30.4,
       "speedup": 2.25
      },
+     "decode_2k": {
+      "loom": 78.9,
+      "llamacpp": 37.2,
+      "speedup": 2.12
+     },
+     "decode_32k": {
+      "loom": 77.4,
+      "llamacpp": 30.4,
+      "speedup": 2.55
+     },
      "prefill_1k": {
-      "loom": 2156.2,
+      "loom": 2166.2,
       "llamacpp": 613.6,
-      "speedup": 3.51
+      "speedup": 3.53
      },
      "prefill_2k": {
-      "loom": 2491.6,
+      "loom": 2496.8,
       "llamacpp": 628.6,
-      "speedup": 3.96
+      "speedup": 3.97
      },
      "prefill_8k": {
-      "loom": 2615.5,
+      "loom": 2621.1,
       "llamacpp": 629.2,
-      "speedup": 4.16
+      "speedup": 4.17
      },
      "prefill_16k": {
-      "loom": 2675.2,
+      "loom": 2718.3,
       "llamacpp": 604.1,
-      "speedup": 4.43
+      "speedup": 4.5
      },
      "prefill_32k": {
-      "loom": 2632.6,
+      "loom": 2676.0,
       "llamacpp": 554.1,
-      "speedup": 4.75
+      "speedup": 4.83
      },
      "streams4": {
-      "loom": 159.7,
+      "loom": 161.4,
       "llamacpp": 88.8,
-      "speedup": 1.8
+      "speedup": 1.82
      },
      "spec_acceptance": {
-      "loom": 0.656,
+      "loom": 0.56,
       "llamacpp": null,
       "speedup": null
      },
      "decode_2k_sampled": {
-      "loom": 68.9,
+      "loom": 70.8,
       "llamacpp": 30.6,
-      "speedup": 2.25
+      "speedup": 2.31
      },
      "decode_32k_sampled": {
-      "loom": 67.8,
+      "loom": 67.2,
       "llamacpp": 31.6,
-      "speedup": 2.15
+      "speedup": 2.13
      },
      "decode_sampled": {
-      "loom": 60.6,
+      "loom": 60.8,
       "llamacpp": 31.6,
       "speedup": 1.92
      },
      "streams4_sampled": {
-      "loom": 141.7,
+      "loom": 138.4,
       "llamacpp": 87.0,
-      "speedup": 1.63
+      "speedup": 1.59
      }
     },
     "not_applicable": [],
@@ -15988,7 +15988,7 @@ window.LOOM_DATA = {
       }
      }
     },
-    "programs_sha256": "c66c5efb392e7d060d551997e6213e852fac7707a5db6ea2eee0fdd79ce75c78"
+    "programs_sha256": "09779afaed38dacfdfcae49a3e0d0cc873075b643a9616206900961e25b640d1"
    },
    "gates": {
     "summary": {
@@ -16042,7 +16042,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom:chat-1m --output=NemoChonk-Nano-95B-A7B-Preview-loom",
      "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview-loom '--device=amdgpu://?completion_spin_ns=4294967295'",
-     "source_revision": "bcbf0fef18b24cb594be970dd7753d1cfe5de079"
+     "source_revision": "d7abdb56b95e6f542b46dfe6c354befefad24495"
     }
    },
    "shared_request": {
@@ -16057,7 +16057,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "bcbf0fef18b24cb594be970dd7753d1cfe5de079"
+    "source_revision": "d7abdb56b95e6f542b46dfe6c354befefad24495"
    }
   },
   {
