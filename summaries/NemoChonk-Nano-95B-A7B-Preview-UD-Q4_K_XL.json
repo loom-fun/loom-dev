@@ -3,7 +3,7 @@
   "checkpoint": "NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL",
   "name": "NemoChonk-Nano-95B-A7B-Preview",
   "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom",
-  "revision": "fc8bee7877ed31cdff7ffad5da7a50e2c7c02d1c",
+  "revision": "daaf26f501d6b7c213be96c19bb896a1ba95848a",
   "status": null,
   "license": "other",
   "service": {
@@ -68,7 +68,7 @@
         "date": "2026-12-18",
         "source": {
           "kind": "local",
-          "run": "evox2-123w-nemochonk-4964790-20261219",
+          "run": "evox2-123w-nemochonk-ae9a928-20261219",
           "url": null
         },
         "metrics": {
@@ -122,7 +122,7 @@
     },
     "source": {
       "kind": "local",
-      "run": "evox2-123w-nemochonk-4964790-20261219",
+      "run": "evox2-123w-nemochonk-ae9a928-20261219",
       "url": null
     },
     "metrics": {
@@ -249,7 +249,7 @@
         }
       }
     },
-    "programs_sha256": "06556fde6f0d1bb6f7cf68fdebb37ffad537df3467e00769ebcf2c7d9692dc2c"
+    "programs_sha256": "c66c5efb392e7d060d551997e6213e852fac7707a5db6ea2eee0fdd79ce75c78"
   },
   "gates": {
     "summary": {
@@ -303,7 +303,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom:chat-1m --output=NemoChonk-Nano-95B-A7B-Preview-loom",
       "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview-loom '--device=amdgpu://?completion_spin_ns=4294967295'",
-      "source_revision": "fc8bee7877ed31cdff7ffad5da7a50e2c7c02d1c"
+      "source_revision": "daaf26f501d6b7c213be96c19bb896a1ba95848a"
     }
   },
   "shared_request": {
@@ -318,6 +318,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "fc8bee7877ed31cdff7ffad5da7a50e2c7c02d1c"
+    "source_revision": "daaf26f501d6b7c213be96c19bb896a1ba95848a"
   }
 }
