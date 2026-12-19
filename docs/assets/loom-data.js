@@ -15742,7 +15742,7 @@ window.LOOM_DATA = {
    "checkpoint": "NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL",
    "name": "NemoChonk-Nano-95B-A7B-Preview",
    "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom",
-   "revision": "5b1e13a85f894cb8ea0c32e259fe42849f1b7694",
+   "revision": "fc8bee7877ed31cdff7ffad5da7a50e2c7c02d1c",
    "status": null,
    "license": "other",
    "service": {
@@ -15798,17 +15798,16 @@ window.LOOM_DATA = {
    "performance": {
     "baselines": {
      "vulkan": {
-      "args": "llama-server --spec-type draft-mtp --spec-draft-n-max 3 on Unsloth UD-Q4_K_XL (perf.py p4 greedy & T=1 min_p=0.005) + llama-bench pp2048 d=0 (Vulkan PR #35028, 14e7c7ad)",
+      "args": "-m UD-Q4_K_XL -md mtp-Q8_0 --spec-type draft-mtp --spec-draft-n-max 3 -fa on -ctk f16 -ctv f16 -ngl 999 -c 49152 (c4: -np 4 -c 32768)",
       "differs": [
-       "llama-server Vulkan MTP n=3 on Strix Halo (123 W) on Unsloth UD-Q4_K_XL (commit 14e7c7ad, perf.py p4) for decode/code/math/tool/2k + sampled (t1_p1_k0_m0.005); llama-bench cold d=0 for prefill_2k (630.9)",
-       "32k/128k margins omitted as not like-for-like (llama-bench is undrafted & append-only: d=32K pp2048 521.4 / tg128 30.8; d=128K pp2048 354.3 / tg128 27.7 tok/s)"
+       "llama.cpp Vulkan commit 14e7c7ad on Strix Halo (123 W) on Unsloth UD-Q4_K_XL (perf.py p4 + c4_steady.py)"
       ],
       "name": "llama.cpp",
       "version": "llamacpp-vulkan/pr35028-14e7c7ad",
       "date": "2026-12-18",
       "source": {
        "kind": "local",
-       "run": "evox2-123w-nemochonk-9fbe98f-20261218",
+       "run": "evox2-123w-nemochonk-4964790-20261219",
        "url": null
       },
       "metrics": {
@@ -15816,15 +15815,45 @@ window.LOOM_DATA = {
         "llamacpp": 28.5
        },
        "decode_2k": {
-        "llamacpp": 30.6
+        "llamacpp": 36.5
+       },
+       "decode_2k_sampled": {
+        "llamacpp": 29.0
+       },
+       "decode_32k": {
+        "llamacpp": 28.4
+       },
+       "decode_32k_sampled": {
+        "llamacpp": 27.4
+       },
+       "decode_sampled": {
+        "llamacpp": 28.9
+       },
+       "prefill_16k": {
+        "llamacpp": 447.4
+       },
+       "prefill_1k": {
+        "llamacpp": 434.9
        },
        "prefill_2k": {
-        "llamacpp": 630.9
+        "llamacpp": 447.9
+       },
+       "prefill_32k": {
+        "llamacpp": 427.0
+       },
+       "prefill_8k": {
+        "llamacpp": 459.2
+       },
+       "streams4": {
+        "llamacpp": 82.7
+       },
+       "streams4_sampled": {
+        "llamacpp": 79.9
        }
       }
      }
     },
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "llamacpp_build": null,
     "drafting": {
      "loom": "MTP, depth 7",
@@ -15832,54 +15861,54 @@ window.LOOM_DATA = {
     },
     "source": {
      "kind": "local",
-     "run": "evox2-123w-nemochonk-9fbe98f-20261218",
+     "run": "evox2-123w-nemochonk-4964790-20261219",
      "url": null
     },
     "metrics": {
      "decode": {
-      "loom": 65.6,
+      "loom": 66.0,
       "llamacpp": 30.2,
-      "speedup": 2.17
+      "speedup": 2.19
      },
      "decode_2k": {
-      "loom": 72.8,
+      "loom": 74.9,
       "llamacpp": 37.2,
-      "speedup": 1.96
+      "speedup": 2.01
      },
      "decode_32k": {
-      "loom": 67.4,
+      "loom": 68.5,
       "llamacpp": 30.4,
-      "speedup": 2.22
+      "speedup": 2.25
      },
      "prefill_1k": {
-      "loom": 2095.3,
+      "loom": 2156.2,
       "llamacpp": 613.6,
-      "speedup": 3.41
+      "speedup": 3.51
      },
      "prefill_2k": {
-      "loom": 2442.2,
+      "loom": 2491.6,
       "llamacpp": 628.6,
-      "speedup": 3.89
+      "speedup": 3.96
      },
      "prefill_8k": {
-      "loom": 2570.1,
+      "loom": 2615.5,
       "llamacpp": 629.2,
-      "speedup": 4.08
+      "speedup": 4.16
      },
      "prefill_16k": {
-      "loom": 2659.7,
+      "loom": 2675.2,
       "llamacpp": 604.1,
-      "speedup": 4.4
+      "speedup": 4.43
      },
      "prefill_32k": {
-      "loom": 2613.6,
+      "loom": 2632.6,
       "llamacpp": 554.1,
-      "speedup": 4.72
+      "speedup": 4.75
      },
      "streams4": {
-      "loom": 147.9,
+      "loom": 159.7,
       "llamacpp": 88.8,
-      "speedup": 1.67
+      "speedup": 1.8
      },
      "spec_acceptance": {
       "loom": 0.656,
@@ -15887,14 +15916,24 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "decode_2k_sampled": {
-      "loom": 66.9,
+      "loom": 68.9,
       "llamacpp": 30.6,
-      "speedup": 2.19
+      "speedup": 2.25
+     },
+     "decode_32k_sampled": {
+      "loom": 67.8,
+      "llamacpp": 31.6,
+      "speedup": 2.15
      },
      "decode_sampled": {
-      "loom": 58.9,
+      "loom": 60.6,
       "llamacpp": 31.6,
-      "speedup": 1.86
+      "speedup": 1.92
+     },
+     "streams4_sampled": {
+      "loom": 141.7,
+      "llamacpp": 87.0,
+      "speedup": 1.63
      }
     },
     "not_applicable": [],
@@ -15949,7 +15988,7 @@ window.LOOM_DATA = {
       }
      }
     },
-    "programs_sha256": "94f2e30af96c2b5c7026baf9d8365f2f1bd9cf2212a05f594429a7c56e8e0070"
+    "programs_sha256": "06556fde6f0d1bb6f7cf68fdebb37ffad537df3467e00769ebcf2c7d9692dc2c"
    },
    "gates": {
     "summary": {
@@ -16003,7 +16042,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom:chat-1m --output=NemoChonk-Nano-95B-A7B-Preview-loom",
      "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview-loom '--device=amdgpu://?completion_spin_ns=4294967295'",
-     "source_revision": "5b1e13a85f894cb8ea0c32e259fe42849f1b7694"
+     "source_revision": "fc8bee7877ed31cdff7ffad5da7a50e2c7c02d1c"
     }
    },
    "shared_request": {
@@ -16018,7 +16057,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "5b1e13a85f894cb8ea0c32e259fe42849f1b7694"
+    "source_revision": "fc8bee7877ed31cdff7ffad5da7a50e2c7c02d1c"
    }
   },
   {
