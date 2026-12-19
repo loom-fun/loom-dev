@@ -3,7 +3,7 @@
   "checkpoint": "NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL",
   "name": "NemoChonk-Nano-95B-A7B-Preview",
   "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom",
-  "revision": "9810eeed2e3193a67a188fa1400b6d0020ac1b92",
+  "revision": "902eeb6bd2467aef672d6f076e5e9132a869e253",
   "status": null,
   "license": "other",
   "service": {
@@ -62,15 +62,14 @@
         "args": "llama-server --spec-type draft-mtp --spec-draft-n-max 3 on Unsloth UD-Q4_K_XL (perf.py p4 greedy & T=1 min_p=0.005) + llama-bench pp2048 d=0 (Vulkan PR #35028, 14e7c7ad)",
         "differs": [
           "llama-server Vulkan MTP n=3 on Strix Halo (123 W) on Unsloth UD-Q4_K_XL (commit 14e7c7ad, perf.py p4) for decode/code/math/tool/2k + sampled (t1_p1_k0_m0.005); llama-bench cold d=0 for prefill_2k (630.9)",
-          "32k/128k margins omitted as not like-for-like (llama-bench is undrafted & append-only: d=32K pp2048 521.4 / tg128 30.8; d=128K pp2048 354.3 / tg128 27.7 tok/s)",
-          "ROCm/HIP llama.cpp build not supported (ROCm 7.2 clang bug); Vulkan commit 14e7c7ad is the only GPU llama.cpp baseline on Strix Halo"
+          "32k/128k margins omitted as not like-for-like (llama-bench is undrafted & append-only: d=32K pp2048 521.4 / tg128 30.8; d=128K pp2048 354.3 / tg128 27.7 tok/s)"
         ],
         "name": "llama.cpp",
         "version": "llamacpp-vulkan/pr35028-14e7c7ad",
         "date": "2026-12-18",
         "source": {
           "kind": "local",
-          "run": "evox2-123w-nemochonk-a5f0692-20261218",
+          "run": "evox2-123w-nemochonk-757d96d-20261218",
           "url": null
         },
         "metrics": {
@@ -94,69 +93,69 @@
     },
     "source": {
       "kind": "local",
-      "run": "evox2-123w-nemochonk-a5f0692-20261218",
+      "run": "evox2-123w-nemochonk-757d96d-20261218",
       "url": null
     },
     "metrics": {
       "decode": {
-        "loom": 56.9,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 58.0,
+        "llamacpp": 30.2,
+        "speedup": 1.92
       },
       "decode_2k": {
-        "loom": 61.0,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 65.0,
+        "llamacpp": 37.2,
+        "speedup": 1.75
       },
       "decode_32k": {
-        "loom": 54.8,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 60.6,
+        "llamacpp": 30.4,
+        "speedup": 1.99
       },
       "prefill_1k": {
-        "loom": 2075.1,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 2076.6,
+        "llamacpp": 613.6,
+        "speedup": 3.38
       },
       "prefill_2k": {
-        "loom": 2393.5,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 2426.8,
+        "llamacpp": 628.6,
+        "speedup": 3.86
       },
       "prefill_8k": {
-        "loom": 2546.8,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 2569.3,
+        "llamacpp": 629.2,
+        "speedup": 4.08
       },
       "prefill_16k": {
-        "loom": 2582.6,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 2654.7,
+        "llamacpp": 604.1,
+        "speedup": 4.39
       },
       "prefill_32k": {
-        "loom": 2556.7,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 2617.9,
+        "llamacpp": 554.1,
+        "speedup": 4.72
       },
       "streams4": {
-        "loom": 108.2,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 111.6,
+        "llamacpp": 88.8,
+        "speedup": 1.26
       },
       "spec_acceptance": {
-        "loom": 0.664,
+        "loom": 0.656,
         "llamacpp": null,
         "speedup": null
       },
       "decode_2k_sampled": {
-        "loom": 58.7,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 59.6,
+        "llamacpp": 30.6,
+        "speedup": 1.95
       },
       "decode_sampled": {
-        "loom": 50.8,
-        "llamacpp": null,
-        "speedup": null
+        "loom": 52.7,
+        "llamacpp": 31.6,
+        "speedup": 1.67
       }
     },
     "not_applicable": [],
@@ -211,7 +210,7 @@
         }
       }
     },
-    "programs_sha256": "f0fd3cdea6635447b200c21388dcbf91eb74f26c913ae6be0794f579248335bb"
+    "programs_sha256": "6df80b809aafbaf8ed0632db79f825e255ee5ec050a79661c18a43b2333fe921"
   },
   "gates": {
     "summary": {
@@ -265,7 +264,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom:chat-1m --output=NemoChonk-Nano-95B-A7B-Preview-loom",
       "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview-loom '--device=amdgpu://?completion_spin_ns=4294967295'",
-      "source_revision": "9810eeed2e3193a67a188fa1400b6d0020ac1b92"
+      "source_revision": "902eeb6bd2467aef672d6f076e5e9132a869e253"
     }
   },
   "shared_request": {
@@ -280,6 +279,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "9810eeed2e3193a67a188fa1400b6d0020ac1b92"
+    "source_revision": "902eeb6bd2467aef672d6f076e5e9132a869e253"
   }
 }

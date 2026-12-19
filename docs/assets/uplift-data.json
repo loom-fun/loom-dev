@@ -4683,7 +4683,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom/blob/9810eeed2e3193a67a188fa1400b6d0020ac1b92/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom/blob/902eeb6bd2467aef672d6f076e5e9132a869e253/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},
