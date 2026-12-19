@@ -3,7 +3,7 @@
   "checkpoint": "NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL",
   "name": "NemoChonk-Nano-95B-A7B-Preview",
   "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom",
-  "revision": "db785d3edb895a77bfd2b6e63cd87819823e73a2",
+  "revision": "f4be381fb550afffb8acae3f51fd7815fb42c318",
   "status": null,
   "license": "other",
   "service": {
@@ -61,7 +61,7 @@
       "vulkan": {
         "args": "llama-server --spec-type draft-mtp --spec-draft-n-max 3 on Unsloth UD-Q4_K_XL (perf.py p4 greedy & T=1 min_p=0.005) + llama-bench pp2048 d=0 (Vulkan PR #35028, 14e7c7ad)",
         "differs": [
-          "llama-server Vulkan MTP n=3 on halo3 on Unsloth UD-Q4_K_XL (commit 14e7c7ad, perf.py p4) for decode/code/math/tool/2k + sampled (t1_p1_k0_m0.005); llama-bench cold d=0 for prefill_2k (630.9)",
+          "llama-server Vulkan MTP n=3 on Strix Halo (123 W) on Unsloth UD-Q4_K_XL (commit 14e7c7ad, perf.py p4) for decode/code/math/tool/2k + sampled (t1_p1_k0_m0.005); llama-bench cold d=0 for prefill_2k (630.9)",
           "32k/128k margins omitted as not like-for-like (llama-bench is undrafted & append-only: d=32K pp2048 521.4 / tg128 30.8; d=128K pp2048 354.3 / tg128 27.7 tok/s)",
           "ROCm/HIP llama.cpp build not supported (ROCm 7.2 clang bug); Vulkan commit 14e7c7ad is the only GPU llama.cpp baseline on Strix Halo"
         ],
@@ -70,7 +70,7 @@
         "date": "2026-12-18",
         "source": {
           "kind": "local",
-          "run": "halo3-nemochonk-123w-5fbb59f-20261218",
+          "run": "evox2-123w-nemochonk-94d60f3-20261218",
           "url": null
         },
         "metrics": {
@@ -89,22 +89,22 @@
     "date": "2026-12-18",
     "llamacpp_build": null,
     "drafting": {
-      "loom": "MTP, depth 3",
+      "loom": "MTP, depth 7",
       "llamacpp": "draft-mtp, n-max 3"
     },
     "source": {
       "kind": "local",
-      "run": "halo3-nemochonk-123w-5fbb59f-20261218",
+      "run": "evox2-123w-nemochonk-94d60f3-20261218",
       "url": null
     },
     "metrics": {
       "decode": {
-        "loom": 54.6,
+        "loom": 56.9,
         "llamacpp": null,
         "speedup": null
       },
       "decode_2k": {
-        "loom": 57.8,
+        "loom": 61.0,
         "llamacpp": null,
         "speedup": null
       },
@@ -114,47 +114,47 @@
         "speedup": null
       },
       "prefill_1k": {
-        "loom": 1978.2,
+        "loom": 2075.1,
         "llamacpp": null,
         "speedup": null
       },
       "prefill_2k": {
-        "loom": 2308.9,
+        "loom": 2393.5,
         "llamacpp": null,
         "speedup": null
       },
       "prefill_8k": {
-        "loom": 2428.8,
+        "loom": 2546.8,
         "llamacpp": null,
         "speedup": null
       },
       "prefill_16k": {
-        "loom": 2472.6,
+        "loom": 2582.6,
         "llamacpp": null,
         "speedup": null
       },
       "prefill_32k": {
-        "loom": 2440.7,
+        "loom": 2556.7,
         "llamacpp": null,
         "speedup": null
       },
       "streams4": {
-        "loom": 105.7,
+        "loom": 108.2,
         "llamacpp": null,
         "speedup": null
       },
       "spec_acceptance": {
-        "loom": 0.67,
+        "loom": 0.664,
         "llamacpp": null,
         "speedup": null
       },
       "decode_2k_sampled": {
-        "loom": 53.4,
+        "loom": 58.7,
         "llamacpp": null,
         "speedup": null
       },
       "decode_sampled": {
-        "loom": 50.4,
+        "loom": 50.8,
         "llamacpp": null,
         "speedup": null
       }
@@ -211,7 +211,7 @@
         }
       }
     },
-    "programs_sha256": "8da65df244c9c3f4f8fc0d458d5bd24cba82395e99bb21bf605cc7d717b0732c"
+    "programs_sha256": "0f638d866a31e0522ae25515cea7d066b708d03c4a02fcb37933aef8bf5f8161"
   },
   "gates": {
     "summary": {
@@ -265,7 +265,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom:chat-1m --output=NemoChonk-Nano-95B-A7B-Preview-loom",
       "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview-loom '--device=amdgpu://?completion_spin_ns=4294967295'",
-      "source_revision": "db785d3edb895a77bfd2b6e63cd87819823e73a2"
+      "source_revision": "f4be381fb550afffb8acae3f51fd7815fb42c318"
     }
   },
   "shared_request": {
@@ -280,6 +280,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "db785d3edb895a77bfd2b6e63cd87819823e73a2"
+    "source_revision": "f4be381fb550afffb8acae3f51fd7815fb42c318"
   }
 }
