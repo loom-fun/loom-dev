@@ -15742,7 +15742,7 @@ window.LOOM_DATA = {
    "checkpoint": "NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL",
    "name": "NemoChonk-Nano-95B-A7B-Preview",
    "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom",
-   "revision": "ee800f458d87b83f72279e414242cadf5a3337b9",
+   "revision": "5b1e13a85f894cb8ea0c32e259fe42849f1b7694",
    "status": null,
    "license": "other",
    "service": {
@@ -15808,7 +15808,7 @@ window.LOOM_DATA = {
       "date": "2026-12-18",
       "source": {
        "kind": "local",
-       "run": "evox2-123w-nemochonk-6ddb8aa-20261218",
+       "run": "evox2-123w-nemochonk-9fbe98f-20261218",
        "url": null
       },
       "metrics": {
@@ -15832,7 +15832,7 @@ window.LOOM_DATA = {
     },
     "source": {
      "kind": "local",
-     "run": "evox2-123w-nemochonk-6ddb8aa-20261218",
+     "run": "evox2-123w-nemochonk-9fbe98f-20261218",
      "url": null
     },
     "metrics": {
@@ -15949,7 +15949,7 @@ window.LOOM_DATA = {
       }
      }
     },
-    "programs_sha256": "43dd5dcee2037e20baca5d500429362a04b3aae05c2b4d55a3a5860b1c1beb69"
+    "programs_sha256": "94f2e30af96c2b5c7026baf9d8365f2f1bd9cf2212a05f594429a7c56e8e0070"
    },
    "gates": {
     "summary": {
@@ -16003,7 +16003,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom:chat-1m --output=NemoChonk-Nano-95B-A7B-Preview-loom",
      "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview-loom '--device=amdgpu://?completion_spin_ns=4294967295'",
-     "source_revision": "ee800f458d87b83f72279e414242cadf5a3337b9"
+     "source_revision": "5b1e13a85f894cb8ea0c32e259fe42849f1b7694"
     }
    },
    "shared_request": {
@@ -16018,7 +16018,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "ee800f458d87b83f72279e414242cadf5a3337b9"
+    "source_revision": "5b1e13a85f894cb8ea0c32e259fe42849f1b7694"
    }
   },
   {
