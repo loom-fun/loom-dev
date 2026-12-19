@@ -1972,7 +1972,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-loom/blob/2f38e23654626b4150e233d90df528c55ed53a70/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-loom/blob/876c6e95d98d5a53f81b604a3a101ae7594cc016/llm_config.json",
         "version": "0.1.0"
       },
       "reports": {},
@@ -4683,7 +4683,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom/blob/f4be381fb550afffb8acae3f51fd7815fb42c318/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom/blob/9810eeed2e3193a67a188fa1400b6d0020ac1b92/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},
