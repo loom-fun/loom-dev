@@ -15742,7 +15742,7 @@ window.LOOM_DATA = {
    "checkpoint": "NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL",
    "name": "NemoChonk-Nano-95B-A7B-Preview",
    "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom",
-   "revision": "0663d1f8a835a118c47a8f94d846ea52732a7065",
+   "revision": "3adbdf761aaf977468905371897542ef6befb293",
    "status": null,
    "license": "other",
    "service": {
@@ -15807,7 +15807,7 @@ window.LOOM_DATA = {
       "date": "2026-12-18",
       "source": {
        "kind": "local",
-       "run": "evox2-123w-nemochonk-c9850a9-20261220",
+       "run": "evox2-123w-nemochonk-4223496-20261220",
        "url": null
       },
       "metrics": {
@@ -15861,17 +15861,17 @@ window.LOOM_DATA = {
     },
     "source": {
      "kind": "local",
-     "run": "evox2-123w-nemochonk-c9850a9-20261220",
+     "run": "evox2-123w-nemochonk-4223496-20261220",
      "url": null
     },
     "metrics": {
      "decode": {
-      "loom": 68.1,
+      "loom": 68.2,
       "llamacpp": 30.2,
-      "speedup": 2.25
+      "speedup": 2.26
      },
      "decode_2k": {
-      "loom": 79.2,
+      "loom": 79.1,
       "llamacpp": 37.2,
       "speedup": 2.13
      },
@@ -15881,34 +15881,34 @@ window.LOOM_DATA = {
       "speedup": 2.55
      },
      "prefill_1k": {
-      "loom": 2173.2,
+      "loom": 2179.7,
       "llamacpp": 613.6,
-      "speedup": 3.54
+      "speedup": 3.55
      },
      "prefill_2k": {
-      "loom": 2499.7,
+      "loom": 2507.2,
       "llamacpp": 628.6,
-      "speedup": 3.98
+      "speedup": 3.99
      },
      "prefill_8k": {
-      "loom": 2691.1,
+      "loom": 2673.9,
       "llamacpp": 629.2,
-      "speedup": 4.28
+      "speedup": 4.25
      },
      "prefill_16k": {
-      "loom": 2782.8,
+      "loom": 2764.2,
       "llamacpp": 604.1,
-      "speedup": 4.61
+      "speedup": 4.58
      },
      "prefill_32k": {
-      "loom": 2739.8,
+      "loom": 2720.5,
       "llamacpp": 554.1,
-      "speedup": 4.94
+      "speedup": 4.91
      },
      "streams4": {
-      "loom": 164.4,
+      "loom": 163.6,
       "llamacpp": 88.8,
-      "speedup": 1.85
+      "speedup": 1.84
      },
      "spec_acceptance": {
       "loom": 0.56,
@@ -15921,9 +15921,9 @@ window.LOOM_DATA = {
       "speedup": 2.33
      },
      "decode_32k_sampled": {
-      "loom": 67.6,
+      "loom": 68.0,
       "llamacpp": 31.6,
-      "speedup": 2.14
+      "speedup": 2.15
      },
      "decode_sampled": {
       "loom": 61.6,
@@ -15931,9 +15931,9 @@ window.LOOM_DATA = {
       "speedup": 1.95
      },
      "streams4_sampled": {
-      "loom": 154.9,
+      "loom": 150.9,
       "llamacpp": 87.0,
-      "speedup": 1.78
+      "speedup": 1.73
      }
     },
     "not_applicable": [],
@@ -15988,7 +15988,7 @@ window.LOOM_DATA = {
       }
      }
     },
-    "programs_sha256": "ae2551f7ac0f9c9d960f925ab9d849b1d13a0d94f82fbea0a48c24095eb8c604"
+    "programs_sha256": "8933b092c237b2f8606a5462acfe4156d8b70bf8d94c85886ac13d96e734e59c"
    },
    "gates": {
     "summary": {
@@ -16042,7 +16042,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom:chat-1m --output=NemoChonk-Nano-95B-A7B-Preview-loom",
      "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview-loom '--device=amdgpu://?completion_spin_ns=4294967295'",
-     "source_revision": "0663d1f8a835a118c47a8f94d846ea52732a7065"
+     "source_revision": "3adbdf761aaf977468905371897542ef6befb293"
     }
    },
    "shared_request": {
@@ -16057,7 +16057,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "0663d1f8a835a118c47a8f94d846ea52732a7065"
+    "source_revision": "3adbdf761aaf977468905371897542ef6befb293"
    }
   },
   {
