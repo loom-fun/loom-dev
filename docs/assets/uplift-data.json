@@ -2693,7 +2693,7 @@
       "slug": "ggml-org-LFM3-Omni-2B-loom"
     },
     {
-      "hasStaging": false,
+      "hasStaging": true,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/ggml-org-Muse-Glimmer-30B-loom/blob/0b30e4cf1b6c5ccdfd63403e5afcc73c2e6b3fe2/llm_config.json",
         "version": "0.3.0"

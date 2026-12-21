@@ -1,0 +1,807 @@
+{
+  "schema": "loom-summary/1",
+  "checkpoint": "Muse-Glimmer-30B-Q4_K_M",
+  "name": "Muse-Glimmer-30B",
+  "repo": "loom-fun-staging/ggml-org-Muse-Glimmer-30B-loom",
+  "revision": "28bc741799da953f09b3a8299f8fc367b1581e14",
+  "status": null,
+  "license": "mit",
+  "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+  },
+  "weights": {
+    "checkpoint": {
+      "repo": "ggml-org/Muse-Glimmer-30B-GGUF",
+      "file": "Muse-Glimmer-30B-Q4_K_M.gguf",
+      "quant": "Q4_K_M",
+      "revision": "5da9c17514ceb04baf73445648d215272275b114",
+      "sha256": "f37a84eb8eab734d6d17f9a693b1ff95651e8f30ea5f8cff31c295f4c0abee27",
+      "size": 19246214464
+    },
+    "drafter": {
+      "repo": "z-lab/Muse-Glimmer-30B-DFlash2-GGUF",
+      "file": "Muse-Glimmer-30B-DFlash2-Q4_K_M.gguf",
+      "quant": "Q4_K_M"
+    },
+    "projector": {
+      "repo": "ggml-org/Muse-Glimmer-30B-GGUF",
+      "file": "mmproj-Muse-Glimmer-30B-BF16.gguf",
+      "quant": "BF16"
+    }
+  },
+  "serve": {
+    "device": "amdgpu",
+    "memory_bytes": 44000000000,
+    "context_tokens": 131072,
+    "rows": 4,
+    "max_tokens": 4096,
+    "presets": [
+      "chat",
+      "chat-r9700"
+    ]
+  },
+  "features": {
+    "api": "yes",
+    "audio": "n/a",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "yes",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "n/a",
+    "sampling": "yes",
+    "speculative_decoding": "yes",
+    "thinking": "yes",
+    "tool_calling": "yes"
+  },
+  "performance": {
+    "baselines": {
+      "vulkan": {
+        "args": "1-stream rows: -ngl 99 -cram 0 --spec-type draft-dflash --spec-draft-model card:parameter/Muse-Glimmer-30B-DFlash2-Q4_K_M.gguf --spec-draft-n-max 15 -ngld 99 -c 36864 -np 1; 4 streams: -ngl 99 -cram 0 -c 147456 -np 4",
+        "name": "llama.cpp",
+        "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
+        "version": "llamacpp-vulkan/b12211",
+        "date": "2026-11-13",
+        "source": {
+          "kind": "devlab",
+          "run": "43376548212",
+          "url": "https://github.com/loom-fun/loom-skills/actions/runs/43376548212/job/131724300479"
+        },
+        "metrics": {
+          "decode": {
+            "llamacpp": 13.2
+          },
+          "decode_2k": {
+            "llamacpp": 11.4
+          },
+          "decode_32k": {
+            "llamacpp": 12.6
+          },
+          "prefill_16k": {
+            "llamacpp": 285.8
+          },
+          "prefill_1k": {
+            "llamacpp": 281.1
+          },
+          "prefill_2k": {
+            "llamacpp": 291.0
+          },
+          "prefill_32k": {
+            "llamacpp": 272.5
+          },
+          "prefill_8k": {
+            "llamacpp": 290.8
+          },
+          "streams4": {
+            "llamacpp": 44.4
+          }
+        }
+      }
+    },
+    "date": null,
+    "llamacpp_build": "b1374",
+    "drafting": {
+      "loom": "DFlash, depth 3",
+      "llamacpp": "draft-dflash, n-max 15"
+    },
+    "source": null,
+    "metrics": {
+      "decode": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_1k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_8k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_16k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "streams4": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "spec_acceptance": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      }
+    },
+    "not_applicable": [],
+    "devlab": {
+      "date": null,
+      "source": null,
+      "metrics": {
+        "decode": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "decode_2k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "decode_32k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_1k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_2k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_8k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_16k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "prefill_32k": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        },
+        "streams4": {
+          "loom": null,
+          "llamacpp": null,
+          "speedup": null
+        }
+      }
+    },
+    "programs_sha256": "310276fd58b750555074f1330833d6487aaa1abaa3b5b3ded566bd94dc0eddc3",
+    "historical_programs": [
+      {
+        "date": "2026-12-01",
+        "source": {
+          "kind": "devlab",
+          "run": "46569365518",
+          "url": "https://github.com/loom-fun/loom-skills/actions/runs/46569365518"
+        },
+        "programs_sha256": "e3dbadfbe9e9645caf89c30f8fc5746c6fae94653b54ac6e54647c8b74f17dd1",
+        "program_identity": "recorded",
+        "metrics": {
+          "decode": {
+            "loom": 28.19,
+            "baseline": 21.0
+          },
+          "decode_2k": {
+            "loom": 24.15,
+            "baseline": 19.4
+          },
+          "decode_32k": {
+            "loom": 23.3,
+            "baseline": 21.0
+          },
+          "prefill_16k": {
+            "loom": 518.3,
+            "baseline": 373.8
+          },
+          "prefill_1k": {
+            "loom": 497.5,
+            "baseline": 361.0
+          },
+          "prefill_2k": {
+            "loom": 526.6,
+            "baseline": 369.7
+          },
+          "prefill_32k": {
+            "loom": 495.6,
+            "baseline": 357.9
+          },
+          "prefill_8k": {
+            "loom": 524.2,
+            "baseline": 379.2
+          },
+          "spec_acceptance": {
+            "loom": 0.72
+          },
+          "streams4": {
+            "loom": 49.3,
+            "baseline": 40.1
+          }
+        }
+      }
+    ]
+  },
+  "gates": {
+    "summary": {
+      "pass": 0,
+      "fail": 0,
+      "unknown": 112,
+      "n/a": 2
+    },
+    "status": {
+      "kernel_tests": "unknown",
+      "golden": "unknown",
+      "compare": "unknown",
+      "vision": "unknown",
+      "consistency": "unknown",
+      "spec": "unknown",
+      "agent": "unknown",
+      "agent_think_off": "n/a",
+      "sampling": "unknown",
+      "decision": "n/a",
+      "logits": "unknown",
+      "build": "unknown",
+      "compile": "unknown",
+      "context_admit": "unknown",
+      "functional:chat": "unknown",
+      "functional:image_input": "unknown",
+      "functional:tool_calling": "unknown",
+      "kernel:attention_bigpool": "unknown",
+      "kernel:attention_chain": "unknown",
+      "kernel:attention_chain_listed": "unknown",
+      "kernel:attention_chain_lv": "unknown",
+      "kernel:cov_g_mv_q4_k_k33280_r8": "unknown",
+      "kernel:cov_g_mv_q4_k_k33280_t4_r8": "unknown",
+      "kernel:cov_g_mv_q4_k_k4096_q8_r1": "unknown",
+      "kernel:cov_g_mv_q4_k_k4096_t16_q8": "unknown",
+      "kernel:cov_g_mv_q4_k_k4096_t4_q8_r1": "unknown",
+      "kernel:cov_g_mv_q4_k_k4096_t8_q8": "unknown",
+      "kernel:cov_g_mv_q4_k_k6656_q8": "unknown",
+      "kernel:cov_g_mv_q4_k_k6656_swiglu_q8": "unknown",
+      "kernel:cov_g_mv_q4_k_k6656_swiglu_t16_q8": "unknown",
+      "kernel:cov_g_mv_q4_k_k6656_swiglu_t4_q8": "unknown",
+      "kernel:cov_g_mv_q4_k_k6656_swiglu_t4_q8_r4": "unknown",
+      "kernel:cov_g_mv_q4_k_k6656_t16_q8": "unknown",
+      "kernel:cov_g_mv_q4_k_k6656_t4_q8": "unknown",
+      "kernel:cov_g_mv_q4_k_k6656_t8_q8": "unknown",
+      "kernel:cov_g_mv_q6_k_k19968_q8_r8": "unknown",
+      "kernel:cov_g_mv_q6_k_k19968_t16_q8_r32": "unknown",
+      "kernel:cov_g_mv_q6_k_k19968_t4_q8_r8": "unknown",
+      "kernel:cov_g_mv_q6_k_k19968_t8_q8": "unknown",
+      "kernel:cov_g_mv_q6_k_k6656_q8": "unknown",
+      "kernel:cov_g_mv_q6_k_k6656_t16_q8": "unknown",
+      "kernel:cov_g_mv_q6_k_k6656_t4_q8": "unknown",
+      "kernel:cov_g_mv_q6_k_k6656_t8_q8": "unknown",
+      "kernel:embed": "unknown",
+      "kernel:embed_media": "unknown",
+      "kernel:flash_batch_invariant_order": "unknown",
+      "kernel:flash_batch_invariant_order_window": "unknown",
+      "kernel:flash_batch_invariant_s0": "unknown",
+      "kernel:flash_batch_invariant_s5": "unknown",
+      "kernel:flash_batch_invariant_szero": "unknown",
+      "kernel:flash_batch_invariant_window_s0": "unknown",
+      "kernel:flash_batch_invariant_window_s5": "unknown",
+      "kernel:flash_batch_invariant_window_szero": "unknown",
+      "kernel:flash_cut_invariant_c48": "unknown",
+      "kernel:flash_cut_invariant_c53": "unknown",
+      "kernel:flash_cut_invariant_c75": "unknown",
+      "kernel:flash_cut_invariant_window_c48": "unknown",
+      "kernel:flash_cut_invariant_window_c53": "unknown",
+      "kernel:flash_cut_invariant_window_c75": "unknown",
+      "kernel:flash_masked_keys_p0": "unknown",
+      "kernel:flash_masked_keys_p301": "unknown",
+      "kernel:flash_masked_keys_p40": "unknown",
+      "kernel:flash_masked_keys_whole": "unknown",
+      "kernel:flash_prefill": "unknown",
+      "kernel:flash_prefill_rows": "unknown",
+      "kernel:flash_prefill_runs": "unknown",
+      "kernel:flash_prefill_stale": "unknown",
+      "kernel:flash_prefill_window": "unknown",
+      "kernel:gm_q4_k_st_128": "unknown",
+      "kernel:gm_q4_k_st_256": "unknown",
+      "kernel:gm_q4_k_st_512": "unknown",
+      "kernel:gm_q4_k_sw_128": "unknown",
+      "kernel:gm_q4_k_sw_256": "unknown",
+      "kernel:gm_q4_k_sw_512": "unknown",
+      "kernel:gm_q8_0_st_128": "unknown",
+      "kernel:gm_q8_0_st_256": "unknown",
+      "kernel:gm_q8_0_st_512": "unknown",
+      "kernel:head_argmax": "unknown",
+      "kernel:head_spans12": "unknown",
+      "kernel:head_spans16": "unknown",
+      "kernel:logits_export": "unknown",
+      "kernel:mv_blk_0_attn_output_weight_q8_t1": "unknown",
+      "kernel:mv_blk_0_attn_output_weight_q8_t16": "unknown",
+      "kernel:mv_blk_0_attn_output_weight_q8_t4": "unknown",
+      "kernel:mv_blk_0_attn_output_weight_q8_t8": "unknown",
+      "kernel:mv_blk_0_attn_q_weight_q8_t1": "unknown",
+      "kernel:mv_blk_0_attn_q_weight_q8_t16": "unknown",
+      "kernel:mv_blk_0_attn_q_weight_q8_t4": "unknown",
+      "kernel:mv_blk_0_attn_q_weight_q8_t8": "unknown",
+      "kernel:mv_blk_0_ffn_down_weight_q8_t1": "unknown",
+      "kernel:mv_blk_0_ffn_down_weight_q8_t16": "unknown",
+      "kernel:mv_blk_0_ffn_down_weight_q8_t4": "unknown",
+      "kernel:mv_blk_0_ffn_down_weight_q8_t8": "unknown",
+      "kernel:mvpair_attn_q_t16": "unknown",
+      "kernel:mvpair_attn_q_t8": "unknown",
+      "kernel:mvsw_ref_t1": "unknown",
+      "kernel:mvsw_same_t16": "unknown",
+      "kernel:mvsw_same_t8": "unknown",
+      "kernel:pan_plain": "unknown",
+      "kernel:pan_plain_lv": "unknown",
+      "kernel:post_add_norm_rs": "unknown",
+      "kernel:post_add_norm_rs_live": "unknown",
+      "kernel:post_add_norm_rs_live_lv": "unknown",
+      "kernel:propose_head_q4": "unknown",
+      "kernel:qk_rope": "unknown",
+      "kernel:row_scale_f16": "unknown",
+      "kernel:row_scale_f16_live": "unknown",
+      "kernel:row_scale_f16_live_all": "unknown",
+      "kernel:row_scale_f16_live_all_lv": "unknown",
+      "kernel:spec_accept": "unknown",
+      "kernel:spec_accept_mixed": "unknown",
+      "kernel:spec_rmsnorm": "unknown",
+      "kernel:spec_rows": "unknown",
+      "kernel:spec_token_info": "unknown"
+    }
+  },
+  "primary_device": "strix-halo",
+  "remeasure": null,
+  "devices": {
+    "radeon-r9700": {
+      "state": null,
+      "remeasure": null,
+      "memory_bytes": 34000000000,
+      "context_tokens": 32768,
+      "performance": {
+        "baselines": {
+          "vulkan": {
+            "args": "-ngl 99 -cram 0 --spec-type draft-dflash --spec-draft-model card:parameter/Muse-Glimmer-30B-DFlash2-Q4_K_M.gguf --spec-draft-n-max 15 -ngld 99 -c 36864 -np 1",
+            "name": "llama.cpp",
+            "sha256": "9759acd293d3738f39d3ceed740bd3125d87dfb492ef8c4f00114d3393d37942",
+            "version": "llamacpp-vulkan/b12211",
+            "date": "2026-11-14",
+            "source": {
+              "kind": "devlab",
+              "run": "43633469234",
+              "url": "https://github.com/loom-fun/loom-skills/actions/runs/43633469234/job/132565087899"
+            },
+            "metrics": {
+              "decode": {
+                "llamacpp": 33.8
+              },
+              "decode_2k": {
+                "llamacpp": 35.5
+              },
+              "decode_32k": {
+                "llamacpp": 38.8
+              },
+              "prefill_16k": {
+                "llamacpp": 894.5
+              },
+              "prefill_1k": {
+                "llamacpp": 840.7
+              },
+              "prefill_2k": {
+                "llamacpp": 877.3
+              },
+              "prefill_32k": {
+                "llamacpp": 855.7
+              },
+              "prefill_8k": {
+                "llamacpp": 902.2
+              },
+              "streams4": {
+                "llamacpp": 114.2
+              }
+            }
+          }
+        },
+        "date": null,
+        "llamacpp_build": "b1375",
+        "drafting": {
+          "loom": "DFlash, depth 3",
+          "llamacpp": "draft-dflash, n-max 15"
+        },
+        "source": null,
+        "metrics": {
+          "decode": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          },
+          "decode_2k": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          },
+          "decode_32k": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          },
+          "prefill_1k": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          },
+          "prefill_2k": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          },
+          "prefill_8k": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          },
+          "prefill_16k": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          },
+          "prefill_32k": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          },
+          "streams4": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          },
+          "spec_acceptance": {
+            "loom": null,
+            "llamacpp": null,
+            "speedup": null
+          }
+        },
+        "not_applicable": [],
+        "devlab": {
+          "date": null,
+          "source": null,
+          "metrics": {
+            "decode": {
+              "loom": null,
+              "llamacpp": null,
+              "speedup": null
+            },
+            "decode_2k": {
+              "loom": null,
+              "llamacpp": null,
+              "speedup": null
+            },
+            "decode_32k": {
+              "loom": null,
+              "llamacpp": null,
+              "speedup": null
+            },
+            "prefill_1k": {
+              "loom": null,
+              "llamacpp": null,
+              "speedup": null
+            },
+            "prefill_2k": {
+              "loom": null,
+              "llamacpp": null,
+              "speedup": null
+            },
+            "prefill_8k": {
+              "loom": null,
+              "llamacpp": null,
+              "speedup": null
+            },
+            "prefill_16k": {
+              "loom": null,
+              "llamacpp": null,
+              "speedup": null
+            },
+            "prefill_32k": {
+              "loom": null,
+              "llamacpp": null,
+              "speedup": null
+            },
+            "streams4": {
+              "loom": null,
+              "llamacpp": null,
+              "speedup": null
+            }
+          }
+        },
+        "programs_sha256": "310276fd58b750555074f1330833d6487aaa1abaa3b5b3ded566bd94dc0eddc3",
+        "historical_programs": [
+          {
+            "date": "2026-12-01",
+            "source": {
+              "kind": "devlab",
+              "run": "46569365518",
+              "url": "https://github.com/loom-fun/loom-skills/actions/runs/46569365518"
+            },
+            "programs_sha256": "e3dbadfbe9e9645caf89c30f8fc5746c6fae94653b54ac6e54647c8b74f17dd1",
+            "program_identity": "recorded",
+            "metrics": {
+              "decode": {
+                "loom": 72.74,
+                "baseline": 54.8
+              },
+              "decode_2k": {
+                "loom": 61.19,
+                "baseline": 54.5
+              },
+              "decode_32k": {
+                "loom": 61.6,
+                "baseline": 55.0
+              },
+              "prefill_16k": {
+                "loom": 1785.8,
+                "baseline": 1349.5
+              },
+              "prefill_1k": {
+                "loom": 1653.8,
+                "baseline": 1265.8
+              },
+              "prefill_2k": {
+                "loom": 1803.2,
+                "baseline": 1315.7
+              },
+              "prefill_32k": {
+                "loom": 1711.6,
+                "baseline": 1287.4
+              },
+              "prefill_8k": {
+                "loom": 1791.3,
+                "baseline": 1369.7
+              },
+              "spec_acceptance": {
+                "loom": 0.73
+              },
+              "streams4": {
+                "loom": 128.7,
+                "baseline": 87.4
+              }
+            }
+          }
+        ]
+      },
+      "gates": {
+        "summary": {
+          "pass": 0,
+          "fail": 0,
+          "unknown": 112,
+          "n/a": 2
+        },
+        "status": {
+          "kernel_tests": "unknown",
+          "golden": "unknown",
+          "compare": "unknown",
+          "vision": "unknown",
+          "consistency": "unknown",
+          "spec": "unknown",
+          "agent": "unknown",
+          "agent_think_off": "n/a",
+          "sampling": "unknown",
+          "decision": "n/a",
+          "logits": "unknown",
+          "build": "unknown",
+          "compile": "unknown",
+          "context_admit": "unknown",
+          "functional:chat": "unknown",
+          "functional:image_input": "unknown",
+          "functional:tool_calling": "unknown",
+          "kernel:attention_bigpool": "unknown",
+          "kernel:attention_chain": "unknown",
+          "kernel:attention_chain_listed": "unknown",
+          "kernel:attention_chain_lv": "unknown",
+          "kernel:cov_g_mv_q4_k_k33280_r8": "unknown",
+          "kernel:cov_g_mv_q4_k_k33280_t4_r8": "unknown",
+          "kernel:cov_g_mv_q4_k_k4096_q8_r1": "unknown",
+          "kernel:cov_g_mv_q4_k_k4096_t16_q8": "unknown",
+          "kernel:cov_g_mv_q4_k_k4096_t4_q8_r1": "unknown",
+          "kernel:cov_g_mv_q4_k_k4096_t8_q8": "unknown",
+          "kernel:cov_g_mv_q4_k_k6656_q8": "unknown",
+          "kernel:cov_g_mv_q4_k_k6656_swiglu_q8": "unknown",
+          "kernel:cov_g_mv_q4_k_k6656_swiglu_t16_q8": "unknown",
+          "kernel:cov_g_mv_q4_k_k6656_swiglu_t4_q8": "unknown",
+          "kernel:cov_g_mv_q4_k_k6656_swiglu_t4_q8_r4": "unknown",
+          "kernel:cov_g_mv_q4_k_k6656_t16_q8": "unknown",
+          "kernel:cov_g_mv_q4_k_k6656_t4_q8": "unknown",
+          "kernel:cov_g_mv_q4_k_k6656_t8_q8": "unknown",
+          "kernel:cov_g_mv_q6_k_k19968_q8_r8": "unknown",
+          "kernel:cov_g_mv_q6_k_k19968_t16_q8_r32": "unknown",
+          "kernel:cov_g_mv_q6_k_k19968_t4_q8_r8": "unknown",
+          "kernel:cov_g_mv_q6_k_k19968_t8_q8": "unknown",
+          "kernel:cov_g_mv_q6_k_k6656_q8": "unknown",
+          "kernel:cov_g_mv_q6_k_k6656_t16_q8": "unknown",
+          "kernel:cov_g_mv_q6_k_k6656_t4_q8": "unknown",
+          "kernel:cov_g_mv_q6_k_k6656_t8_q8": "unknown",
+          "kernel:embed": "unknown",
+          "kernel:embed_media": "unknown",
+          "kernel:flash_batch_invariant_order": "unknown",
+          "kernel:flash_batch_invariant_order_window": "unknown",
+          "kernel:flash_batch_invariant_s0": "unknown",
+          "kernel:flash_batch_invariant_s5": "unknown",
+          "kernel:flash_batch_invariant_szero": "unknown",
+          "kernel:flash_batch_invariant_window_s0": "unknown",
+          "kernel:flash_batch_invariant_window_s5": "unknown",
+          "kernel:flash_batch_invariant_window_szero": "unknown",
+          "kernel:flash_cut_invariant_c48": "unknown",
+          "kernel:flash_cut_invariant_c53": "unknown",
+          "kernel:flash_cut_invariant_c75": "unknown",
+          "kernel:flash_cut_invariant_window_c48": "unknown",
+          "kernel:flash_cut_invariant_window_c53": "unknown",
+          "kernel:flash_cut_invariant_window_c75": "unknown",
+          "kernel:flash_masked_keys_p0": "unknown",
+          "kernel:flash_masked_keys_p301": "unknown",
+          "kernel:flash_masked_keys_p40": "unknown",
+          "kernel:flash_masked_keys_whole": "unknown",
+          "kernel:flash_prefill": "unknown",
+          "kernel:flash_prefill_rows": "unknown",
+          "kernel:flash_prefill_runs": "unknown",
+          "kernel:flash_prefill_stale": "unknown",
+          "kernel:flash_prefill_window": "unknown",
+          "kernel:gm_q4_k_st_128": "unknown",
+          "kernel:gm_q4_k_st_256": "unknown",
+          "kernel:gm_q4_k_st_512": "unknown",
+          "kernel:gm_q4_k_sw_128": "unknown",
+          "kernel:gm_q4_k_sw_256": "unknown",
+          "kernel:gm_q4_k_sw_512": "unknown",
+          "kernel:gm_q8_0_st_128": "unknown",
+          "kernel:gm_q8_0_st_256": "unknown",
+          "kernel:gm_q8_0_st_512": "unknown",
+          "kernel:head_argmax": "unknown",
+          "kernel:head_spans12": "unknown",
+          "kernel:head_spans16": "unknown",
+          "kernel:logits_export": "unknown",
+          "kernel:mv_blk_0_attn_output_weight_q8_t1": "unknown",
+          "kernel:mv_blk_0_attn_output_weight_q8_t16": "unknown",
+          "kernel:mv_blk_0_attn_output_weight_q8_t4": "unknown",
+          "kernel:mv_blk_0_attn_output_weight_q8_t8": "unknown",
+          "kernel:mv_blk_0_attn_q_weight_q8_t1": "unknown",
+          "kernel:mv_blk_0_attn_q_weight_q8_t16": "unknown",
+          "kernel:mv_blk_0_attn_q_weight_q8_t4": "unknown",
+          "kernel:mv_blk_0_attn_q_weight_q8_t8": "unknown",
+          "kernel:mv_blk_0_ffn_down_weight_q8_t1": "unknown",
+          "kernel:mv_blk_0_ffn_down_weight_q8_t16": "unknown",
+          "kernel:mv_blk_0_ffn_down_weight_q8_t4": "unknown",
+          "kernel:mv_blk_0_ffn_down_weight_q8_t8": "unknown",
+          "kernel:mvpair_attn_q_t16": "unknown",
+          "kernel:mvpair_attn_q_t8": "unknown",
+          "kernel:mvsw_ref_t1": "unknown",
+          "kernel:mvsw_same_t16": "unknown",
+          "kernel:mvsw_same_t8": "unknown",
+          "kernel:pan_plain": "unknown",
+          "kernel:pan_plain_lv": "unknown",
+          "kernel:post_add_norm_rs": "unknown",
+          "kernel:post_add_norm_rs_live": "unknown",
+          "kernel:post_add_norm_rs_live_lv": "unknown",
+          "kernel:propose_head_q4": "unknown",
+          "kernel:qk_rope": "unknown",
+          "kernel:row_scale_f16": "unknown",
+          "kernel:row_scale_f16_live": "unknown",
+          "kernel:row_scale_f16_live_all": "unknown",
+          "kernel:row_scale_f16_live_all_lv": "unknown",
+          "kernel:spec_accept": "unknown",
+          "kernel:spec_accept_mixed": "unknown",
+          "kernel:spec_rmsnorm": "unknown",
+          "kernel:spec_rows": "unknown",
+          "kernel:spec_token_info": "unknown"
+        }
+      }
+    }
+  },
+  "quickstart": {
+    "strix-halo": {
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun-staging/ggml-org-Muse-Glimmer-30B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
+        },
+        {
+          "kind": "code",
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/ggml-org-Muse-Glimmer-30B-loom:chat --output=final\nloom-serve --model=final '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+        },
+        {
+          "kind": "text",
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+        }
+      ],
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun-staging/ggml-org-Muse-Glimmer-30B-loom:chat --output=final",
+      "serve": "loom-serve --model=final '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+      "source_revision": "28bc741799da953f09b3a8299f8fc367b1581e14"
+    },
+    "radeon-r9700": {
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun-staging/ggml-org-Muse-Glimmer-30B-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly, open your GPU and copy its commands:"
+        },
+        {
+          "kind": "code",
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/ggml-org-Muse-Glimmer-30B-loom:chat-r9700 --output=final\nloom-serve --model=final '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+        },
+        {
+          "kind": "text",
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing.\n\nOn this GPU, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 32,768 tokens per request (its native context is 131,072)."
+        }
+      ],
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun-staging/ggml-org-Muse-Glimmer-30B-loom:chat-r9700 --output=final",
+      "serve": "loom-serve --model=final '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+      "source_revision": "28bc741799da953f09b3a8299f8fc367b1581e14"
+    }
+  },
+  "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "In another terminal:"
+      },
+      {
+        "kind": "code",
+        "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+      }
+    ],
+    "source_revision": "28bc741799da953f09b3a8299f8fc367b1581e14"
+  }
+}
