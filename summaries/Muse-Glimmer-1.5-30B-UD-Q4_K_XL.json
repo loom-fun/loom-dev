@@ -1,0 +1,238 @@
+{
+  "schema": "loom-summary/1",
+  "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL",
+  "name": "Muse-Glimmer-1.5-30B",
+  "repo": "loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom",
+  "revision": "63dcdf87492e4cff6682b37c10eeb7457df32780",
+  "status": null,
+  "license": "apache-2.0",
+  "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+  },
+  "weights": {
+    "checkpoint": {
+      "repo": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "file": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf",
+      "quant": "UD-Q4_K_XL",
+      "revision": "3fd47b689ebdc2e160b537717cae869a85e1811a",
+      "sha256": "638bff03d01a73b9a6efb869f8044e629f42664e947d1fc41956cdc192d584fa",
+      "size": 15686273120
+    },
+    "drafter": {
+      "repo": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "file": "dflash-Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+      "quant": "Q4_K_M"
+    },
+    "projector": null
+  },
+  "serve": {
+    "device": "amdgpu",
+    "memory_bytes": 65000000000,
+    "context_tokens": 524288,
+    "rows": 4,
+    "max_tokens": 4096,
+    "presets": [
+      "chat"
+    ]
+  },
+  "features": {
+    "api": "yes",
+    "audio": "n/a",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "no",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "yes",
+    "sampling": "yes",
+    "speculative_decoding": "yes",
+    "thinking": "yes",
+    "tool_calling": "yes"
+  },
+  "performance": {
+    "date": null,
+    "llamacpp_build": "b1414",
+    "drafting": {
+      "loom": "DFlash, depth 7",
+      "llamacpp": "draft-dflash, n-max 15"
+    },
+    "source": null,
+    "metrics": {
+      "decode": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_1k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_8k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_16k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "streams4": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "spec_acceptance": {
+        "loom": 0.52,
+        "llamacpp": null,
+        "speedup": null
+      }
+    },
+    "not_applicable": [],
+    "devlab": {
+      "date": "2026-12-21",
+      "source": {
+        "kind": "devlab",
+        "run": "50884871495",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/50884871495/job/157065859854"
+      },
+      "metrics": {
+        "decode": {
+          "loom": 35.8,
+          "llamacpp": 28.2,
+          "speedup": 1.27
+        },
+        "decode_2k": {
+          "loom": 35.6,
+          "llamacpp": 33.0,
+          "speedup": 1.08
+        },
+        "decode_32k": {
+          "loom": 25.8,
+          "llamacpp": 26.2,
+          "speedup": 0.98
+        },
+        "prefill_1k": {
+          "loom": 498.1,
+          "llamacpp": 378.4,
+          "speedup": 1.32
+        },
+        "prefill_2k": {
+          "loom": 517.4,
+          "llamacpp": 351.7,
+          "speedup": 1.47
+        },
+        "prefill_8k": {
+          "loom": 530.6,
+          "llamacpp": 378.1,
+          "speedup": 1.4
+        },
+        "prefill_16k": {
+          "loom": 522.2,
+          "llamacpp": 344.4,
+          "speedup": 1.52
+        },
+        "prefill_32k": {
+          "loom": 496.8,
+          "llamacpp": 314.4,
+          "speedup": 1.58
+        },
+        "streams4": {
+          "loom": 54.8,
+          "llamacpp": 46.5,
+          "speedup": 1.18
+        }
+      }
+    },
+    "programs_sha256": "e2a431f30f2f59b2e385e6cec22b0af94659a324a0527f065f2b45d21b073a56"
+  },
+  "gates": {
+    "summary": {
+      "pass": 6,
+      "fail": 0,
+      "unknown": 2,
+      "n/a": 3
+    },
+    "status": {
+      "kernel_tests": "unknown",
+      "golden": "pass",
+      "compare": "pass",
+      "vision": "n/a",
+      "consistency": "pass",
+      "spec": "pass",
+      "agent": "pass",
+      "agent_think_off": "n/a",
+      "sampling": "pass",
+      "decision": "n/a",
+      "logits": "unknown"
+    }
+  },
+  "primary_device": "strix-halo",
+  "remeasure": null,
+  "devices": {},
+  "quickstart": {
+    "strix-halo": {
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "With [Lemonade](https://lemonade-server.ai/docs/guide/install/):"
+        },
+        {
+          "kind": "code",
+          "text": "lemonade pull loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom"
+        },
+        {
+          "kind": "text",
+          "text": "To run with `loom-serve` directly:"
+        },
+        {
+          "kind": "code",
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat --output=Muse-Glimmer-1.5-30B\nloom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+        },
+        {
+          "kind": "text",
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--pool_backing=fixed` commits the preset's memory pool up front instead of growing elastic backing."
+        }
+      ],
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat --output=Muse-Glimmer-1.5-30B",
+      "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
+      "source_revision": "63dcdf87492e4cff6682b37c10eeb7457df32780"
+    }
+  },
+  "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "In another terminal (`reasoning_effort` is set to `low`):"
+      },
+      {
+        "kind": "code",
+        "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-1.5-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
+      }
+    ],
+    "source_revision": "63dcdf87492e4cff6682b37c10eeb7457df32780"
+  }
+}

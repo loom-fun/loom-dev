@@ -3,7 +3,7 @@
   "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL",
   "name": "Muse-Glimmer-1.5-30B",
   "repo": "loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom",
-  "revision": "1cac075dbdd8f99f9ea0c7a8d15a0753717c8e3b",
+  "revision": "9f5c7a950c57a40908cc89438a5ac45e7444704f",
   "status": null,
   "license": "mit",
   "service": {
@@ -44,7 +44,7 @@
     "image_input": "no",
     "max_output_tokens": "yes",
     "reasoning_effort": "yes",
-    "sampling": "no",
+    "sampling": "yes",
     "speculative_decoding": "yes",
     "thinking": "yes",
     "tool_calling": "yes"
@@ -114,54 +114,54 @@
       "date": "2026-12-21",
       "source": {
         "kind": "devlab",
-        "run": "50856232363",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/50856232363/job/156965925645"
+        "run": "50909534214",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/50909534214/job/157150476525"
       },
       "metrics": {
         "decode": {
-          "loom": 87.9,
+          "loom": 88.2,
           "llamacpp": 74.6,
           "speedup": 1.18
         },
         "decode_2k": {
-          "loom": 140.4,
-          "llamacpp": 196.9,
-          "speedup": 0.71
+          "loom": 90.2,
+          "llamacpp": 86.3,
+          "speedup": 1.05
         },
         "decode_32k": {
-          "loom": 66.8,
-          "llamacpp": 70.7,
+          "loom": 67.0,
+          "llamacpp": 71.0,
           "speedup": 0.94
         },
         "prefill_1k": {
-          "loom": 1691.7,
-          "llamacpp": 1264.8,
+          "loom": 1701.1,
+          "llamacpp": 1265.9,
           "speedup": 1.34
         },
         "prefill_2k": {
-          "loom": 1772.6,
-          "llamacpp": 1298.3,
+          "loom": 1785.0,
+          "llamacpp": 1307.4,
           "speedup": 1.37
         },
         "prefill_8k": {
-          "loom": 1834.6,
-          "llamacpp": 1346.1,
+          "loom": 1846.9,
+          "llamacpp": 1354.1,
           "speedup": 1.36
         },
         "prefill_16k": {
-          "loom": 1819.4,
-          "llamacpp": 1326.7,
+          "loom": 1832.9,
+          "llamacpp": 1336.7,
           "speedup": 1.37
         },
         "prefill_32k": {
-          "loom": 1733.2,
-          "llamacpp": 1281.1,
+          "loom": 1745.2,
+          "llamacpp": 1289.5,
           "speedup": 1.35
         },
         "streams4": {
-          "loom": 142.9,
-          "llamacpp": 141.8,
-          "speedup": 1.01
+          "loom": 144.0,
+          "llamacpp": 144.9,
+          "speedup": 0.99
         }
       }
     },
@@ -169,8 +169,8 @@
   },
   "gates": {
     "summary": {
-      "pass": 6,
-      "fail": 1,
+      "pass": 7,
+      "fail": 0,
       "unknown": 1,
       "n/a": 3
     },
@@ -183,7 +183,7 @@
       "spec": "pass",
       "agent": "pass",
       "agent_think_off": "n/a",
-      "sampling": "fail",
+      "sampling": "pass",
       "decision": "n/a",
       "logits": "unknown"
     }
@@ -218,7 +218,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom:chat --output=Muse-Glimmer-1.5-30B",
       "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "1cac075dbdd8f99f9ea0c7a8d15a0753717c8e3b"
+      "source_revision": "9f5c7a950c57a40908cc89438a5ac45e7444704f"
     }
   },
   "shared_request": {
@@ -237,6 +237,6 @@
         "text": "On the AMD Radeon AI PRO R9700, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 163,840 tokens per request there (its native context is 1,048,576); the package files are the same on every GPU."
       }
     ],
-    "source_revision": "1cac075dbdd8f99f9ea0c7a8d15a0753717c8e3b"
+    "source_revision": "9f5c7a950c57a40908cc89438a5ac45e7444704f"
   }
 }

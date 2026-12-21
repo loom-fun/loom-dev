@@ -4681,9 +4681,27 @@
       "slug": "lmstudio-community-Ornith-1.0-35B-loom"
     },
     {
+      "hasStaging": true,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom/blob/63dcdf87492e4cff6682b37c10eeb7457df32780/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom"
+    },
+    {
+      "hasStaging": true,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom/blob/1968c8d0806f158fa05237ffe115ed21344b49e7/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom"
+    },
+    {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom/blob/10f5c6f8388c971c16585e8dea07d9e18f30bb04/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom/blob/511734afafb9d92a3eac6d004f02a11179a0d79b/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},

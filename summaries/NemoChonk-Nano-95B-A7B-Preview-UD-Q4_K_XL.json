@@ -3,7 +3,7 @@
   "checkpoint": "NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL",
   "name": "NemoChonk-Nano-95B-A7B-Preview",
   "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom",
-  "revision": "10f5c6f8388c971c16585e8dea07d9e18f30bb04",
+  "revision": "511734afafb9d92a3eac6d004f02a11179a0d79b",
   "status": null,
   "license": "other",
   "service": {
@@ -42,7 +42,8 @@
       "chat-256k",
       "chat-128k",
       "chat-32k",
-      "chat-4x8k"
+      "chat-4x8k",
+      "chat"
     ]
   },
   "features": {
@@ -305,7 +306,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom:chat-1m --output=NemoChonk-Nano-95B-A7B-Preview-loom",
       "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview-loom '--device=amdgpu://?completion_spin_ns=4294967295'",
-      "source_revision": "10f5c6f8388c971c16585e8dea07d9e18f30bb04"
+      "source_revision": "511734afafb9d92a3eac6d004f02a11179a0d79b"
     }
   },
   "shared_request": {
@@ -320,6 +321,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "10f5c6f8388c971c16585e8dea07d9e18f30bb04"
+    "source_revision": "511734afafb9d92a3eac6d004f02a11179a0d79b"
   }
 }
