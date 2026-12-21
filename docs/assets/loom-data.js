@@ -15742,7 +15742,7 @@ window.LOOM_DATA = {
    "checkpoint": "NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL",
    "name": "NemoChonk-Nano-95B-A7B-Preview",
    "repo": "loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom",
-   "revision": "21276db0fb459a8d08020a79648b93a8525f783f",
+   "revision": "10f5c6f8388c971c16585e8dea07d9e18f30bb04",
    "status": null,
    "license": "other",
    "service": {
@@ -16044,7 +16044,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/NemoChonk-Nano-95B-A7B-Preview-loom:chat-1m --output=NemoChonk-Nano-95B-A7B-Preview-loom",
      "serve": "loom-serve --model=NemoChonk-Nano-95B-A7B-Preview-loom '--device=amdgpu://?completion_spin_ns=4294967295'",
-     "source_revision": "21276db0fb459a8d08020a79648b93a8525f783f"
+     "source_revision": "10f5c6f8388c971c16585e8dea07d9e18f30bb04"
     }
    },
    "shared_request": {
@@ -16059,7 +16059,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"mistralai/NemoChonk-Nano-95B-A7B-Preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "21276db0fb459a8d08020a79648b93a8525f783f"
+    "source_revision": "10f5c6f8388c971c16585e8dea07d9e18f30bb04"
    }
   },
   {
