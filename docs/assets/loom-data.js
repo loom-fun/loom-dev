@@ -14369,9 +14369,9 @@ window.LOOM_DATA = {
    "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL-Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom",
    "name": "Muse-Glimmer-1.5-30B",
    "repo": "loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom",
-   "revision": "ec51a54df822d3cd00049c8a97a7156d82294f11",
+   "revision": "1df8c4f91b7168a70aa557198c4aee6163145b6a",
    "status": null,
-   "license": "mit",
+   "license": "apache-2.0",
    "service": {
     "kind": "chat",
     "endpoint": "/v1/chat/completions"
@@ -14410,7 +14410,7 @@ window.LOOM_DATA = {
     "image_input": "no",
     "max_output_tokens": "yes",
     "reasoning_effort": "yes",
-    "sampling": "no",
+    "sampling": "yes",
     "speculative_decoding": "yes",
     "thinking": "yes",
     "tool_calling": "yes"
@@ -14470,74 +14470,74 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "spec_acceptance": {
-      "loom": 0.53,
+      "loom": 0.43,
       "llamacpp": null,
       "speedup": null
      }
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "source": {
       "kind": "devlab",
-      "run": "50909534214",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/50909534214/job/157150476525"
+      "run": "51002736382",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/51002736382/job/157459585561"
      },
      "metrics": {
       "decode": {
-       "loom": 88.2,
-       "llamacpp": 74.6,
-       "speedup": 1.18
+       "loom": 106.7,
+       "llamacpp": 72.2,
+       "speedup": 1.48
       },
       "decode_2k": {
-       "loom": 90.2,
-       "llamacpp": 86.3,
-       "speedup": 1.05
+       "loom": 98.2,
+       "llamacpp": 85.0,
+       "speedup": 1.16
       },
       "decode_32k": {
-       "loom": 67.0,
+       "loom": 117.5,
        "llamacpp": 71.0,
-       "speedup": 0.94
+       "speedup": 1.65
       },
       "prefill_1k": {
-       "loom": 1701.1,
-       "llamacpp": 1265.9,
-       "speedup": 1.34
+       "loom": 1855.9,
+       "llamacpp": 1261.8,
+       "speedup": 1.47
       },
       "prefill_2k": {
-       "loom": 1785.0,
-       "llamacpp": 1307.4,
-       "speedup": 1.37
+       "loom": 1952.5,
+       "llamacpp": 1313.9,
+       "speedup": 1.49
       },
       "prefill_8k": {
-       "loom": 1846.9,
-       "llamacpp": 1354.1,
-       "speedup": 1.36
+       "loom": 2029.7,
+       "llamacpp": 1361.3,
+       "speedup": 1.49
       },
       "prefill_16k": {
-       "loom": 1832.9,
-       "llamacpp": 1336.7,
-       "speedup": 1.37
+       "loom": 2030.5,
+       "llamacpp": 1342.8,
+       "speedup": 1.51
       },
       "prefill_32k": {
-       "loom": 1745.2,
-       "llamacpp": 1289.5,
-       "speedup": 1.35
+       "loom": 1955.2,
+       "llamacpp": 1293.8,
+       "speedup": 1.51
       },
       "streams4": {
-       "loom": 144.0,
-       "llamacpp": 144.9,
-       "speedup": 0.99
+       "loom": 243.7,
+       "llamacpp": 140.0,
+       "speedup": 1.74
       }
      }
     },
-    "programs_sha256": "d0eb6d3ae9bd7b2c4ad9e51f668290bdc8d64d9d40a6f9a7a104274ed363cf68"
+    "programs_sha256": "978dbf46c7c58a27fe578caec57792932b25fc635ec8b2f0ec1139a19c39ee89"
    },
    "gates": {
     "summary": {
-     "pass": 6,
-     "fail": 1,
-     "unknown": 1,
+     "pass": 8,
+     "fail": 0,
+     "unknown": 0,
      "n/a": 3
     },
     "status": {
@@ -14549,9 +14549,9 @@ window.LOOM_DATA = {
      "spec": "pass",
      "agent": "pass",
      "agent_think_off": "n/a",
-     "sampling": "fail",
+     "sampling": "pass",
      "decision": "n/a",
-     "logits": "unknown"
+     "logits": "pass"
     }
    },
    "primary_device": "radeon-r9700",
@@ -14584,7 +14584,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom:chat --output=Muse-Glimmer-1.5-30B",
      "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "ec51a54df822d3cd00049c8a97a7156d82294f11"
+     "source_revision": "1df8c4f91b7168a70aa557198c4aee6163145b6a"
     }
    },
    "shared_request": {
@@ -14597,13 +14597,9 @@ window.LOOM_DATA = {
      {
       "kind": "code",
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-1.5-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
-     },
-     {
-      "kind": "text",
-      "text": "On the AMD Radeon AI PRO R9700, the package's preset sizes the memory pool (`--pool_backing=fixed` commits it up front): this package serves up to 163,840 tokens per request there (its native context is 1,048,576); the package files are the same on every GPU."
      }
     ],
-    "source_revision": "ec51a54df822d3cd00049c8a97a7156d82294f11"
+    "source_revision": "1df8c4f91b7168a70aa557198c4aee6163145b6a"
    }
   },
   {
