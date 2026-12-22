@@ -3,7 +3,7 @@
   "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL",
   "name": "Muse-Glimmer-1.5-30B",
   "repo": "loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom",
-  "revision": "327a7a1f0b1e603a30028b9c69584ea768c75066",
+  "revision": "40f5afc59c61ee5ad13616a86bf0524c3f1880fe",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -44,7 +44,7 @@
     "image_input": "no",
     "max_output_tokens": "yes",
     "reasoning_effort": "yes",
-    "sampling": "no",
+    "sampling": "yes",
     "speculative_decoding": "yes",
     "thinking": "yes",
     "tool_calling": "yes"
@@ -104,74 +104,74 @@
         "speedup": null
       },
       "spec_acceptance": {
-        "loom": 0.52,
+        "loom": 0.4,
         "llamacpp": null,
         "speedup": null
       }
     },
     "not_applicable": [],
     "devlab": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": {
         "kind": "devlab",
-        "run": "50884871495",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/50884871495/job/157065859854"
+        "run": "51002744787",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/51002744787/job/157459613686"
       },
       "metrics": {
         "decode": {
-          "loom": 35.8,
-          "llamacpp": 28.2,
-          "speedup": 1.27
+          "loom": 44.0,
+          "llamacpp": 30.6,
+          "speedup": 1.44
         },
         "decode_2k": {
-          "loom": 35.6,
-          "llamacpp": 33.0,
-          "speedup": 1.08
+          "loom": 41.6,
+          "llamacpp": 34.6,
+          "speedup": 1.2
         },
         "decode_32k": {
-          "loom": 25.8,
-          "llamacpp": 26.2,
-          "speedup": 0.98
+          "loom": 42.2,
+          "llamacpp": 29.0,
+          "speedup": 1.46
         },
         "prefill_1k": {
-          "loom": 498.1,
-          "llamacpp": 378.4,
-          "speedup": 1.32
+          "loom": 578.1,
+          "llamacpp": 388.1,
+          "speedup": 1.49
         },
         "prefill_2k": {
-          "loom": 517.4,
-          "llamacpp": 351.7,
-          "speedup": 1.47
-        },
-        "prefill_8k": {
-          "loom": 530.6,
-          "llamacpp": 378.1,
-          "speedup": 1.4
-        },
-        "prefill_16k": {
-          "loom": 522.2,
-          "llamacpp": 344.4,
+          "loom": 600.3,
+          "llamacpp": 396.0,
           "speedup": 1.52
         },
+        "prefill_8k": {
+          "loom": 615.7,
+          "llamacpp": 403.1,
+          "speedup": 1.53
+        },
+        "prefill_16k": {
+          "loom": 613.8,
+          "llamacpp": 398.4,
+          "speedup": 1.54
+        },
         "prefill_32k": {
-          "loom": 496.8,
-          "llamacpp": 314.4,
-          "speedup": 1.58
+          "loom": 591.8,
+          "llamacpp": 384.7,
+          "speedup": 1.54
         },
         "streams4": {
-          "loom": 54.8,
-          "llamacpp": 46.5,
-          "speedup": 1.18
+          "loom": 87.1,
+          "llamacpp": 45.1,
+          "speedup": 1.93
         }
       }
     },
-    "programs_sha256": "e2a431f30f2f59b2e385e6cec22b0af94659a324a0527f065f2b45d21b073a56"
+    "programs_sha256": "65da80d622a336251c8d01e225215a722c47ee03f5ccb07ba10f24e37ec608df"
   },
   "gates": {
     "summary": {
-      "pass": 6,
-      "fail": 1,
-      "unknown": 1,
+      "pass": 8,
+      "fail": 0,
+      "unknown": 0,
       "n/a": 3
     },
     "status": {
@@ -183,9 +183,9 @@
       "spec": "pass",
       "agent": "pass",
       "agent_think_off": "n/a",
-      "sampling": "fail",
+      "sampling": "pass",
       "decision": "n/a",
-      "logits": "unknown"
+      "logits": "pass"
     }
   },
   "primary_device": "strix-halo",
@@ -218,7 +218,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat --output=Muse-Glimmer-1.5-30B",
       "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "327a7a1f0b1e603a30028b9c69584ea768c75066"
+      "source_revision": "40f5afc59c61ee5ad13616a86bf0524c3f1880fe"
     }
   },
   "shared_request": {
@@ -233,6 +233,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-1.5-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "327a7a1f0b1e603a30028b9c69584ea768c75066"
+    "source_revision": "40f5afc59c61ee5ad13616a86bf0524c3f1880fe"
   }
 }

@@ -20,7 +20,7 @@ window.LOOM_DATA = {
    "short": "Strix Halo",
    "spec": "gfx1151, 128 GB unified memory",
    "preset_suffix": "",
-   "models": 37
+   "models": 38
   },
   {
    "id": "radeon-r9700",
@@ -28,7 +28,7 @@ window.LOOM_DATA = {
    "short": "Radeon R9700",
    "spec": "gfx1201, 32 GB",
    "preset_suffix": "-r9700",
-   "models": 27
+   "models": 26
   },
   {
    "id": "gfx1150",
@@ -8916,8 +8916,8 @@ window.LOOM_DATA = {
    "schema": "loom-summary/1",
    "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL",
    "name": "Muse-Glimmer-1.5-30B",
-   "repo": "loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom",
-   "revision": "895bc4d356f54257e0460b31812412c47b4399c3",
+   "repo": "loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom",
+   "revision": "cb4470021953f05a75c6fee6fda3e7f2fc8c61e5",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -8942,8 +8942,8 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 34000000000,
-    "context_tokens": 163840,
+    "memory_bytes": 65000000000,
+    "context_tokens": 524288,
     "rows": 4,
     "max_tokens": 4096,
     "presets": [
@@ -9018,7 +9018,7 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "spec_acceptance": {
-      "loom": 0.43,
+      "loom": 0.4,
       "llamacpp": null,
       "speedup": null
      }
@@ -9028,58 +9028,58 @@ window.LOOM_DATA = {
      "date": "2026-12-22",
      "source": {
       "kind": "devlab",
-      "run": "51002736382",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/51002736382/job/157459585561"
+      "run": "51002744787",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/51002744787/job/157459613686"
      },
      "metrics": {
       "decode": {
-       "loom": 106.7,
-       "llamacpp": 72.2,
-       "speedup": 1.48
+       "loom": 44.0,
+       "llamacpp": 30.6,
+       "speedup": 1.44
       },
       "decode_2k": {
-       "loom": 98.2,
-       "llamacpp": 85.0,
-       "speedup": 1.16
+       "loom": 41.6,
+       "llamacpp": 34.6,
+       "speedup": 1.2
       },
       "decode_32k": {
-       "loom": 117.5,
-       "llamacpp": 71.0,
-       "speedup": 1.65
+       "loom": 42.2,
+       "llamacpp": 29.0,
+       "speedup": 1.46
       },
       "prefill_1k": {
-       "loom": 1855.9,
-       "llamacpp": 1261.8,
-       "speedup": 1.47
+       "loom": 578.1,
+       "llamacpp": 388.1,
+       "speedup": 1.49
       },
       "prefill_2k": {
-       "loom": 1952.5,
-       "llamacpp": 1313.9,
-       "speedup": 1.49
+       "loom": 600.3,
+       "llamacpp": 396.0,
+       "speedup": 1.52
       },
       "prefill_8k": {
-       "loom": 2029.7,
-       "llamacpp": 1361.3,
-       "speedup": 1.49
+       "loom": 615.7,
+       "llamacpp": 403.1,
+       "speedup": 1.53
       },
       "prefill_16k": {
-       "loom": 2030.5,
-       "llamacpp": 1342.8,
-       "speedup": 1.51
+       "loom": 613.8,
+       "llamacpp": 398.4,
+       "speedup": 1.54
       },
       "prefill_32k": {
-       "loom": 1955.2,
-       "llamacpp": 1293.8,
-       "speedup": 1.51
+       "loom": 591.8,
+       "llamacpp": 384.7,
+       "speedup": 1.54
       },
       "streams4": {
-       "loom": 243.7,
-       "llamacpp": 140.0,
-       "speedup": 1.74
+       "loom": 87.1,
+       "llamacpp": 45.1,
+       "speedup": 1.93
       }
      }
     },
-    "programs_sha256": "978dbf46c7c58a27fe578caec57792932b25fc635ec8b2f0ec1139a19c39ee89"
+    "programs_sha256": "65da80d622a336251c8d01e225215a722c47ee03f5ccb07ba10f24e37ec608df"
    },
    "gates": {
     "summary": {
@@ -9102,11 +9102,11 @@ window.LOOM_DATA = {
      "logits": "pass"
     }
    },
-   "primary_device": "radeon-r9700",
+   "primary_device": "strix-halo",
    "remeasure": null,
    "devices": {},
    "quickstart": {
-    "radeon-r9700": {
+    "strix-halo": {
      "blocks": [
       {
        "kind": "text",
@@ -9114,7 +9114,7 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "lemonade pull loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom"
+       "text": "lemonade pull loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom"
       },
       {
        "kind": "text",
@@ -9122,7 +9122,7 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom:chat --output=Muse-Glimmer-1.5-30B\nloom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat --output=Muse-Glimmer-1.5-30B\nloom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
@@ -9130,9 +9130,9 @@ window.LOOM_DATA = {
       }
      ],
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom:chat --output=Muse-Glimmer-1.5-30B",
+     "fetch": "loom-fetch huggingface:loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat --output=Muse-Glimmer-1.5-30B",
      "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "895bc4d356f54257e0460b31812412c47b4399c3"
+     "source_revision": "cb4470021953f05a75c6fee6fda3e7f2fc8c61e5"
     }
    },
    "shared_request": {
@@ -9147,7 +9147,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-1.5-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "895bc4d356f54257e0460b31812412c47b4399c3"
+    "source_revision": "cb4470021953f05a75c6fee6fda3e7f2fc8c61e5"
    }
   },
   {
