@@ -14369,7 +14369,7 @@ window.LOOM_DATA = {
    "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL-Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom",
    "name": "Muse-Glimmer-1.5-30B",
    "repo": "loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom",
-   "revision": "3ab686ad6656da13b3b3381c6cd857902c46182d",
+   "revision": "f4ad0d4856bf92f5a76443ba834efb3d75318cbd",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -14584,7 +14584,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom:chat --output=Muse-Glimmer-1.5-30B",
      "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "3ab686ad6656da13b3b3381c6cd857902c46182d"
+     "source_revision": "f4ad0d4856bf92f5a76443ba834efb3d75318cbd"
     }
    },
    "shared_request": {
@@ -14599,7 +14599,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-1.5-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "3ab686ad6656da13b3b3381c6cd857902c46182d"
+    "source_revision": "f4ad0d4856bf92f5a76443ba834efb3d75318cbd"
    }
   },
   {
