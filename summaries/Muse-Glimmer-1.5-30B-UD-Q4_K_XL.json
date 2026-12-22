@@ -3,7 +3,7 @@
   "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL",
   "name": "Muse-Glimmer-1.5-30B",
   "repo": "loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom",
-  "revision": "fecadaf84dc29a62a463deec21772c6461be8551",
+  "revision": "327a7a1f0b1e603a30028b9c69584ea768c75066",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -44,7 +44,7 @@
     "image_input": "no",
     "max_output_tokens": "yes",
     "reasoning_effort": "yes",
-    "sampling": "yes",
+    "sampling": "no",
     "speculative_decoding": "yes",
     "thinking": "yes",
     "tool_calling": "yes"
@@ -169,8 +169,8 @@
   },
   "gates": {
     "summary": {
-      "pass": 7,
-      "fail": 0,
+      "pass": 6,
+      "fail": 1,
       "unknown": 1,
       "n/a": 3
     },
@@ -183,7 +183,7 @@
       "spec": "pass",
       "agent": "pass",
       "agent_think_off": "n/a",
-      "sampling": "pass",
+      "sampling": "fail",
       "decision": "n/a",
       "logits": "unknown"
     }
@@ -218,7 +218,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat --output=Muse-Glimmer-1.5-30B",
       "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "fecadaf84dc29a62a463deec21772c6461be8551"
+      "source_revision": "327a7a1f0b1e603a30028b9c69584ea768c75066"
     }
   },
   "shared_request": {
@@ -233,6 +233,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-1.5-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "fecadaf84dc29a62a463deec21772c6461be8551"
+    "source_revision": "327a7a1f0b1e603a30028b9c69584ea768c75066"
   }
 }
