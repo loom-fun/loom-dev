@@ -3,7 +3,7 @@
   "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL",
   "name": "Muse-Glimmer-1.5-30B",
   "repo": "loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom",
-  "revision": "153ae536e2e49b28430559c38ab8968341515e8f",
+  "revision": "f9c2605dc4ebf74df66d73342575b9e2718769b8",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -33,7 +33,8 @@
     "rows": 4,
     "max_tokens": 4096,
     "presets": [
-      "chat"
+      "chat",
+      "chat-64k"
     ]
   },
   "features": {
@@ -225,12 +226,24 @@
         {
           "kind": "code",
           "text": "podman run --rm --device /dev/kfd --device /dev/dri --group-add keep-groups \\\n  --security-opt seccomp=unconfined -p 8731:8731 \\\n  -v \"$PWD/Muse-Glimmer-1.5-30B:/models/package:ro\" \\\n  -e HALOGEN_CHECKPOINT=/models/package \\\n  ghcr.io/peonist-ai/halogen-flash-server:0.23.12"
+        },
+        {
+          "kind": "text",
+          "text": "### Smaller memory: preset `chat-64k`\n\nFor Strix Halo machines with 32 GB of memory. `chat-64k` runs the same programs and weights as the default `chat` preset, with 65,536 tokens of context per request instead of 524,288 (still 4 concurrent requests, drafting on). With `--pool_backing=fixed` it holds 21.8 GiB of GPU memory, against 54.4 GiB for `chat`. Decode speed is the same; prefill is about 4 % slower (smaller prefill chunks)."
+        },
+        {
+          "kind": "code",
+          "text": "loom-fetch huggingface:loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat-64k --output=Muse-Glimmer-1.5-30B-64k\nloom-serve --model=Muse-Glimmer-1.5-30B-64k '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+        },
+        {
+          "kind": "text",
+          "text": "The GPU must be allowed about 22 GiB. On Linux the default limit is about half of RAM, too little on a 32 GB machine: set the BIOS GPU memory to its minimum and raise the kernel's GPU memory limit (`ttm.pages_limit`) to about 24 GiB. Measured on a 128 GB Strix Halo; not yet tried on a 32 GB machine."
         }
       ],
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat --output=Muse-Glimmer-1.5-30B",
       "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "153ae536e2e49b28430559c38ab8968341515e8f"
+      "source_revision": "f9c2605dc4ebf74df66d73342575b9e2718769b8"
     }
   },
   "shared_request": {
@@ -245,6 +258,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-1.5-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "153ae536e2e49b28430559c38ab8968341515e8f"
+    "source_revision": "f9c2605dc4ebf74df66d73342575b9e2718769b8"
   }
 }
