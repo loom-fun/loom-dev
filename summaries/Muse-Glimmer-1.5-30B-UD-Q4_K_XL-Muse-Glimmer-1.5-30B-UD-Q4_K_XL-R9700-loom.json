@@ -3,7 +3,7 @@
   "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL-Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom",
   "name": "Muse-Glimmer-1.5-30B",
   "repo": "loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom",
-  "revision": "1df8c4f91b7168a70aa557198c4aee6163145b6a",
+  "revision": "1d1192c1857d7aa48e9384872ebab77eb9021ed3",
   "status": null,
   "license": "apache-2.0",
   "service": {
@@ -53,7 +53,7 @@
     "date": null,
     "llamacpp_build": "b1414",
     "drafting": {
-      "loom": "DFlash, depth 7",
+      "loom": "DFlash, depth 15",
       "llamacpp": "draft-dflash, n-max 15"
     },
     "source": null,
@@ -104,7 +104,7 @@
         "speedup": null
       },
       "spec_acceptance": {
-        "loom": 0.43,
+        "loom": 0.41,
         "llamacpp": null,
         "speedup": null
       }
@@ -114,58 +114,58 @@
       "date": "2026-12-22",
       "source": {
         "kind": "devlab",
-        "run": "51002736382",
-        "url": "https://github.com/loom-fun/loom-skills/actions/runs/51002736382/job/157459585561"
+        "run": "51049645655",
+        "url": "https://github.com/loom-fun/loom-skills/actions/runs/51049645655/job/157618327351"
       },
       "metrics": {
         "decode": {
-          "loom": 106.7,
-          "llamacpp": 72.2,
-          "speedup": 1.48
+          "loom": 115.7,
+          "llamacpp": 71.8,
+          "speedup": 1.61
         },
         "decode_2k": {
-          "loom": 98.2,
-          "llamacpp": 85.0,
-          "speedup": 1.16
+          "loom": 116.5,
+          "llamacpp": 84.6,
+          "speedup": 1.38
         },
         "decode_32k": {
-          "loom": 117.5,
-          "llamacpp": 71.0,
-          "speedup": 1.65
+          "loom": 117.2,
+          "llamacpp": 70.5,
+          "speedup": 1.66
         },
         "prefill_1k": {
-          "loom": 1855.9,
-          "llamacpp": 1261.8,
+          "loom": 1840.3,
+          "llamacpp": 1255.6,
           "speedup": 1.47
         },
         "prefill_2k": {
-          "loom": 1952.5,
-          "llamacpp": 1313.9,
+          "loom": 1937.5,
+          "llamacpp": 1296.0,
           "speedup": 1.49
         },
         "prefill_8k": {
-          "loom": 2029.7,
-          "llamacpp": 1361.3,
+          "loom": 1996.5,
+          "llamacpp": 1341.0,
           "speedup": 1.49
         },
         "prefill_16k": {
-          "loom": 2030.5,
-          "llamacpp": 1342.8,
-          "speedup": 1.51
+          "loom": 1990.1,
+          "llamacpp": 1323.9,
+          "speedup": 1.5
         },
         "prefill_32k": {
-          "loom": 1955.2,
-          "llamacpp": 1293.8,
-          "speedup": 1.51
+          "loom": 1916.9,
+          "llamacpp": 1275.5,
+          "speedup": 1.5
         },
         "streams4": {
-          "loom": 243.7,
-          "llamacpp": 140.0,
-          "speedup": 1.74
+          "loom": 263.3,
+          "llamacpp": 143.8,
+          "speedup": 1.83
         }
       }
     },
-    "programs_sha256": "978dbf46c7c58a27fe578caec57792932b25fc635ec8b2f0ec1139a19c39ee89"
+    "programs_sha256": "64a51c7762e0980408767b4af3448cc167273075794c8444b799e6edabba0388"
   },
   "gates": {
     "summary": {
@@ -218,7 +218,7 @@
       "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
       "fetch": "loom-fetch huggingface:loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom:chat --output=Muse-Glimmer-1.5-30B",
       "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-      "source_revision": "1df8c4f91b7168a70aa557198c4aee6163145b6a"
+      "source_revision": "1d1192c1857d7aa48e9384872ebab77eb9021ed3"
     }
   },
   "shared_request": {
@@ -233,6 +233,6 @@
         "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-1.5-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
       }
     ],
-    "source_revision": "1df8c4f91b7168a70aa557198c4aee6163145b6a"
+    "source_revision": "1d1192c1857d7aa48e9384872ebab77eb9021ed3"
   }
 }
