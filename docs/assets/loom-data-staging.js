@@ -20,7 +20,7 @@ window.LOOM_DATA = {
    "short": "Strix Halo",
    "spec": "gfx1151, 128 GB unified memory",
    "preset_suffix": "",
-   "models": 38
+   "models": 37
   },
   {
    "id": "radeon-r9700",
@@ -28,7 +28,7 @@ window.LOOM_DATA = {
    "short": "Radeon R9700",
    "spec": "gfx1201, 32 GB",
    "preset_suffix": "-r9700",
-   "models": 26
+   "models": 27
   },
   {
    "id": "gfx1150",
@@ -8916,8 +8916,8 @@ window.LOOM_DATA = {
    "schema": "loom-summary/1",
    "checkpoint": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL",
    "name": "Muse-Glimmer-1.5-30B",
-   "repo": "loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom",
-   "revision": "c40a35b891def21527f6aa14ed7889ee2648b0c0",
+   "repo": "loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom",
+   "revision": "b09c041b521fcf9aff7c61cb2dd80f30b965fb9f",
    "status": null,
    "license": "apache-2.0",
    "service": {
@@ -8942,8 +8942,8 @@ window.LOOM_DATA = {
    },
    "serve": {
     "device": "amdgpu",
-    "memory_bytes": 65000000000,
-    "context_tokens": 524288,
+    "memory_bytes": 34000000000,
+    "context_tokens": 163840,
     "rows": 4,
     "max_tokens": 4096,
     "presets": [
@@ -9018,78 +9018,78 @@ window.LOOM_DATA = {
       "speedup": null
      },
      "spec_acceptance": {
-      "loom": 0.52,
+      "loom": 0.53,
       "llamacpp": null,
       "speedup": null
      }
     },
     "not_applicable": [],
     "devlab": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "source": {
       "kind": "devlab",
-      "run": "50884871495",
-      "url": "https://github.com/loom-fun/loom-skills/actions/runs/50884871495/job/157065859854"
+      "run": "50943589088",
+      "url": "https://github.com/loom-fun/loom-skills/actions/runs/50943589088/job/157265577211"
      },
      "metrics": {
       "decode": {
-       "loom": 35.8,
-       "llamacpp": 28.2,
+       "loom": 91.1,
+       "llamacpp": 71.7,
        "speedup": 1.27
       },
       "decode_2k": {
-       "loom": 35.6,
-       "llamacpp": 33.0,
-       "speedup": 1.08
+       "loom": 94.2,
+       "llamacpp": 84.5,
+       "speedup": 1.11
       },
       "decode_32k": {
-       "loom": 25.8,
-       "llamacpp": 26.2,
-       "speedup": 0.98
+       "loom": 100.9,
+       "llamacpp": 70.5,
+       "speedup": 1.43
       },
       "prefill_1k": {
-       "loom": 498.1,
-       "llamacpp": 378.4,
-       "speedup": 1.32
+       "loom": 1766.4,
+       "llamacpp": 1252.6,
+       "speedup": 1.41
       },
       "prefill_2k": {
-       "loom": 517.4,
-       "llamacpp": 351.7,
-       "speedup": 1.47
+       "loom": 1846.3,
+       "llamacpp": 1288.5,
+       "speedup": 1.43
       },
       "prefill_8k": {
-       "loom": 530.6,
-       "llamacpp": 378.1,
-       "speedup": 1.4
+       "loom": 1898.5,
+       "llamacpp": 1337.9,
+       "speedup": 1.42
       },
       "prefill_16k": {
-       "loom": 522.2,
-       "llamacpp": 344.4,
-       "speedup": 1.52
+       "loom": 1881.8,
+       "llamacpp": 1319.6,
+       "speedup": 1.43
       },
       "prefill_32k": {
-       "loom": 496.8,
-       "llamacpp": 314.4,
-       "speedup": 1.58
+       "loom": 1787.3,
+       "llamacpp": 1273.1,
+       "speedup": 1.4
       },
       "streams4": {
-       "loom": 54.8,
-       "llamacpp": 46.5,
-       "speedup": 1.18
+       "loom": 193.1,
+       "llamacpp": 136.0,
+       "speedup": 1.42
       }
      }
     },
-    "programs_sha256": "e2a431f30f2f59b2e385e6cec22b0af94659a324a0527f065f2b45d21b073a56"
+    "programs_sha256": "4ca14bd3dcb6c6abb8d92c766b8cf6d31d87b7a90111119d85f88620ce5cec1c"
    },
    "gates": {
     "summary": {
-     "pass": 6,
+     "pass": 8,
      "fail": 0,
-     "unknown": 2,
+     "unknown": 0,
      "n/a": 3
     },
     "status": {
-     "kernel_tests": "unknown",
+     "kernel_tests": "pass",
      "golden": "pass",
      "compare": "pass",
      "vision": "n/a",
@@ -9099,14 +9099,14 @@ window.LOOM_DATA = {
      "agent_think_off": "n/a",
      "sampling": "pass",
      "decision": "n/a",
-     "logits": "unknown"
+     "logits": "pass"
     }
    },
-   "primary_device": "strix-halo",
+   "primary_device": "radeon-r9700",
    "remeasure": null,
    "devices": {},
    "quickstart": {
-    "strix-halo": {
+    "radeon-r9700": {
      "blocks": [
       {
        "kind": "text",
@@ -9114,7 +9114,7 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "lemonade pull loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom"
+       "text": "lemonade pull loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom"
       },
       {
        "kind": "text",
@@ -9122,7 +9122,7 @@ window.LOOM_DATA = {
       },
       {
        "kind": "code",
-       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat --output=Muse-Glimmer-1.5-30B\nloom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
+       "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom:chat --output=Muse-Glimmer-1.5-30B\nloom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed"
       },
       {
        "kind": "text",
@@ -9130,9 +9130,9 @@ window.LOOM_DATA = {
       }
      ],
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
-     "fetch": "loom-fetch huggingface:loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-loom:chat --output=Muse-Glimmer-1.5-30B",
+     "fetch": "loom-fetch huggingface:loom-fun-staging/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom:chat --output=Muse-Glimmer-1.5-30B",
      "serve": "loom-serve --model=Muse-Glimmer-1.5-30B '--device=amdgpu://?completion_spin_ns=4294967295' --pool_backing=fixed",
-     "source_revision": "c40a35b891def21527f6aa14ed7889ee2648b0c0"
+     "source_revision": "b09c041b521fcf9aff7c61cb2dd80f30b965fb9f"
     }
    },
    "shared_request": {
@@ -9147,7 +9147,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"meta-models/Muse-Glimmer-1.5-30B\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"reasoning_effort\": \"low\"}'"
      }
     ],
-    "source_revision": "c40a35b891def21527f6aa14ed7889ee2648b0c0"
+    "source_revision": "b09c041b521fcf9aff7c61cb2dd80f30b965fb9f"
    }
   },
   {

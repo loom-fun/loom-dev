@@ -4692,7 +4692,7 @@
     {
       "hasStaging": true,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom/blob/4fb8547677b987ab43a8055fdb5466f178dbde4a/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/Muse-Glimmer-1.5-30B-UD-Q4_K_XL-R9700-loom/blob/3ab686ad6656da13b3b3381c6cd857902c46182d/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},
