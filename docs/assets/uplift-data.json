@@ -3971,6 +3971,15 @@
       "slug": "ggml-org-Qwen3.6-35B-A3B-loom"
     },
     {
+      "hasStaging": false,
+      "productionSdk": {
+        "url": "https://huggingface.co/loom-fun/Hy4.1-flash-SPARK-4Bit-loom/blob/45a2c4c04de6b6da95f0cf3999238083b607eea5/llm_config.json",
+        "version": "0.3.0"
+      },
+      "reports": {},
+      "slug": "Hy4.1-flash-SPARK-4Bit-loom"
+    },
+    {
       "hasStaging": true,
       "productionSdk": {
         "url": "https://huggingface.co/loom-fun/ibm-granite-granite-vision-5.0-4b-loom/blob/83ee802d8f43ee5babdaed291d6781d9cc3babe1/llm_config.json",

@@ -1,0 +1,222 @@
+{
+  "schema": "loom-summary/1",
+  "checkpoint": "Hy4.1-flash-SPARK-4Bit",
+  "name": "Hy4.1-flash",
+  "repo": "loom-fun/Hy4.1-flash-SPARK-4Bit-loom",
+  "revision": "45a2c4c04de6b6da95f0cf3999238083b607eea5",
+  "status": null,
+  "license": "other",
+  "service": {
+    "kind": "chat",
+    "endpoint": "/v1/chat/completions"
+  },
+  "weights": {
+    "checkpoint": {
+      "repo": "AngelSlim/Hy4.1-flash-GGUF",
+      "file": "Hy4.1-flash-SPARK-4Bit.gguf",
+      "quant": null,
+      "revision": "68a67da720ac2fe79f950a713855cbf538ee4915",
+      "sha256": "309ad26f34509d2b87e331b862e476690f093982ceaf629865231667c06d9c15",
+      "size": 162509777344
+    },
+    "drafter": null,
+    "projector": null
+  },
+  "serve": {
+    "device": "amdgpu",
+    "memory_bytes": 107000000000,
+    "context_tokens": 32768,
+    "rows": 4,
+    "max_tokens": 4096,
+    "presets": [
+      "chat"
+    ]
+  },
+  "features": {
+    "api": "yes",
+    "audio": "unknown",
+    "concurrency": "yes",
+    "context": "yes",
+    "image_input": "unknown",
+    "max_output_tokens": "yes",
+    "reasoning_effort": "yes",
+    "sampling": "no",
+    "speculative_decoding": "yes",
+    "thinking": "yes",
+    "tool_calling": "yes"
+  },
+  "performance": {
+    "date": null,
+    "llamacpp_build": "b1416",
+    "drafting": {
+      "loom": "MTP, depth 3",
+      "llamacpp": null
+    },
+    "source": null,
+    "metrics": {
+      "decode": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "decode_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_1k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_2k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_8k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_16k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "prefill_32k": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "streams4": {
+        "loom": null,
+        "llamacpp": null,
+        "speedup": null
+      },
+      "spec_acceptance": {
+        "loom": 0.62,
+        "llamacpp": null,
+        "speedup": null
+      }
+    },
+    "not_applicable": [],
+    "devlab": {
+      "date": "2026-12-26",
+      "source": {
+        "kind": "devlab",
+        "run": "51874516322",
+        "url": "https://github.com/pwilkin/llama.cpp/actions/runs/51874516322"
+      },
+      "metrics": {
+        "decode": {
+          "loom": 27.6,
+          "llamacpp": 16.6,
+          "speedup": 1.66
+        },
+        "decode_2k": {
+          "loom": 27.1,
+          "llamacpp": 16.0,
+          "speedup": 1.69
+        },
+        "decode_32k": {
+          "loom": 24.5,
+          "llamacpp": 12.3,
+          "speedup": 1.99
+        },
+        "prefill_1k": {
+          "loom": 783.8,
+          "llamacpp": 228.9,
+          "speedup": 3.42
+        },
+        "prefill_2k": {
+          "loom": 911.2,
+          "llamacpp": 235.8,
+          "speedup": 3.86
+        },
+        "prefill_8k": {
+          "loom": 997.4,
+          "llamacpp": 230.3,
+          "speedup": 4.33
+        },
+        "prefill_16k": {
+          "loom": 1003.0,
+          "llamacpp": 233.5,
+          "speedup": 4.3
+        },
+        "prefill_32k": {
+          "loom": 1001.2,
+          "llamacpp": 232.2,
+          "speedup": 4.31
+        },
+        "streams4": {
+          "loom": 48.6,
+          "llamacpp": 40.1,
+          "speedup": 1.21
+        }
+      }
+    },
+    "programs_sha256": "52606cb6c8e531a1b10a310d8a214414da62bd938309991d9b6594103b49f90a"
+  },
+  "gates": {
+    "summary": {
+      "pass": 6,
+      "fail": 1,
+      "unknown": 2,
+      "n/a": 2
+    },
+    "status": {
+      "kernel_tests": "unknown",
+      "golden": "pass",
+      "compare": "pass",
+      "vision": "n/a",
+      "consistency": "pass",
+      "spec": "pass",
+      "agent": "pass",
+      "agent_think_off": "pass",
+      "sampling": "fail",
+      "decision": "n/a",
+      "logits": "unknown"
+    }
+  },
+  "primary_device": "strix-halo",
+  "remeasure": null,
+  "devices": {},
+  "quickstart": {
+    "strix-halo": {
+      "blocks": [
+        {
+          "kind": "code",
+          "text": "pipx install \"hrx-loom[hf]==0.3.0\"\nloom-fetch huggingface:loom-fun/Hy4.1-flash-SPARK-4Bit-loom:chat --output=hy4.1-flash\nloom-serve --model=hy4.1-flash '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=107000000000 --memory_prewarm_bytes=7gib --workers=8"
+        },
+        {
+          "kind": "text",
+          "text": "- `completion_spin_ns=4294967295` enables active waiting for GPU completions (uses CPU while GPU work is in flight); the card's performance measurements use this setting.\n- `--memory_bytes` sets the serving memory budget for this GPU.\n\n### What it needs\n\n- **Memory:** a Strix Halo machine with 128 GB, with little else running. The GPU must be allowed to use 100 GiB of system memory, more than Linux allows by default: `sudo amd-ttm --set 100` (Ubuntu package `amd-debug-tools`), then reboot. `cat /sys/class/drm/card*/device/mem_info_gtt_total` shows the current limit.\n- **Disk:** 163 GB for the GGUF file, on a fast SSD. The Engram table (67 GB) stays on disk and its rows are read while the model runs, so a slow or busy disk slows down text it has not seen before."
+        }
+      ],
+      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
+      "fetch": "loom-fetch huggingface:loom-fun/Hy4.1-flash-SPARK-4Bit-loom:chat --output=hy4.1-flash",
+      "serve": "loom-serve --model=hy4.1-flash '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=107000000000 --memory_prewarm_bytes=7gib --workers=8",
+      "source_revision": "45a2c4c04de6b6da95f0cf3999238083b607eea5"
+    }
+  },
+  "shared_request": {
+    "heading": "Send a request",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "In another terminal (optional thinking is turned off):"
+      },
+      {
+        "kind": "code",
+        "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"hy4.1-flash\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
+      }
+    ],
+    "source_revision": "45a2c4c04de6b6da95f0cf3999238083b607eea5"
+  }
+}
