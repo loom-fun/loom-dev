@@ -3973,7 +3973,7 @@
     {
       "hasStaging": false,
       "productionSdk": {
-        "url": "https://huggingface.co/loom-fun/Hy4.1-flash-SPARK-4Bit-loom/blob/45a2c4c04de6b6da95f0cf3999238083b607eea5/llm_config.json",
+        "url": "https://huggingface.co/loom-fun/Hy4.1-flash-SPARK-4Bit-loom/blob/2e77f148dcf09509632dac5b3091d767ac6a9722/llm_config.json",
         "version": "0.3.0"
       },
       "reports": {},

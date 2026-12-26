@@ -7820,7 +7820,7 @@ window.LOOM_DATA = {
    "checkpoint": "Hy4.1-flash-SPARK-4Bit",
    "name": "Hy4.1-flash",
    "repo": "loom-fun/Hy4.1-flash-SPARK-4Bit-loom",
-   "revision": "45a2c4c04de6b6da95f0cf3999238083b607eea5",
+   "revision": "2e77f148dcf09509632dac5b3091d767ac6a9722",
    "status": null,
    "license": "other",
    "service": {
@@ -7857,7 +7857,7 @@ window.LOOM_DATA = {
     "image_input": "unknown",
     "max_output_tokens": "yes",
     "reasoning_effort": "yes",
-    "sampling": "no",
+    "sampling": "yes",
     "speculative_decoding": "yes",
     "thinking": "yes",
     "tool_calling": "yes"
@@ -7982,8 +7982,8 @@ window.LOOM_DATA = {
    },
    "gates": {
     "summary": {
-     "pass": 6,
-     "fail": 1,
+     "pass": 7,
+     "fail": 0,
      "unknown": 2,
      "n/a": 2
     },
@@ -7996,7 +7996,7 @@ window.LOOM_DATA = {
      "spec": "pass",
      "agent": "pass",
      "agent_think_off": "pass",
-     "sampling": "fail",
+     "sampling": "pass",
      "decision": "n/a",
      "logits": "unknown"
     }
@@ -8019,7 +8019,7 @@ window.LOOM_DATA = {
      "install": "pipx install \"hrx-loom[hf]==0.3.0\"",
      "fetch": "loom-fetch huggingface:loom-fun/Hy4.1-flash-SPARK-4Bit-loom:chat --output=hy4.1-flash",
      "serve": "loom-serve --model=hy4.1-flash '--device=amdgpu://?completion_spin_ns=4294967295' --memory_bytes=107000000000 --memory_prewarm_bytes=7gib --workers=8",
-     "source_revision": "45a2c4c04de6b6da95f0cf3999238083b607eea5"
+     "source_revision": "2e77f148dcf09509632dac5b3091d767ac6a9722"
     }
    },
    "shared_request": {
@@ -8034,7 +8034,7 @@ window.LOOM_DATA = {
       "text": "curl http://127.0.0.1:8080/v1/chat/completions \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"model\": \"hy4.1-flash\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}], \"chat_template_kwargs\": {\"enable_thinking\": false}}'"
      }
     ],
-    "source_revision": "45a2c4c04de6b6da95f0cf3999238083b607eea5"
+    "source_revision": "2e77f148dcf09509632dac5b3091d767ac6a9722"
    }
   },
   {
